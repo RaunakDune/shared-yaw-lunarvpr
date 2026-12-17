@@ -36,6 +36,10 @@ The [perspective experiment](perspective/README.md) fits all three rotation angl
 
 The [uncertainty study](uncertainty/README.md) tested camera attitude, observer displacement and skyline error on 1,184 Apollo photographs. Averaging over nearby positions improved the centre-only model from 470 to 488 correct matches. The earlier joint solver still leads with 505. Confidence calibration transferred better between Apollo missions than from simulation.
 
+## Spatial errors and occlusion
+
+In the [simulation-calibrated study](correlated/README.md), modelling stretches of hidden skyline improved the independent-error baseline from 488 to 506 correct Apollo stations and reduced log loss. That is one more match than the earlier joint solver. The primary model, which also correlated adjacent terrain errors, reached 495 and had worse probability estimates than the independent baseline.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.
