@@ -1,0 +1,5 @@
+# Apollo 17 transfer
+
+Use the Apollo 15 registration solver without fitting its parameters on Apollo 17. Use the same SLDEM-only control as on Apollo 15. Include every available panorama frame assigned to numbered stations 1–9, LM or ALSEP with a processed scan in the archive. Exclude Victory, which has no corresponding stop in the chosen coordinate table. Report raw availability separately.
+
+Measure a 10 mm fiducial grid from raw scans, fit the affine scan transform, assume the grid center as principal point and nominal 60 mm focal length. Apply the archived visibility cut of 0.1. Primary comparison on frames passing film calibration with processed counterparts is rectified versus original 49° processed, counting rejected skylines as misses. Also report the entire gallery task using processed fallback for unavailable calibrations, per-station results and a fixed-attitude control. No tuning against Apollo 17 station accuracy. The grid fit uses only scan pixels. It cannot recover the optical focal length or lens distortion independently.
