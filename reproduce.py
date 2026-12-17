@@ -1,0 +1,16 @@
+"""Run each numerical evaluation in its experiment directory."""
+from pathlib import Path
+import subprocess
+import sys
+
+root = Path(__file__).resolve().parent
+for folder, scripts in {
+    "HorizonStudy": ["verify.py"],
+    "ApolloStudy": ["evaluate.py", "diagnostics.py"],
+    "TerrainPose": ["inference.py", "audit.py", "check.py"],
+    "apollo17": ["evaluate.py"],
+}.items():
+    for script in scripts:
+        print(f"Running {folder}/{script}", flush=True)
+        subprocess.run([sys.executable, "-B", script], cwd=root / folder, check=True)
+

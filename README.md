@@ -1,0 +1,40 @@
+# Shared-Yaw · Lunar visual place recognition
+
+A change in camera heading moves the skyline and the ground in the same direction. Shared-Yaw scores an image pair by asking how well one rotation explains both. The repository also contains a terrain matcher for photographs taken where no reference camera has been.
+
+## Results
+
+| Experiment | Comparison | Station or place Recall@1 |
+|---|---|---:|
+| [LunarSim v2](HorizonStudy/README.md), 8,400 queries | NetVLAD → Shared-Yaw on the same backbone | 78.92% → 88.99% |
+| [Apollo 15](ApolloStudy/README.md), 261 photographs | NetVLAD → Shared-Yaw on the same three v1 backbones | 20.56% → 14.30% |
+| [Apollo 15](TerrainPose/README.md), same photographs | Local terrain → local and regional terrain with fitted attitude | 13.03% → 43.30% |
+| [Apollo 17](apollo17/README.md), 575 photographs | Processed scans → film calibration where available | 45.57% → 52.00% |
+
+The simulation uses a 10 m distance threshold and a 60° heading threshold. Apollo scores use the station of the first match, with nine candidate sites on Apollo 15 and eleven on Apollo 17. The terrain scores count abstentions as misses. The Apollo 15 terrain experiment changes the map as well as the estimator.
+
+## What transferred to Apollo?
+
+Shared-Yaw worked well in simulation. On Apollo 15, distant mountains frequently extended beyond the local terrain map used to generate the reference images. Extending the map changed the predicted skyline at 81% of bearings. The terrain solver searches 720 headings at each station and fits pitch and roll against visible ridges.
+
+The Apollo 17 test used the same solver. We could fit the film grid on 210 of the 575 photographs. On these 210, rectification gave 158 correct stations compared with 121 using the processed scans. A common scale estimated from the crosses gave 157 correct stations. The source scan and its scale account for most of the observed difference.
+
+## Reproduce the tables
+
+With Python 3.11 or later and NumPy installed, run this command from the repository root.
+
+```sh
+python reproduce.py
+```
+
+The script checks archived predictions and rebuilds the tables without a GPU or network connection. Each experiment directory describes the additional data, software and checkpoints needed to start from images. The repository includes scores, fitted camera parameters and derived terrain profiles. Original film scans and neural network weights are external.
+
+## Reading guide
+
+- [Shared-Yaw equations and rotation control](HorizonStudy/Method.md)
+- [Apollo 15 photo-to-render comparisons](ApolloStudy/results/summary.csv)
+- [Apollo 15 camera estimates](TerrainPose/results/poses.csv)
+- [Apollo 17 film calibration and station results](apollo17/README.md)
+- [Related work in lunar navigation and place recognition](LITERATURE.md)
+
+The image experiments use [Galatea](https://github.com/RaunakDune/galatea-lunar-vpr) and [DESPINA](https://github.com/RaunakDune/despina-implementation-update). The DESPINA metrics implementation carries its [original license](ApolloStudy/DESPINA-LICENSE.txt).
