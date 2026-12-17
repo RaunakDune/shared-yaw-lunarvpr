@@ -44,6 +44,10 @@ In the [simulation-calibrated study](correlated/README.md), modelling stretches 
 
 The [terrain covariance study](terrain_covariance/README.md) integrates a shared error field over the 3D points forming the skyline. It identified 504 of 1,184 Apollo photographs, compared with 506 for visibility alone and 471 for independent shifts of the same size. Mean log loss fell slightly from 1.678 to 1.669 versus visibility alone. The experiment did not establish a gain in both accuracy and confidence.
 
+## Can a different ridge become visible?
+
+The [direct DEM rendering experiment](probabilistic_dem/README.md) perturbed the terrain before finding the highest point along each sightline. On Apollo 15–17 it recovered 496 stations, versus 506 for the nominal map and 492 with the original terrain point held fixed. The broader simulation calibration produced overconfident forecasts on the photographs.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.
