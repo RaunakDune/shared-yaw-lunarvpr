@@ -12,6 +12,7 @@ for folder, scripts in {
     "apollo16": ["score.py", "relief.py", "fusion.py"],
     "transfer": ["score.py", "projection.py"],
     "perspective": ["attitude.py", "evaluate.py", "diagnostic.py"],
+    "uncertainty": ["analysis.py", "check.py", "diagnostics.py", "selective.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
