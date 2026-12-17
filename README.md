@@ -40,6 +40,10 @@ The [uncertainty study](uncertainty/README.md) tested camera attitude, observer 
 
 In the [simulation-calibrated study](correlated/README.md), modelling stretches of hidden skyline improved the independent-error baseline from 488 to 506 correct Apollo stations and reduced log loss. That is one more match than the earlier joint solver. The primary model, which also correlated adjacent terrain errors, reached 495 and had worse probability estimates than the independent baseline.
 
+## Does 3D terrain covariance improve visibility matching?
+
+The [terrain covariance study](terrain_covariance/README.md) integrates a shared error field over the 3D points forming the skyline. It identified 504 of 1,184 Apollo photographs, compared with 506 for visibility alone and 471 for independent shifts of the same size. Mean log loss fell slightly from 1.678 to 1.669 versus visibility alone. The experiment did not establish a gain in both accuracy and confidence.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.

@@ -14,6 +14,7 @@ for folder, scripts in {
     "perspective": ["attitude.py", "evaluate.py", "diagnostic.py"],
     "uncertainty": ["analysis.py", "check.py", "diagnostics.py", "selective.py"],
     "correlated": ["metrics.py", "check.py", "paired.py"],
+    "terrain_covariance": ["metrics.py", "check.py", "geometry.py", "robustness.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
