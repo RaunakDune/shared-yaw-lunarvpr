@@ -1,0 +1,9 @@
+# Apollo 15 joint terrain test
+
+Fixed before scoring station predictions. This benchmark was previously used in the Galatea audit and the Shared-Yaw study. This is exploratory and is not an independent validation or public preregistration.
+
+- Use the same 261 Apollo photos, 14 panorama groups, nine candidate stations and original label aliases. No tuning with station labels. The candidate positions are known. The true query heading, station, Sun and lighting group do not enter the estimator.
+- Primary single image score is the highest robust pose score per station on the combined map. Single-image inputs use the central 480 columns and a nominal 49 degree lens. Every direction at half-degree spacing is considered. Estimate pitch and roll from correspondences, including weak priors. When fewer than 10% of columns in weighted units are usable, give all stations equal credit under random tie breaking. Report all frames and the usable subset. Compare v1 three-seed mean global NetVLAD, v2 NetVLAD, v2 Shared-Yaw with tilt correction and the local-only and regional-only solutions. Report a fixed-pitch control.
+- Secondary panorama task uses groups in acquisition order. Compare mean of per-frame best scores at each station against a linked heading path with an image-based relative-yaw constraint. Use a 3.5 degree transition width, penalty capped at 6 and at least 6 agreeing SIFT correspondences per link. Compare against the same aggregation and path inference on NetVLAD and Shared-Yaw, with each method using its own reference grid. Report panoramas and equal-weight station recall separately. No frame-level claim based on sweep results.
+- Recheck sensitivity to Station 2, unlisted frames, and chance via paired station sign flips and station permutations. Synthetic orientation tests only measure geometry self-consistency. No surveyed camera poses are available for real-frame pose accuracy.
+
