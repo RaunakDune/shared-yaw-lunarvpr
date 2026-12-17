@@ -28,6 +28,10 @@ Masking the cross locations after calibration changed eight station predictions 
 
 The [film controls and DESPINA study](transfer/README.md) include new synthetic views away from Apollo. The Apollo terrain solver identified 9 of 24 generated views. A model that assumes the renderer's zero roll identified 16. These are separate from the image-pair Shared-Yaw benchmark.
 
+## Full camera rotation
+
+The [perspective experiment](perspective/README.md) fits all three rotation angles from camera rays and candidate terrain directions. It identified 166 of 216 simulated views across six regions, compared with 90 for the earlier solver. On 1,184 Apollo photographs the frozen model identified 475 stations correctly, compared with 505 for the earlier solver. The earlier solver remains the stronger overall Apollo baseline.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.
