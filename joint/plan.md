@@ -1,0 +1,9 @@
+# Joint pose and lighting study
+
+Freeze after simulated evaluation and before new Apollo inference. Reuse the dense benchmark with its original simulation split, photographs and station sets. No fitting or model selection on Apollo. Primary comparison is full versus single, with previous dense and original skyline rankings as reference. Report strict top-one station hits, log loss, Brier score, ten-bin ECE, mean confidence and decisions above 90%. Use the dense protocol for abstentions, ties and 20,000 station bootstrap replicates within each mission.
+
+Retain five skyline solutions per candidate, greedily excluding yaw distances below 6 degrees. Pitch and roll remain fitted conditional on yaw. Score the same internal ridges and annuli at each pose, with all sixteen lighting correlations. Sum exponentiated scores over the 80 combinations with equal base mass. This is a truncated discriminative model. Standardize by training within-image RMS, without clipping. Fit nonnegative coefficients bounded by 8 with mean station log loss and 0.005 times the squared norm, using simulations 0/2/4/6 only. Two deterministic starts. Test on 1/3/5/7.
+
+Compare first pose and best light, first pose and integrated light, five poses and best light per pose, and joint integration. Include skyline-only, previous dense, joint weights with one or three poses and joint maximum. Measure heading and solar errors only as synthetic diagnostics at the true station.
+
+On Apollo 15 change local ground-map spacing alone. Compare native 2 m against 10, 30 and 50 m using station-centered block averages and bilinear reconstruction to the same rendering grid. Fix all photographs, candidate sites, skyline inputs, poses, lights, weights, regional map and radial blending. Primary resolution contrast is 2 versus 50 m. Check paired differences against each coarser grid. These tests cannot estimate the effect of changing the skyline map or switching DEM sources.
