@@ -52,6 +52,8 @@ The [dense terrain experiment](dense/README.md) used one camera pose for the sky
 
 The [joint pose and lighting study](joint/README.md) summed evidence over five poses and sixteen solar directions. It recovered 494 photographs versus 509 for one pose with the best light. Coarsening the Apollo 15 ground map from 2 to 50 m raised the joint count from 118 to 133. Twelve of the fifteen additional matches came from the Lunar Module station.
 
+The [multiscale study](multiscale/README.md) allowed five camera positions per station and compared two terrain scales. The full model recovered 521 photographs versus 509 for the single-position dense baseline. Its Brier score improved from 0.673 to 0.649. The recall gain was uncertain across stations. A separately calibrated variant with uniform terrain weights recovered 527 photographs.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.

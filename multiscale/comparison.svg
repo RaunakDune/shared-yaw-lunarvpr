@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="418" viewBox="0 0 840 418">
+<title>Difference in correct station retrieval, full minus native dense model</title>
+<rect width="100%" height="100%" fill="#fafaf8"/>
+<g font-family="Arial, sans-serif" fill="#192f40">
+<text x="22" y="36" font-size="23" text-anchor="start" font-weight="700">Does the multiscale model recover more stations?</text>
+<text x="22" y="62" font-size="15" text-anchor="start" font-weight="400">Recall@1 difference in percentage points relative to the single-position dense model</text>
+<path d="M178.0 90 V333" stroke="#dfe5e9"/>
+<text x="178.0" y="355" font-size="14" text-anchor="middle" font-weight="400">-10</text>
+<path d="M283.0 90 V333" stroke="#dfe5e9"/>
+<text x="283.0" y="355" font-size="14" text-anchor="middle" font-weight="400">-5</text>
+<path d="M388.0 90 V333" stroke="#728997"/>
+<text x="388.0" y="355" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<path d="M493.0 90 V333" stroke="#dfe5e9"/>
+<text x="493.0" y="355" font-size="14" text-anchor="middle" font-weight="400">+5</text>
+<path d="M598.0 90 V333" stroke="#dfe5e9"/>
+<text x="598.0" y="355" font-size="14" text-anchor="middle" font-weight="400">+10</text>
+<text x="22" y="118" font-size="16" text-anchor="start" font-weight="400">Simulation</text>
+<path d="M212.99999999999997 113 H322.375" stroke="#8d441c" stroke-width="3"/>
+<circle cx="271.33333333333337" cy="113" r="6" fill="#8d441c"/>
+<text x="816" y="118" font-size="15" text-anchor="end" font-weight="400">-5.56  [-8.33, -3.12]</text>
+<text x="22" y="167" font-size="16" text-anchor="start" font-weight="400">Apollo 15</text>
+<path d="M240.63157894736844 162 H453.9192825112108" stroke="#8d441c" stroke-width="3"/>
+<circle cx="363.86206896551727" cy="162" r="6" fill="#8d441c"/>
+<text x="816" y="167" font-size="15" text-anchor="end" font-weight="400">-1.15  [-7.02, +3.14]</text>
+<text x="22" y="216" font-size="16" text-anchor="start" font-weight="400">Apollo 16</text>
+<path d="M265.4066575556423 211 H540.7302934407362" stroke="#8d441c" stroke-width="3"/>
+<circle cx="381.9655172413793" cy="211" r="6" fill="#8d441c"/>
+<text x="816" y="216" font-size="15" text-anchor="end" font-weight="400">-0.29  [-5.84, +7.27]</text>
+<text x="22" y="265" font-size="16" text-anchor="start" font-weight="400">Apollo 17</text>
+<path d="M383.64315352697093 260 H510.3622047244095" stroke="#006c72" stroke-width="3"/>
+<circle cx="446.4347826086956" cy="260" r="6" fill="#006c72"/>
+<text x="816" y="265" font-size="15" text-anchor="end" font-weight="400">+2.78  [-0.21, +5.83]</text>
+<text x="22" y="314" font-size="16" text-anchor="start" font-weight="700">Apollo pooled</text>
+<path d="M353.95515910581867 309 H467.6124684077506" stroke="#006c72" stroke-width="3"/>
+<circle cx="409.2837837837838" cy="309" r="6" fill="#006c72"/>
+<text x="816" y="314" font-size="15" text-anchor="end" font-weight="400">+1.01  [-1.62, +3.79]</text>
+<text x="22" y="392" font-size="14" text-anchor="start" font-weight="400">Bars show 95% intervals from resampling stations within each simulated region or mission.</text>
+</g></svg>

@@ -18,6 +18,7 @@ for folder, scripts in {
     "probabilistic_dem": ["report.py", "diagnostics.py", "check.py", "diagram.py"],
     "dense": ["evaluate.py", "checks.py"],
     "joint": ["analysis_joint.py", "audit_joint.py"],
+    "multiscale": ["ms_eval.py", "ms_check.py", "summary.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
