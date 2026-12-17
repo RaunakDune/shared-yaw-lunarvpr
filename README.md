@@ -22,6 +22,12 @@ The Apollo 17 test used the same solver. We could fit the film grid on 210 of th
 
 On Apollo 16, the joint solver got 49 of 143 calibrated frames right. A local skyline feature matcher got 50. The [cross-mission comparison](apollo16/README.md) separates the effects of attitude fitting, calibration and station scoring.
 
+## Are the film crosses driving retrieval?
+
+Masking the cross locations after calibration changed eight station predictions across 353 photographs. The number correct stayed the same on both missions. With a common scale and the scan center, we could also evaluate the 81 scans that failed grid fitting.
+
+The [film controls and DESPINA study](transfer/README.md) include new synthetic views away from Apollo. The Apollo terrain solver identified 9 of 24 generated views. A model that assumes the renderer's zero roll identified 16. These are separate from the image-pair Shared-Yaw benchmark.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.

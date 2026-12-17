@@ -1,0 +1,32 @@
+{
+  "hashes": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "apollo.py": "b99576cbeb32bda55a3f8b46aa25c50ca00187eeab39d1dda668d1bed387f234",
+    "constraints.py": "129c3dacf1d91b2f0960fd05c96d6ff987e4e33b1c6cc508a5f388a2530d8abe",
+    "dem.py": "cc56d7d1e077e73af56d7796e3d8e9cdb400a4c70318e03acf828182a19d674c",
+    "meta_shard0.json": "31623d151d23cb5d9fa12b37a5edec71f28e39a82dc20d2bd063edd401bdd926",
+    "meta_shard1.json": "615a7e079dc03a1b797c30b5270f84e076559fcfde813509e7f96acfec7bfe41",
+    "meta_shard2.json": "cb8e51b016e39dab879b6db7291e537dfd113648b2db946f26bfafccd45792f9",
+    "meta_shard3.json": "26315278232861467978593b243a401574da8a19aa1a7eaebb3553792b2ea475",
+    "meta_shard4.json": "c8e2998332cb680805893e7937355bb588255889af57e41fb576e7014c69e90e",
+    "meta_shard5.json": "4e38216e843766abe016d8e6de97b7cb7ff0ac2b90ef4a3a120202cb09bedace",
+    "metrics.py": "a0ec92db62f086abf786d62dc8cc1cc52c75a46bcd63f3a3879f422370d3080b",
+    "pipeline.py": "c8bf4f70a7a9a23c88010fa805a873bf3a0bcd4e5b26007b8f09afdd78e1c8c0",
+    "raycast.py": "67707181be812ba1c1eccf21e9a770f94a62238fefff4a68930793823c6db0b7",
+    "sites.py": "64cd3fa75431bb429c049ccda2ffb05cf8fb34b4f0414b291880450452f931a1",
+    "stats.py": "389826833eb91a534ac4afc236c2f926e118529fb9e073b03b4a0ada62cdde17"
+  },
+  "missions": {
+    "AS11": 40,
+    "AS12": 67,
+    "AS14": 97,
+    "AS15": 239,
+    "AS16": 502,
+    "AS17": 616
+  },
+  "split": {
+    "train": 1277,
+    "val": 284
+  },
+  "unique": 1561
+}
