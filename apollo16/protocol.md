@@ -1,0 +1,5 @@
+# Apollo 16 locked transfer
+
+Use the Apollo 17 regional-only solver, scan transforms, fixed priors, focal lengths and 0.1 visibility threshold without tuning. All available processed frames at stations 1, 2, 4, 5, 6, 8, 9, 11, 13, LM and ALSEP are eligible. Omit Station 10 Prime because the available coordinate for Station 10 is a different site. Count abstentions as misses. Report processed, matched and full mixed coverage. Primary comparison is film versus nominal input on matched frames.
+
+For each method compare the same sky boundaries, terrain and candidate locations. Use the same angular search grid for direct scores. Test Euclidean skyline distance, normalized cross-correlation, their attitude-adjusted variants, and a reimplementation of Land et al.'s multiscale features with a new yaw voting rule. The published extended abstract does not fully specify the station score. Report each separately. Apply exactly the same comparisons to Apollo 17. Use station-block paired sign flips, report all methods, no best-of-test selection. Secondary tests are exploratory. No panorama or station labels for scoring individual images.

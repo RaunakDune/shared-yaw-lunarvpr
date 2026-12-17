@@ -37,10 +37,11 @@ LPSC abstracts are particularly useful for geometry, data provenance and potenti
 
 ## Next experiments in priority order
 
-1. Reimplement a published skyline descriptor and horizon-mask matcher on the exact Apollo 17 split. Give each solver the same film calibration, terrain, heading coverage and rejection rule. Compare paired station results.
+1. [Completed comparison](apollo16/README.md) of profile scores, a Land-style descriptor and pose fitting on both missions. The partial-view adaptations and yaw voting differ from full published pipelines.
 2. Replace the closed set with a spatial lattice around the traverse. Hold out photographs from map construction where possible. Report median and tail position errors, probability of a false fix and abstention rate.
 3. Evaluate local crater or rock correspondences on the confusing station pairs. Compare their incremental effect against an independent view of the horizon and an equally sized shuffled control.
-4. Use Apollo 16 for a locked replication. Freeze the fiducial acceptance rule, nominal focal length, terrain resolution, ablations and panorama grouping before scoring.
+4. [Completed the Apollo 16 single-frame transfer](apollo16/protocol.md) with the Apollo 17 settings fixed. The two missions differ markedly in skyline relief.
 
 These experiments would distinguish a new retrieval contribution from better scan rectification, broader map coverage or an easier candidate set.
+
 

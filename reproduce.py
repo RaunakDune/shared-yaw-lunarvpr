@@ -9,8 +9,11 @@ for folder, scripts in {
     "ApolloStudy": ["evaluate.py", "diagnostics.py"],
     "TerrainPose": ["inference.py", "audit.py", "check.py"],
     "apollo17": ["evaluate.py"],
+    "apollo16": ["score.py", "relief.py", "fusion.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
         subprocess.run([sys.executable, "-B", script], cwd=root / folder, check=True)
+
+
 
