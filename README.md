@@ -48,6 +48,8 @@ The [terrain covariance study](terrain_covariance/README.md) integrates a shared
 
 The [direct DEM rendering experiment](probabilistic_dem/README.md) perturbed the terrain before finding the highest point along each sightline. On Apollo 15–17 it recovered 496 stations, versus 506 for the nominal map and 492 with the original terrain point held fixed. The broader simulation calibration produced overconfident forecasts on the photographs.
 
+The [dense terrain experiment](dense/README.md) used one camera pose for the skyline, internal ridges, possible crater rims and shaded terrain. It recovered 509 of 1,184 photographs versus 505 for the original skyline solver. Apollo 15 gained 13 correct matches, Apollo 16 lost seven and Apollo 17 lost two. The pooled difference was uncertain and calibration error increased.
+
 ## Reproduce the tables
 
 With Python 3.11 or later and NumPy installed, run this command from the repository root.
