@@ -1,0 +1,9 @@
+# Freeze before photo scoring
+
+The primary comparison is a direct average over 16 rerendered skylines against the nominal skyline, both with the established hidden visibility model. Use a matched control with the same 16 height fields and the nominal winner locked on each bearing. Keep the original quadrature, attitude prior, position mixture, observation likelihood and detector. Every method receives its own simulation-only temperature, fitted to the same 288 calibration examples. The three missions were previously examined but supply no calibration targets or fitted parameters here.
+
+Use all 261 Apollo 15, 348 Apollo 16 and 575 Apollo 17 eligible photographs. Rejected contours and ties are retrieval failures, with uniform probabilities for uninformative frames. Primary endpoints are pooled strict Recall@1 and mean negative log probability of the true station. Improvement in both requires higher recall and lower log loss than nominal. Also report Brier score, 10-bin calibration error, accuracy above 90% confidence and results per mission. Resample stations within missions 20,000 times for paired diagnostic intervals.
+
+Assess calibration scope using the two shorter-range training blocks alone, and an equal-count sample covering all four distance bands via alternate sites. Keep all photo predictions unchanged for these checks. Compare integration grids and half-ensembles for numerical sensitivity. Do not select the winning method, distance subset or temperature from photo outcomes.
+
+Candidate sites are frozen in sites.npz. The broad fit uses zero-based even-numbered blocks. Odd blocks are held out. Three randomized orientations at each site have paired unoccluded and obstructed images, with the observer displaced and terrain perturbed before ray casting. No case is excluded for poor visibility. The simulated and real tasks use different candidate sets and should be interpreted separately.
