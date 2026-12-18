@@ -1,0 +1,10 @@
+from chain import *
+if lock.exists():verify()
+rng=np.random.default_rng(115)
+u=rng.normal(size=(4,2,3));c=rng.random((3,2,3,3))
+truth=np.array([sum(u[j,:,k] for j,k in enumerate(state))-sum(c[j,:,state[j],state[j+1]] for j in range(3))
+                for state in itertools.product(range(3),repeat=4)])
+np.testing.assert_allclose(integrate(u,c),np.logaddexp.reduce(truth,axis=0))
+np.testing.assert_allclose(integrate(u,c,True),truth.max(0))
+np.testing.assert_allclose(integrate(u,0*c),np.logaddexp.reduce(u,axis=2).sum(0))
+print('Path sum, MAP and independent checks passed')
