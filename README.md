@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Geographic pose graph](geograph/README.md) identified 49/52 Apollo panoramas versus 46/52 independently. A single message pass identified 50/52. The graph used other panoramas from the same mission, with no station labels supplied to the solver.
+
 [Joint near and distant terrain](metric/README.md) recovered the distance between station centers within a factor of two on 192/464 directed comparisons versus 31/464 for flat ground. It tied the pivot model at 46/52 panoramas and worsened confidence scores. Station centers are proxies for camera positions.
 
 [Resolution and multi-baseline geometry](multibase/README.md) identified 47/52 panoramas with native NAC maps for all three missions. Coarsening those maps to 50 m with fixed weights gave the same station decisions. Cross-sweep matches failed a separate scale check.
