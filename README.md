@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+The [reconstructed horizon study](spectral/README.md) registered overlapping photographs and matched the resulting profiles by circular correlation. Using all available frames, it identified 11 of 52 panoramas compared with 46 for independent score pooling. The report includes example reconstructions and the tests of rotation invariance.
+
 For [panorama localization](panorama/README.md), twelve evenly spaced views per sweep identified 46 of 52 Apollo panoramas with shared position and lighting. Pooling individual scores identified 45, and sharing position alone identified 46. Each panorama supplied one decision. The table below reports individual-image results.
 
 | Experiment | Comparison | Station or place Recall@1 |

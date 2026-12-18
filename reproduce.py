@@ -20,6 +20,7 @@ for folder, scripts in {
     "joint": ["analysis_joint.py", "audit_joint.py"],
     "multiscale": ["ms_eval.py", "ms_check.py", "summary.py"],
     "panorama": ["sequence.py", "checks.py"],
+    "spectral": ["study.py", "checks.py", "profiles.py", "diagnostic.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
