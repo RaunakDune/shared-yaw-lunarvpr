@@ -25,6 +25,7 @@ for folder, scripts in {
     "pivot_ba": ["check.py", "infer.py", "summary.py"],
     "surface_ba": ["checks.py", "study_surface.py", "diagnostics.py"],
     "multibase": ["checks.py", "experiment.py", "audit.py"],
+    "metric": ["checks.py", "study.py", "audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
