@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Pivot bundle adjustment](pivot_ba/README.md) reduced median held-out bearing error from 0.376° to 0.282° across 52 Apollo panoramas. All station predictions remained unchanged, with 46 correct.
+
 The [elevation and joint adjustment study](adjustment/README.md) found smaller elevation bias with upper-half image features in all 28 eligible paired sweeps. Joint adjustment identified 46 of 52 Apollo panoramas. Searching the same observer positions without linking camera rotations identified 47.
 
 The [reconstructed horizon study](spectral/README.md) registered overlapping photographs and matched the resulting profiles by circular correlation. Using all available frames, it identified 11 of 52 panoramas compared with 46 for independent score pooling. The report includes example reconstructions and the tests of rotation invariance.

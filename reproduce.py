@@ -22,6 +22,7 @@ for folder, scripts in {
     "panorama": ["sequence.py", "checks.py"],
     "spectral": ["study.py", "checks.py", "profiles.py", "diagnostic.py"],
     "adjustment": ["bias.py", "pivot.py", "verify_adjustment.py", "experiment.py", "residuals.py"],
+    "pivot_ba": ["check.py", "infer.py", "summary.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
