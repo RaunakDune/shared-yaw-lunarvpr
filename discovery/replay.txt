@@ -1,0 +1,103 @@
+simulation 1 hits [12, 12, 12, 12, 12, 12, 12, 12] new pairs 96 3+ median [85.2861  85.50983 85.28356 85.5105  85.5105 ]
+simulation 3 hits [12, 12, 12, 12, 12, 12, 12, 12] new pairs 178 3+ median [5.61001 5.48997 5.57078 5.53468 5.53468]
+simulation 5 hits [12, 12, 12, 12, 12, 12, 12, 12] new pairs 52 3+ median [80.43658 80.568   80.43702 80.53344 80.53344]
+simulation 7 hits [11, 10, 10, 10, 12, 10, 12, 12] new pairs 2 3+ median [24.68224 24.74297 24.65633 24.67488 24.80153]
+rays, landmarks, 3+, pairs, cross, gained/lost vs static [2320  271  128 1241  328   83  115]
+static vs joint decision changes [0]
+favors truth, tie, eligible, all links [44  0 48 48]
+favors truth, tie, eligible, all geometry [30  0 48 48]
+favors truth, tie, eligible, all static [40  0 48 48]
+favors truth, tie, eligible, all joint [40  0 48 48]
+original 2633 3846 3651 precision recall F1 [0.68461 0.72117 0.70241]
+links 887 984 3651 precision recall F1 [0.90142 0.24295 0.38274]
+geometry 147 376 3651 precision recall F1 [0.39096 0.04026 0.07301]
+static 943 1273 3651 precision recall F1 [0.74077 0.25829 0.38302]
+joint 920 1241 3651 precision recall F1 [0.74134 0.25199 0.37612]
+candidate, true, candidate missing, missing, new true, new total [1554 3651  164 1018   71  328]
+median regional final position error 31.332166992957966
+pivot links geometry joint final
+207 [71.385718 71.625397 71.387223 71.626936 71.626936]
+62 [16.969149 15.31677  17.431035 16.005088 16.054917]
+simulation 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 47 0.06387 0.03398 0.0364 0.9702 44 44
+graph 46 0.08744 0.04726 0.02968 0.9778 45 45
+previous 46 0.08636 0.0471 0.02887 0.97896 45 45
+uot 46 0.08706 0.04711 0.02927 0.97808 45 45
+links 48 0.02975 0.01083 0.0239 0.9761 46 46
+geometry 46 0.07212 0.03488 0.02777 0.968 44 44
+static 48 0.03079 0.01066 0.02484 0.97516 45 45
+joint 48 0.02998 0.00992 0.0243 0.9757 45 45
+full vs pivot wins losses 1 0 95% station intervals [[ 0.      -0.08724 -0.06464]
+ [ 0.0625  -0.00098 -0.00061]]
+full vs previous wins losses 2 0 95% station intervals [[ 0.      -0.15277 -0.09224]
+ [ 0.10417  0.00527  0.00081]]
+full vs links wins losses 0 0 95% station intervals [[ 0.      -0.00619 -0.00543]
+ [ 0.       0.00553  0.00227]]
+full vs static wins losses 0 0 95% station intervals [[ 0.      -0.00371 -0.00278]
+ [ 0.       0.00111  0.00053]]
+split 1 hits [20, 19, 19, 19, 19, 20, 19, 19] new pairs 567 3+ median [ 96.83977 106.02749  66.79215 104.98376  86.05365]
+split 3 hits [24, 24, 24, 24, 24, 24, 24, 24] new pairs 413 3+ median [3.96166 4.01674 3.69824 4.19903 4.19903]
+split 5 hits [21, 22, 22, 22, 22, 22, 22, 22] new pairs 174 3+ median [35.71154 41.05009 35.72952 41.06503 34.4126 ]
+split 7 hits [20, 20, 20, 20, 22, 18, 21, 21] new pairs 96 3+ median [32.16684 32.16005 32.10245 32.07124 32.07992]
+rays, landmarks, 3+, pairs, cross, gained/lost vs static [11714  2038   515  4364  1250   373   787]
+static vs joint decision changes [0]
+favors truth, tie, eligible, all links [81  0 88 96]
+favors truth, tie, eligible, all geometry [68  0 88 96]
+favors truth, tie, eligible, all static [80  0 88 96]
+favors truth, tie, eligible, all joint [80  0 88 96]
+original 6664 9743 17596 precision recall F1 [0.68398 0.37872 0.48751]
+links 3020 3419 17596 precision recall F1 [0.8833  0.17163 0.28741]
+geometry 427 1313 17596 precision recall F1 [0.32521 0.02427 0.04516]
+static 2915 4778 17596 precision recall F1 [0.61009 0.16566 0.26057]
+joint 2918 4364 17596 precision recall F1 [0.66865 0.16583 0.26576]
+candidate, true, candidate missing, missing, new true, new total [ 6477 17596  1301 10932   122  1250]
+median regional final position error 31.2336657547913
+pivot links geometry joint final
+1241 [49.563223 49.932217 49.771671 50.09721  51.560088]
+304 [31.394471 32.084412 30.944799 31.713277 31.320651]
+split 96 hits NLL Brier ECE confidence correct>90% accepted
+sky 85 0.49441 0.16634 0.05131 0.86865 68 69
+graph 85 0.40724 0.13778 0.04847 0.93077 82 83
+previous 85 0.4067 0.13863 0.0592 0.93264 82 83
+uot 85 0.40733 0.13839 0.05896 0.9318 82 83
+links 87 0.44627 0.13981 0.03388 0.89479 73 73
+geometry 84 0.49117 0.16803 0.04261 0.88622 70 71
+static 86 0.46647 0.1558 0.05927 0.89346 72 72
+joint 86 0.46386 0.15391 0.0533 0.89207 72 72
+full vs pivot wins losses 2 1 95% station intervals [[-0.02083 -0.07779 -0.04437]
+ [ 0.04167  0.02216  0.0239 ]]
+full vs previous wins losses 2 1 95% station intervals [[-0.02083 -0.09027 -0.01001]
+ [ 0.04167  0.20845  0.04379]]
+full vs links wins losses 0 1 95% station intervals [[-0.03125  0.00248  0.003  ]
+ [ 0.       0.03791  0.02995]]
+full vs static wins losses 0 0 95% station intervals [[ 0.      -0.00836 -0.00624]
+ [ 0.       0.00166  0.0009 ]]
+apollo 15 hits [11, 12, 13, 12, 13, 10, 10, 10] new pairs 129 3+ median [ 9.7755   9.34105 10.02325  9.39152  9.38551]
+apollo 16 hits [15, 15, 15, 15, 13, 13, 14, 14] new pairs 41 3+ median [61.82377 61.80287 61.83391 61.82531 23.72542]
+apollo 17 hits [20, 21, 21, 21, 20, 20, 20, 20] new pairs 698 3+ median [0.62411 0.41418 0.55929 0.44376 0.44376]
+rays, landmarks, 3+, pairs, cross, gained/lost vs static [11342  2494   871  6706   868   727  1293]
+static vs joint decision changes [0]
+favors truth, tie, eligible, all links [29  7 51 52]
+favors truth, tie, eligible, all geometry [18  7 51 52]
+favors truth, tie, eligible, all static [22  7 51 52]
+favors truth, tie, eligible, all joint [22  7 51 52]
+pivot links geometry joint final
+907 [4.303903 3.77535  4.16422  3.691516 4.044848]
+278 [0.727986 0.514072 0.718997 0.541366 0.551085]
+apollo 52 hits NLL Brier ECE confidence correct>90% accepted
+sky 46 0.61394 0.15335 0.05956 0.90233 34 34
+graph 48 0.50502 0.11051 0.07249 0.90655 37 37
+previous 49 0.49199 0.09858 0.0479 0.90601 36 36
+uot 48 0.49628 0.10279 0.04533 0.90654 36 36
+links 46 0.76684 0.17065 0.06435 0.92129 36 36
+geometry 43 0.76781 0.2371 0.11106 0.92126 36 39
+static 44 0.7508 0.22288 0.08349 0.91966 36 39
+joint 44 0.71338 0.20719 0.1097 0.91503 36 40
+full vs pivot wins losses 1 3 95% station intervals [[-0.09091 -0.06384 -0.04659]
+ [ 0.       0.29773  0.17399]]
+full vs previous wins losses 1 6 95% station intervals [[-0.19643  0.02775  0.0057 ]
+ [ 0.       0.44396  0.22729]]
+full vs links wins losses 1 3 95% station intervals [[-0.12727 -0.38206 -0.0666 ]
+ [ 0.03774  0.2306   0.16807]]
+full vs static wins losses 0 0 95% station intervals [[ 0.      -0.10039 -0.0461 ]
+ [ 0.       0.00353  0.00359]]

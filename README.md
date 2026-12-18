@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Global landmark discovery](discovery/README.md) recognized 48/48 complete simulated sweeps and 44/52 Apollo panoramas. The added evidence favored the correct station in 22 of 44 informative Apollo comparisons.
+
 [Unbalanced landmark transport](association/README.md) changed the preferred landmark for 11 of 11,342 Apollo observations. It matched the graph at 48/52 panoramas and missed one correction made by the earlier robust bundle.
 
 [Continuous bundle adjustment](continuous/README.md) reduced median bearing error from 0.681° to 0.223° on 278 withheld tracks with three or more views. Apollo 17 supplied 234 of these. Fitting shared landmarks with fixed or moving cameras gave identical station decisions (49/52).
