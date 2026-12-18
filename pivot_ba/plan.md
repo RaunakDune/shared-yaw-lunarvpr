@@ -1,0 +1,7 @@
+# Pivot experiment
+
+Fit all numeric parameters on simulated data. From the 48 even-block simulations select inverse range prior width by the mean of sweep median prediction errors on withheld tracks. Fit separate inverse temperatures to station scores. Test odd blocks (48 sweeps), then all 52 Apollo panoramas. Reuse the existing horizon proposals and visual overlap graph. Apollo findings motivated the pivot model. This is a new frozen comparison on previously studied missions.
+
+For each sweep hold out tracks by a deterministic random fifth. Compare pure rotation and forward horizontal lever arm bundle adjustment on identical training matches. Estimate all camera rotations, landmark directions, inverse ranges and a single sweep radius bounded to [0,0.9] m. Assume 1.6 m eye height. Test 1.4 and 1.8 m as sensitivity. Test zero translation separately. Predict later withheld rays from the first sighting using the fitted rotations and a ground-plane range proxy. Primary geometric endpoint is the change of within-sweep median angular prediction error. Report the known-site panorama bias as a separate diagnostic.
+
+For localization, pass relative rotations for adjacent pairs with four or more common training tracks to the same terrain optimizer with fixed simulation parameters. Compare pivot to pure rotation and no links, one decision per panorama. Report strict hits, log loss, Brier, expected calibration error, confidence and 20,000 station bootstrap replicates within each region or mission. No Apollo refit or model selection.
