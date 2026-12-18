@@ -1,0 +1,5 @@
+# Landmark reassignment protocol
+
+Use the continuous study inputs and whole-track exclusions unchanged. Tune only on regions 0, 2, 4, 6. Average station log loss equally over regions and full and split sequences. Compare five (entropy, marginal penalty, diagonal prior) triples and four positive logit weights in experiment.py. Keep zero as the graph control. Select one setting for all missions and matched controls.
+
+After sealing, run odd regions in both protocols separately, then the fixed Apollo 15, 16 and 17 benchmark. Compare strict station hits and log loss, Brier score and calibration error. Include the earlier robust bundle with its original calibration. Isolate fixed assignment, diagonal mass attenuation, row normalization, approximate balanced transport and relaxed transport with the same new score. Record withheld bearing errors at common station proposals and after the final relaxed update. Inspect synthetic association quality separately. No Apollo selection, threshold tuning or mission-specific overrides. Prior experiments used these benchmarks.
