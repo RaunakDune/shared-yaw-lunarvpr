@@ -1,0 +1,3 @@
+# Surface experiment
+
+Calibrate on simulation blocks 0, 2, 4, 6 only. Select the local factor weight from 0.5, 2 and 6 by lowest calibrated station log loss. Fit the same temperature procedure separately to each control. Lock parameters and code before scoring odd blocks or Apollo. Use all prior panoramas and prior track split. Primary comparison is joint versus pivot, with unique station hits, log loss and Brier differences, bootstrapped by station within mission. Compare against no rotation links, one more pose refinement, fixed rotations, flat ground and reversed local relief. Report simulated ranges and attitude errors at winning hypotheses. No Apollo ground truth for depth or attitude. The missions are previously studied. No Apollo selection or refit.
