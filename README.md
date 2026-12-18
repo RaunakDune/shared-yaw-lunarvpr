@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+The [elevation and joint adjustment study](adjustment/README.md) found smaller elevation bias with upper-half image features in all 28 eligible paired sweeps. Joint adjustment identified 46 of 52 Apollo panoramas. Searching the same observer positions without linking camera rotations identified 47.
+
 The [reconstructed horizon study](spectral/README.md) registered overlapping photographs and matched the resulting profiles by circular correlation. Using all available frames, it identified 11 of 52 panoramas compared with 46 for independent score pooling. The report includes example reconstructions and the tests of rotation invariance.
 
 For [panorama localization](panorama/README.md), twelve evenly spaced views per sweep identified 46 of 52 Apollo panoramas with shared position and lighting. Pooling individual scores identified 45, and sharing position alone identified 46. Each panorama supplied one decision. The table below reports individual-image results.

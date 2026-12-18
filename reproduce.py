@@ -21,6 +21,7 @@ for folder, scripts in {
     "multiscale": ["ms_eval.py", "ms_check.py", "summary.py"],
     "panorama": ["sequence.py", "checks.py"],
     "spectral": ["study.py", "checks.py", "profiles.py", "diagnostic.py"],
+    "adjustment": ["bias.py", "pivot.py", "verify_adjustment.py", "experiment.py", "residuals.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)

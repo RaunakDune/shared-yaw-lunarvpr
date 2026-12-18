@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="660" viewBox="0 0 820 660">
+<title>Absolute horizon elevation bias by image feature location</title>
+<rect width="100%" height="100%" fill="#fafaf8"/>
+<g font-family="Arial,sans-serif" fill="#173345">
+<text x="28" y="38" font-size="23" font-weight="700">Feature location changes the recovered elevation</text>
+<text x="28" y="64" font-size="14" font-weight="400">Each line compares the same camera pairs in one Apollo sweep. Absolute bias in degrees.</text>
+<circle cx="145" cy="93" r="5" fill="#007975"/>
+<text x="158" y="98" font-size="14" font-weight="400">Upper half</text>
+<circle cx="305" cy="93" r="5" fill="#ae4a24"/>
+<text x="318" y="98" font-size="14" font-weight="400">Lower half</text>
+<path d="M140.0 117V590" stroke="#cfd9df"/>
+<text x="133.0" y="609" font-size="14" font-weight="400">0°</text>
+<path d="M297.5 117V590" stroke="#cfd9df"/>
+<text x="290.5" y="609" font-size="14" font-weight="400">5°</text>
+<path d="M455.0 117V590" stroke="#cfd9df"/>
+<text x="448.0" y="609" font-size="14" font-weight="400">10°</text>
+<path d="M612.5 117V590" stroke="#cfd9df"/>
+<text x="605.5" y="609" font-size="14" font-weight="400">15°</text>
+<path d="M770.0 117V590" stroke="#cfd9df"/>
+<text x="763.0" y="609" font-size="14" font-weight="400">20°</text>
+<text x="26" y="132.0" font-size="15" font-weight="700">Apollo 15</text>
+<path d="M266.009437404897 128.0H460.30358734585207" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="266.009437404897" cy="128.0" r="4.3" fill="#007975"/>
+<circle cx="460.30358734585207" cy="128.0" r="4.3" fill="#ae4a24"/>
+<path d="M295.7145678099084 144.6H609.6432190665471" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="295.7145678099084" cy="144.6" r="4.3" fill="#007975"/>
+<circle cx="609.6432190665471" cy="144.6" r="4.3" fill="#ae4a24"/>
+<path d="M367.59344408231334 161.2H447.3933945750768" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="367.59344408231334" cy="161.2" r="4.3" fill="#007975"/>
+<circle cx="447.3933945750768" cy="161.2" r="4.3" fill="#ae4a24"/>
+<path d="M218.65658973166214 177.8H474.9045739721957" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="218.65658973166214" cy="177.8" r="4.3" fill="#007975"/>
+<circle cx="474.9045739721957" cy="177.8" r="4.3" fill="#ae4a24"/>
+<path d="M291.03515754958124 194.4H398.9129819847914" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="291.03515754958124" cy="194.4" r="4.3" fill="#007975"/>
+<circle cx="398.9129819847914" cy="194.4" r="4.3" fill="#ae4a24"/>
+<path d="M369.11204890071116 211.0H734.2640608173376" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="369.11204890071116" cy="211.0" r="4.3" fill="#007975"/>
+<circle cx="734.2640608173376" cy="211.0" r="4.3" fill="#ae4a24"/>
+<path d="M222.69295866958404 227.60000000000002H593.6399203248831" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="222.69295866958404" cy="227.60000000000002" r="4.3" fill="#007975"/>
+<circle cx="593.6399203248831" cy="227.60000000000002" r="4.3" fill="#ae4a24"/>
+<text x="26" y="248.20000000000002" font-size="15" font-weight="700">Apollo 16</text>
+<path d="M224.57464998350574 244.20000000000002H305.1199823581733" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="224.57464998350574" cy="244.20000000000002" r="4.3" fill="#007975"/>
+<circle cx="305.1199823581733" cy="244.20000000000002" r="4.3" fill="#ae4a24"/>
+<path d="M310.13160263476937 260.8H605.1942713948121" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="310.13160263476937" cy="260.8" r="4.3" fill="#007975"/>
+<circle cx="605.1942713948121" cy="260.8" r="4.3" fill="#ae4a24"/>
+<path d="M183.04095064345438 277.4H390.07453374312945" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="183.04095064345438" cy="277.4" r="4.3" fill="#007975"/>
+<circle cx="390.07453374312945" cy="277.4" r="4.3" fill="#ae4a24"/>
+<path d="M273.31731925684625 294.0H423.9169365903893" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="273.31731925684625" cy="294.0" r="4.3" fill="#007975"/>
+<circle cx="423.9169365903893" cy="294.0" r="4.3" fill="#ae4a24"/>
+<path d="M235.4746452672038 310.6H737.2526723889512" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="235.4746452672038" cy="310.6" r="4.3" fill="#007975"/>
+<circle cx="737.2526723889512" cy="310.6" r="4.3" fill="#ae4a24"/>
+<text x="26" y="331.20000000000005" font-size="15" font-weight="700">Apollo 17</text>
+<path d="M187.16091269978332 327.20000000000005H342.873414484853" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="187.16091269978332" cy="327.20000000000005" r="4.3" fill="#007975"/>
+<circle cx="342.873414484853" cy="327.20000000000005" r="4.3" fill="#ae4a24"/>
+<path d="M172.09650901277593 343.8H433.5295005615692" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="172.09650901277593" cy="343.8" r="4.3" fill="#007975"/>
+<circle cx="433.5295005615692" cy="343.8" r="4.3" fill="#ae4a24"/>
+<path d="M157.2675268441621 360.40000000000003H221.31243615958002" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="157.2675268441621" cy="360.40000000000003" r="4.3" fill="#007975"/>
+<circle cx="221.31243615958002" cy="360.40000000000003" r="4.3" fill="#ae4a24"/>
+<path d="M197.79825708896223 377.0H369.87873490511254" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="197.79825708896223" cy="377.0" r="4.3" fill="#007975"/>
+<circle cx="369.87873490511254" cy="377.0" r="4.3" fill="#ae4a24"/>
+<path d="M205.65508832879738 393.6H234.78243521871218" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="205.65508832879738" cy="393.6" r="4.3" fill="#007975"/>
+<circle cx="234.78243521871218" cy="393.6" r="4.3" fill="#ae4a24"/>
+<path d="M203.56858104208183 410.20000000000005H231.97187832849733" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="203.56858104208183" cy="410.20000000000005" r="4.3" fill="#007975"/>
+<circle cx="231.97187832849733" cy="410.20000000000005" r="4.3" fill="#ae4a24"/>
+<path d="M279.01295100771966 426.8H449.91184265588316" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="279.01295100771966" cy="426.8" r="4.3" fill="#007975"/>
+<circle cx="449.91184265588316" cy="426.8" r="4.3" fill="#ae4a24"/>
+<path d="M259.1585092041497 443.40000000000003H385.3272802616349" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="259.1585092041497" cy="443.40000000000003" r="4.3" fill="#007975"/>
+<circle cx="385.3272802616349" cy="443.40000000000003" r="4.3" fill="#ae4a24"/>
+<path d="M141.82578112543342 460.0H178.7015079889249" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="141.82578112543342" cy="460.0" r="4.3" fill="#007975"/>
+<circle cx="178.7015079889249" cy="460.0" r="4.3" fill="#ae4a24"/>
+<path d="M151.28213550102205 476.6H195.6670830572882" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="151.28213550102205" cy="476.6" r="4.3" fill="#007975"/>
+<circle cx="195.6670830572882" cy="476.6" r="4.3" fill="#ae4a24"/>
+<path d="M278.5168729787921 493.20000000000005H378.69980231234035" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="278.5168729787921" cy="493.20000000000005" r="4.3" fill="#007975"/>
+<circle cx="378.69980231234035" cy="493.20000000000005" r="4.3" fill="#ae4a24"/>
+<path d="M262.8601987819726 509.8H279.8141890426514" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="262.8601987819726" cy="509.8" r="4.3" fill="#007975"/>
+<circle cx="279.8141890426514" cy="509.8" r="4.3" fill="#ae4a24"/>
+<path d="M142.74517204247655 526.4000000000001H351.9350180943031" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="142.74517204247655" cy="526.4000000000001" r="4.3" fill="#007975"/>
+<circle cx="351.9350180943031" cy="526.4000000000001" r="4.3" fill="#ae4a24"/>
+<path d="M294.2754397650932 543.0H414.7938660623171" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="294.2754397650932" cy="543.0" r="4.3" fill="#007975"/>
+<circle cx="414.7938660623171" cy="543.0" r="4.3" fill="#ae4a24"/>
+<path d="M171.17384199853663 559.6H253.95968566107985" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="171.17384199853663" cy="559.6" r="4.3" fill="#007975"/>
+<circle cx="253.95968566107985" cy="559.6" r="4.3" fill="#ae4a24"/>
+<path d="M171.87366694563008 576.2H476.0778341414374" stroke="#8fa2ac" stroke-width="2"/>
+<circle cx="171.87366694563008" cy="576.2" r="4.3" fill="#007975"/>
+<circle cx="476.0778341414374" cy="576.2" r="4.3" fill="#ae4a24"/>
+<text x="28" y="641" font-size="14" font-weight="400">28 of 52 sweeps met the 75% connectivity threshold in both reconstructions.</text>
+</g></svg>
