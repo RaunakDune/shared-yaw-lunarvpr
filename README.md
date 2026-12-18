@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Resolution and multi-baseline geometry](multibase/README.md) identified 47/52 panoramas with native NAC maps for all three missions. Coarsening those maps to 50 m with fixed weights gave the same station decisions. Cross-sweep matches failed a separate scale check.
+
 [Joint landmark and DEM fitting](surface_ba/README.md) reduced median relative range error from 65% to 42% on simulated panoramas compared with flat ground. Both methods identified 48/48 simulated and 46/52 Apollo panoramas.
 
 [Pivot bundle adjustment](pivot_ba/README.md) reduced median held-out bearing error from 0.376° to 0.282° across 52 Apollo panoramas. All station predictions remained unchanged, with 46 correct.
