@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+For [panorama localization](panorama/README.md), twelve evenly spaced views per sweep identified 46 of 52 Apollo panoramas with shared position and lighting. Pooling individual scores identified 45, and sharing position alone identified 46. Each panorama supplied one decision. The table below reports individual-image results.
+
 | Experiment | Comparison | Station or place Recall@1 |
 |---|---|---:|
 | [LunarSim v2](HorizonStudy/README.md), 8,400 queries | NetVLAD → Shared-Yaw on the same backbone | 78.92% → 88.99% |
