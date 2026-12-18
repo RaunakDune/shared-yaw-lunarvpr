@@ -1,0 +1,80 @@
+simulation 1 low {'sky': 11, 'boundary': 11, 'fold': 11, 'rim': 11, 'unoriented': 11, 'terrain': 12, 'ordinary': 11, 'full': 11, 'mirror': 11}
+simulation 1 low_reverse {'sky': 10, 'boundary': 11, 'fold': 10, 'rim': 10, 'unoriented': 10, 'terrain': 10, 'ordinary': 10, 'full': 10, 'mirror': 10}
+simulation 1 high {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 12, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 1 high_reverse {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 12, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 3 low {'sky': 11, 'boundary': 12, 'fold': 11, 'rim': 11, 'unoriented': 12, 'terrain': 7, 'ordinary': 11, 'full': 11, 'mirror': 11}
+simulation 3 low_reverse {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 8, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 3 high {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 7, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 3 high_reverse {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 5, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 5 low {'sky': 11, 'boundary': 12, 'fold': 11, 'rim': 11, 'unoriented': 12, 'terrain': 8, 'ordinary': 12, 'full': 12, 'mirror': 11}
+simulation 5 low_reverse {'sky': 11, 'boundary': 11, 'fold': 11, 'rim': 11, 'unoriented': 11, 'terrain': 6, 'ordinary': 11, 'full': 11, 'mirror': 11}
+simulation 5 high {'sky': 11, 'boundary': 11, 'fold': 11, 'rim': 11, 'unoriented': 11, 'terrain': 6, 'ordinary': 11, 'full': 11, 'mirror': 11}
+simulation 5 high_reverse {'sky': 12, 'boundary': 12, 'fold': 12, 'rim': 12, 'unoriented': 12, 'terrain': 8, 'ordinary': 12, 'full': 12, 'mirror': 12}
+simulation 7 low {'sky': 8, 'boundary': 8, 'fold': 8, 'rim': 8, 'unoriented': 8, 'terrain': 5, 'ordinary': 8, 'full': 8, 'mirror': 8}
+simulation 7 low_reverse {'sky': 8, 'boundary': 8, 'fold': 8, 'rim': 8, 'unoriented': 8, 'terrain': 5, 'ordinary': 7, 'full': 7, 'mirror': 9}
+simulation 7 high {'sky': 6, 'boundary': 8, 'fold': 8, 'rim': 6, 'unoriented': 8, 'terrain': 3, 'ordinary': 9, 'full': 9, 'mirror': 6}
+simulation 7 high_reverse {'sky': 7, 'boundary': 7, 'fold': 8, 'rim': 8, 'unoriented': 8, 'terrain': 3, 'ordinary': 7, 'full': 7, 'mirror': 8}
+low 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 41 0.63076 0.2369 0.12761 0.77899 20 20
+boundary 43 0.50753 0.20497 0.11495 0.818 26 26
+fold 41 0.53831 0.21286 0.1353 0.79793 25 25
+rim 41 0.60085 0.23215 0.09949 0.78393 22 22
+unoriented 43 0.5453 0.20869 0.1097 0.80493 26 26
+terrain 32 1.25064 0.48449 0.20032 0.53287 7 7
+ordinary 42 0.38639 0.16709 0.08061 0.85209 32 32
+full 42 0.41793 0.17642 0.08768 0.82637 28 28
+mirror 41 0.65476 0.24433 0.14467 0.74384 19 19
+full vs sky wins losses 1 0 95% station intervals [[ 0.      -0.35659 -0.09984]
+ [ 0.0625  -0.09412 -0.02658]]
+full vs ordinary wins losses 0 0 95% station intervals [[0.      0.01732 0.00182]
+ [0.      0.04638 0.01712]]
+full vs mirror wins losses 1 0 95% station intervals [[ 0.      -0.36851 -0.10437]
+ [ 0.0625  -0.12604 -0.03693]]
+low_reverse 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 41 0.54626 0.20677 0.09272 0.80133 25 25
+boundary 42 0.54171 0.20433 0.06119 0.82399 28 28
+fold 41 0.44481 0.17211 0.09082 0.81936 27 27
+rim 41 0.5501 0.20754 0.1161 0.80301 25 25
+unoriented 41 0.53437 0.20763 0.10807 0.81492 28 28
+terrain 29 1.39637 0.55526 0.16545 0.49783 6 6
+ordinary 40 0.42513 0.1791 0.09439 0.85583 32 32
+full 40 0.44039 0.18174 0.08832 0.83151 30 30
+mirror 42 0.55742 0.21383 0.14087 0.77755 24 24
+full vs sky wins losses 0 1 95% station intervals [[-0.0625  -0.21535 -0.06386]
+ [ 0.      -0.00673  0.01297]]
+full vs ordinary wins losses 0 0 95% station intervals [[ 0.      -0.00895 -0.00762]
+ [ 0.       0.03795  0.01233]]
+full vs mirror wins losses 0 2 95% station intervals [[-0.10417 -0.23319 -0.07694]
+ [ 0.      -0.00764  0.01134]]
+high 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 41 0.33321 0.14501 0.07949 0.8919 36 36
+boundary 43 0.3073 0.12856 0.04216 0.89889 37 37
+fold 43 0.28303 0.12677 0.07444 0.88726 37 37
+rim 41 0.35072 0.15408 0.06593 0.89443 37 37
+unoriented 43 0.31329 0.13191 0.04002 0.90003 38 38
+terrain 28 1.64797 0.62812 0.1572 0.43956 1 1
+ordinary 44 0.25949 0.12131 0.04686 0.90184 40 40
+full 44 0.26912 0.1216 0.04591 0.89232 38 38
+mirror 41 0.35263 0.1456 0.07212 0.88403 36 36
+full vs sky wins losses 3 0 95% station intervals [[ 0.      -0.11534 -0.04445]
+ [ 0.125   -0.01993 -0.00695]]
+full vs ordinary wins losses 0 0 95% station intervals [[ 0.       0.00228 -0.00378]
+ [ 0.       0.0172   0.00431]]
+full vs mirror wins losses 3 0 95% station intervals [[ 0.      -0.14181 -0.0477 ]
+ [ 0.125   -0.03321 -0.00639]]
+high_reverse 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 43 0.27307 0.10918 0.04835 0.90883 37 37
+boundary 43 0.28637 0.11676 0.04677 0.91278 37 37
+fold 44 0.23306 0.09495 0.04108 0.90834 38 38
+rim 44 0.29788 0.11544 0.06005 0.90713 38 38
+unoriented 44 0.2864 0.11566 0.04833 0.91535 39 39
+terrain 28 1.55659 0.59797 0.18838 0.49426 4 4
+ordinary 43 0.25391 0.10921 0.03424 0.92172 39 39
+full 43 0.25697 0.10822 0.04391 0.91082 39 39
+mirror 44 0.28277 0.10888 0.08588 0.8985 36 36
+full vs sky wins losses 0 0 95% station intervals [[ 0.      -0.05431 -0.0088 ]
+ [ 0.       0.01609  0.00601]]
+full vs ordinary wins losses 0 0 95% station intervals [[ 0.      -0.00777 -0.00592]
+ [ 0.       0.01289  0.003  ]]
+full vs mirror wins losses 0 1 95% station intervals [[-0.0625  -0.08243 -0.01463]
+ [ 0.       0.02906  0.01572]]

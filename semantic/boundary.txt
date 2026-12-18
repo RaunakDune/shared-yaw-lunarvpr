@@ -1,0 +1,42 @@
+grid 15 boundary, reflected hits 9 9
+grid 16 boundary, reflected hits 12 10
+grid 17 boundary, reflected hits 19 18
+grid 52 hits NLL Brier ECE confidence correct>90% accepted
+sky 34 0.74811 0.28854 0.08804 0.72819 19 19
+boundary 40 0.75927 0.30025 0.05517 0.77225 20 21
+reflected 37 0.78175 0.31938 0.09782 0.74932 18 18
+unoriented 39 0.7933 0.32482 0.12865 0.75364 20 21
+full vs sky wins losses 7 1 95% station intervals [[ 0.      -0.10697 -0.05378]
+ [ 0.26316  0.12768  0.07532]]
+full vs reflected wins losses 4 1 95% station intervals [[-0.01961 -0.08755 -0.06749]
+ [ 0.13462  0.04781  0.03242]]
+full vs unoriented wins losses 1 0 95% station intervals [[ 0.      -0.08292 -0.05307]
+ [ 0.0566   0.01732  0.0067 ]]
+raw 15 boundary, reflected hits 10 10
+raw 16 boundary, reflected hits 13 13
+raw 17 boundary, reflected hits 19 19
+raw 52 hits NLL Brier ECE confidence correct>90% accepted
+sky 34 0.74389 0.28877 0.06395 0.73341 20 20
+boundary 42 0.74014 0.28628 0.06872 0.79474 20 21
+reflected 42 0.7378 0.29188 0.08856 0.77144 20 21
+unoriented 40 0.77555 0.30903 0.08558 0.77017 20 21
+full vs sky wins losses 9 1 95% station intervals [[ 0.      -0.14276 -0.08662]
+ [ 0.32759  0.13588  0.07946]]
+full vs reflected wins losses 0 0 95% station intervals [[ 0.      -0.06258 -0.04934]
+ [ 0.       0.07341  0.03974]]
+full vs unoriented wins losses 2 0 95% station intervals [[ 0.      -0.08724 -0.0573 ]
+ [ 0.09615  0.0152   0.00779]]
+shift 15 boundary, reflected hits 10 12
+shift 16 boundary, reflected hits 12 12
+shift 17 boundary, reflected hits 19 18
+shift 52 hits NLL Brier ECE confidence correct>90% accepted
+sky 36 0.76585 0.29175 0.06487 0.73621 20 20
+boundary 41 0.75402 0.2841 0.05302 0.78551 22 22
+reflected 42 0.75511 0.29763 0.09893 0.77558 19 19
+unoriented 41 0.79588 0.30431 0.09871 0.76638 22 22
+full vs sky wins losses 6 1 95% station intervals [[-0.02041 -0.12778 -0.07035]
+ [ 0.23636  0.10489  0.05242]]
+full vs reflected wins losses 1 2 95% station intervals [[-0.08    -0.05426 -0.05295]
+ [ 0.03846  0.05831  0.02762]]
+full vs unoriented wins losses 0 0 95% station intervals [[ 0.      -0.07283 -0.0407 ]
+ [ 0.      -0.01195  0.00087]]

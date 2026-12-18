@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Terrain landmarks under changing sunlight](semantic/README.md) identified 36/52 fiducial-masked Apollo panoramas. Skyline plus depth boundaries reached 40/52, but reflected terrain gave similar results.
+
 [Appearance-conditioned landmark discovery](appearance/README.md) identified 47/52 Apollo panoramas. Removing two nearby matches from a single Apollo 15 image pair erased the only gain over independent camera proposals.
 
 [Global landmark discovery](discovery/README.md) recognized 48/48 complete simulated sweeps and 44/52 Apollo panoramas. The added evidence favored the correct station in 22 of 44 informative Apollo comparisons.
