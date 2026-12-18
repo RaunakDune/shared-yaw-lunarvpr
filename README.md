@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Appearance-conditioned landmark discovery](appearance/README.md) identified 47/52 Apollo panoramas. Removing two nearby matches from a single Apollo 15 image pair erased the only gain over independent camera proposals.
+
 [Global landmark discovery](discovery/README.md) recognized 48/48 complete simulated sweeps and 44/52 Apollo panoramas. The added evidence favored the correct station in 22 of 44 informative Apollo comparisons.
 
 [Unbalanced landmark transport](association/README.md) changed the preferred landmark for 11 of 11,342 Apollo observations. It matched the graph at 48/52 panoramas and missed one correction made by the earlier robust bundle.

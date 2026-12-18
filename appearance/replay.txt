@@ -1,0 +1,167 @@
+simulation ['pivot', 'uniform', 'shuffle', 'static', 'joint', 'verified_uniform', 'verified_shuffle', 'verified_static', 'verified_joint']
+1 hits [12, 12, 12, 12, 12, 12, 12, 12, 12] verified fitting 0
+3 hits [12, 12, 12, 12, 12, 12, 12, 12, 12] verified fitting 4
+5 hits [12, 12, 12, 12, 12, 12, 12, 12, 12] verified fitting 0
+7 hits [11, 11, 11, 11, 11, 11, 11, 11, 11] verified fitting 0
+frames detections fitting heldout [   576 220336  13092   3858]
+uniform same-center within .5 deg / same-center / all accepted [ 0  0 37]
+shuffle same-center within .5 deg / same-center / all accepted [ 0  0 36]
+static same-center within .5 deg / same-center / all accepted [ 0  0 40]
+joint same-center within .5 deg / same-center / all accepted [ 0  0 42]
+joint links groups landmarks three-plus moving groups [13092    48    41     1    28]
+joint favors truth / tie / alternative / outside top two [26  0 22  0]
+verified_uniform same-center within .5 deg / same-center / all accepted [0 0 0]
+verified_shuffle same-center within .5 deg / same-center / all accepted [0 0 1]
+verified_static same-center within .5 deg / same-center / all accepted [0 0 1]
+verified_joint same-center within .5 deg / same-center / all accepted [0 0 1]
+verified_joint links groups landmarks three-plus moving groups [4 2 1 0 2]
+verified_joint favors truth / tie / alternative / outside top two [ 2 46  0  0]
+heldout pivot/joint/verified 3858 [88.35093752 88.35104567 88.35093752]
+heldout pivot/joint/verified 8 [93.27050903 93.27061439 93.27050903]
+simulation 48 hits NLL Brier ECE confidence correct>90% accepted
+sky 47 0.06387 0.03398 0.0364 0.9702 44 44
+uniform 47 0.06045 0.0317 0.03611 0.96844 44 44
+shuffle 47 0.06046 0.03171 0.03602 0.96858 44 44
+static 47 0.05853 0.03034 0.03558 0.96806 44 44
+joint 47 0.05854 0.03035 0.03558 0.96807 44 44
+verified_uniform 47 0.06386 0.03398 0.03639 0.97021 44 44
+verified_shuffle 47 0.06385 0.03398 0.03639 0.97022 44 44
+verified_static 47 0.06385 0.03398 0.03639 0.97022 44 44
+verified_joint 47 0.06385 0.03398 0.03639 0.97022 44 44
+paired joint
+full vs pivot wins losses 0 0 95% station intervals [[ 0.      -0.01815 -0.01203]
+ [ 0.       0.00164  0.00088]]
+full vs uniform wins losses 0 0 95% station intervals [[ 0.00e+00 -5.42e-03 -3.82e-03]
+ [ 0.00e+00  8.00e-05  2.00e-05]]
+full vs static wins losses 0 0 95% station intervals [[ 0.e+00 -1.e-05 -1.e-05]
+ [ 0.e+00  5.e-05  4.e-05]]
+paired verified_joint
+full vs pivot wins losses 0 0 95% station intervals [[ 0.e+00 -5.e-05 -0.e+00]
+ [ 0.e+00  0.e+00  0.e+00]]
+full vs verified_uniform wins losses 0 0 95% station intervals [[ 0.e+00 -1.e-05 -0.e+00]
+ [ 0.e+00  0.e+00  0.e+00]]
+full vs verified_static wins losses 0 0 95% station intervals [[ 0. -0. -0.]
+ [ 0.  0.  0.]]
+split ['pivot', 'uniform', 'shuffle', 'static', 'joint', 'verified_uniform', 'verified_shuffle', 'verified_static', 'verified_joint']
+1 hits [20, 20, 20, 20, 20, 20, 20, 20, 20] verified fitting 15
+3 hits [24, 24, 24, 24, 24, 24, 24, 24, 24] verified fitting 18
+5 hits [21, 21, 21, 21, 21, 21, 21, 21, 21] verified fitting 6
+7 hits [20, 20, 20, 20, 20, 20, 20, 20, 20] verified fitting 13
+frames detections fitting heldout [   576 220336  13429   3736]
+uniform same-center within .5 deg / same-center / all accepted [13 14 57]
+shuffle same-center within .5 deg / same-center / all accepted [ 8  8 31]
+static same-center within .5 deg / same-center / all accepted [27 29 74]
+joint same-center within .5 deg / same-center / all accepted [29 32 80]
+joint links groups landmarks three-plus moving groups [13429    96    78     2    44]
+joint favors truth / tie / alternative / outside top two [54  0 34  8]
+verified_uniform same-center within .5 deg / same-center / all accepted [21 21 21]
+verified_shuffle same-center within .5 deg / same-center / all accepted [27 27 29]
+verified_static same-center within .5 deg / same-center / all accepted [29 29 30]
+verified_joint same-center within .5 deg / same-center / all accepted [29 29 30]
+verified_joint links groups landmarks three-plus moving groups [52 15 30  0 10]
+verified_joint favors truth / tie / alternative / outside top two [11 74  3  8]
+heldout pivot/joint/verified 3736 [90.00990749 90.00990749 90.00990749]
+heldout pivot/joint/verified 4 [0.16719684 0.11545951 0.16719684]
+split 96 hits NLL Brier ECE confidence correct>90% accepted
+sky 85 0.49441 0.16634 0.05131 0.86865 68 69
+uniform 85 0.49391 0.16698 0.06291 0.86878 68 68
+shuffle 85 0.49426 0.16722 0.06293 0.86814 68 68
+static 85 0.49439 0.16735 0.06279 0.86846 68 68
+joint 85 0.49428 0.16733 0.06281 0.86858 68 68
+verified_uniform 85 0.49382 0.16627 0.05189 0.86923 68 69
+verified_shuffle 85 0.49372 0.16627 0.05198 0.86932 68 69
+verified_static 85 0.49375 0.16627 0.05196 0.8693 68 69
+verified_joint 85 0.49374 0.16627 0.05196 0.8693 68 69
+paired joint
+full vs pivot wins losses 0 0 95% station intervals [[ 0.      -0.0056  -0.00138]
+ [ 0.       0.00412  0.00317]]
+full vs uniform wins losses 0 0 95% station intervals [[ 0.      -0.00058 -0.00014]
+ [ 0.       0.00133  0.00089]]
+full vs static wins losses 0 0 95% station intervals [[ 0.0e+00 -2.7e-04 -1.3e-04]
+ [ 0.0e+00  0.0e+00  9.0e-05]]
+paired verified_joint
+full vs pivot wins losses 0 0 95% station intervals [[ 0.      -0.00166 -0.00018]
+ [ 0.      -0.       0.     ]]
+full vs verified_uniform wins losses 0 0 95% station intervals [[ 0.0e+00 -1.9e-04 -1.0e-05]
+ [ 0.0e+00  0.0e+00  0.0e+00]]
+full vs verified_static wins losses 0 0 95% station intervals [[ 0. -0. -0.]
+ [ 0. -0. -0.]]
+interleaved ['pivot', 'uniform', 'shuffle', 'static', 'joint', 'verified_uniform', 'verified_shuffle', 'verified_static', 'verified_joint']
+1 hits [21, 21, 21, 21, 21, 21, 21, 21, 21] verified fitting 93
+3 hits [22, 22, 22, 23, 23, 23, 24, 24, 24] verified fitting 22
+5 hits [23, 23, 23, 23, 23, 23, 23, 23, 23] verified fitting 38
+7 hits [19, 20, 20, 20, 20, 20, 20, 20, 20] verified fitting 44
+frames detections fitting heldout [   576 220336  13635   4039]
+uniform same-center within .5 deg / same-center / all accepted [46 50 74]
+shuffle same-center within .5 deg / same-center / all accepted [18 21 46]
+static same-center within .5 deg / same-center / all accepted [ 76  86 116]
+joint same-center within .5 deg / same-center / all accepted [ 94 105 142]
+joint links groups landmarks three-plus moving groups [13635    96   140     2    53]
+joint favors truth / tie / alternative / outside top two [58  0 32  6]
+verified_uniform same-center within .5 deg / same-center / all accepted [61 65 65]
+verified_shuffle same-center within .5 deg / same-center / all accepted [65 69 70]
+verified_static same-center within .5 deg / same-center / all accepted [65 69 70]
+verified_joint same-center within .5 deg / same-center / all accepted [65 69 70]
+verified_joint links groups landmarks three-plus moving groups [197  32  70   0  18]
+verified_joint favors truth / tie / alternative / outside top two [23 62  5  6]
+heldout pivot/joint/verified 4039 [87.57118544 87.58846361 87.58850688]
+heldout pivot/joint/verified 87 [0.27186253 0.36052227 0.27186253]
+interleaved 96 hits NLL Brier ECE confidence correct>90% accepted
+sky 85 0.3698 0.16183 0.04868 0.86866 64 65
+uniform 86 0.35134 0.15869 0.04998 0.86714 65 66
+shuffle 86 0.35252 0.15879 0.04373 0.86612 64 65
+static 87 0.34713 0.15768 0.06036 0.86733 65 66
+joint 87 0.34409 0.15613 0.05543 0.86855 65 66
+verified_uniform 87 0.30636 0.13607 0.0554 0.86763 64 64
+verified_shuffle 88 0.30073 0.13145 0.0707 0.8692 65 65
+verified_static 88 0.30314 0.13327 0.06806 0.86768 65 65
+verified_joint 88 0.30276 0.13309 0.06779 0.86796 65 65
+paired joint
+full vs pivot wins losses 2 0 95% station intervals [[ 0.      -0.06195 -0.01573]
+ [ 0.05208  0.00067  0.00272]]
+full vs uniform wins losses 1 0 95% station intervals [[ 0.      -0.01602 -0.00681]
+ [ 0.03125 -0.00014  0.00095]]
+full vs static wins losses 0 0 95% station intervals [[ 0.00e+00 -7.08e-03 -4.13e-03]
+ [ 0.00e+00 -1.80e-04  4.00e-05]]
+paired verified_joint
+full vs pivot wins losses 3 0 95% station intervals [[ 0.      -0.17665 -0.07345]
+ [ 0.0625   0.0024   0.00232]]
+full vs verified_uniform wins losses 1 0 95% station intervals [[ 0.      -0.01963 -0.01503]
+ [ 0.03125  0.01035  0.00707]]
+full vs verified_static wins losses 0 0 95% station intervals [[ 0.      -0.00112 -0.00053]
+ [ 0.       0.       0.     ]]
+apollo ['pivot', 'uniform', 'shuffle', 'static', 'joint', 'verified_uniform', 'verified_shuffle', 'verified_static', 'verified_joint']
+15 hits [11, 11, 12, 12, 12, 11, 11, 11, 11] verified fitting 66
+16 hits [15, 15, 15, 15, 15, 14, 14, 14, 14] verified fitting 14
+17 hits [20, 20, 20, 20, 20, 20, 20, 20, 20] verified fitting 478
+frames detections fitting heldout [  1184 418683  18220   5834]
+joint links groups landmarks three-plus moving groups [18220    52   543   121    43]
+joint favors truth / tie / alternative / outside top two [37  0 14  1]
+verified_joint links groups landmarks three-plus moving groups [558  29 323  54  19]
+verified_joint favors truth / tie / alternative / outside top two [18 22 11  1]
+heldout pivot/joint/verified 5834 [82.50187972 82.62222535 82.47838176]
+heldout pivot/joint/verified 265 [0.35512065 0.46623032 0.51167268]
+apollo 52 hits NLL Brier ECE confidence correct>90% accepted
+sky 46 0.61394 0.15335 0.05956 0.90233 34 34
+uniform 46 0.60128 0.14499 0.07258 0.89677 36 36
+shuffle 47 0.60591 0.14813 0.05063 0.89799 35 35
+static 47 0.60207 0.14592 0.06796 0.89399 35 35
+joint 47 0.60591 0.14929 0.06966 0.896 35 35
+verified_uniform 45 0.61053 0.15492 0.06835 0.89912 34 34
+verified_shuffle 45 0.66006 0.17664 0.06036 0.90539 34 35
+verified_static 45 0.66698 0.17914 0.06309 0.90583 34 35
+verified_joint 45 0.66984 0.18057 0.0635 0.90622 34 35
+paired joint
+full vs pivot wins losses 1 0 95% station intervals [[ 0.      -0.02989 -0.01951]
+ [ 0.0566   0.01161  0.01158]]
+full vs uniform wins losses 1 0 95% station intervals [[ 0.      -0.00178 -0.00143]
+ [ 0.0566   0.01375  0.01257]]
+full vs static wins losses 0 0 95% station intervals [[ 0.      -0.00087 -0.00038]
+ [ 0.       0.01059  0.00857]]
+paired verified_joint
+full vs pivot wins losses 0 1 95% station intervals [[-0.06    -0.01871 -0.01558]
+ [ 0.       0.18993  0.09951]]
+full vs verified_uniform wins losses 0 0 95% station intervals [[ 0.      -0.00302 -0.00311]
+ [ 0.       0.1595   0.06752]]
+full vs verified_static wins losses 0 0 95% station intervals [[ 0.00e+00 -2.00e-05 -3.00e-05]
+ [ 0.00e+00  8.70e-03  4.12e-03]]

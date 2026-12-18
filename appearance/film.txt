@@ -1,0 +1,20 @@
+15 calibrated frames 0 of 261
+joint links before/after 3835 3624 changed 1 masked hits 11
+verified_joint links before/after 66 64 changed 0 masked hits 11
+Apollo 15 group 4 correct after matched random deletion 3 of 100
+Apollo 15 group 4 correct after unrestricted random deletion 95 of 100
+Unmasked station 7 minus 8 log odds 0.04694738014663358
+Single deletions reversing decision 0 of 49
+omitted edge 4539 frames [159 179] pixels [[168.3 165.8]
+ [ 69.4 261.6]] near [ True  True] ratio distance votes [0.8   0.122 2.   ] log odds 0.01978
+omitted edge 4540 frames [159 179] pixels [[169.3 164.9]
+ [264.6 283.1]] near [ True False] ratio distance votes [0.809 0.119 2.   ] log odds 0.02321
+omitted edge 4856 frames [175 193] pixels [[467.8 365.4]
+ [ 67.1 354.3]] near [False  True] ratio distance votes [0.758 0.379 2.   ] log odds 0.04695
+two-edge omission [4539 4540] ['AS15-92-12420' 'AS15-82-11048'] log odds -0.004047035730735615 winner 8
+16 calibrated frames 143 of 348
+joint links before/after 5115 4778 changed 0 masked hits 15
+verified_joint links before/after 14 14 changed 0 masked hits 14
+17 calibrated frames 210 of 575
+joint links before/after 9270 8734 changed 0 masked hits 20
+verified_joint links before/after 478 444 changed 0 masked hits 20
