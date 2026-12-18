@@ -28,6 +28,7 @@ for folder, scripts in {
     "metric": ["checks.py", "study.py", "audit.py"],
     "geograph": ["checks.py", "evaluate_graph.py", "audit.py", "validation.py"],
     "continuous": ["checks.py", "study_fit.py", "audit_fit.py", "labels_check.py"],
+    "association": ["checks.py", "experiment.py", "audit.py", "synthetic_audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
