@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Continuous bundle adjustment](continuous/README.md) reduced median bearing error from 0.681° to 0.223° on 278 withheld tracks with three or more views. Apollo 17 supplied 234 of these. Fitting shared landmarks with fixed or moving cameras gave identical station decisions (49/52).
+
 [Geographic pose graph](geograph/README.md) identified 49/52 Apollo panoramas versus 46/52 independently. A single message pass identified 50/52. The graph used other panoramas from the same mission, with no station labels supplied to the solver.
 
 [Joint near and distant terrain](metric/README.md) recovered the distance between station centers within a factor of two on 192/464 directed comparisons versus 31/464 for flat ground. It tied the pivot model at 46/52 panoramas and worsened confidence scores. Station centers are proxies for camera positions.
