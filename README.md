@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Distant skyline landmarks](distant/README.md) gave 45/52 correct with explicit terrain visibility and 46/52 with independent pivot localization. A separate heading search recognized 8/52 using distant landmarks and 11/52 using all ranges.
+
 [Geographic validation](geoval/README.md) found 49/52 correct with the original graph, 48/52 after excluding other panoramas at the query station and 46/52 with a 1 km exclusion. At 1 km both original and fiducial-masked graphs made the same choices as independent localization.
 
 [Masked multiview comparison](marginal/README.md) found 48/52 correct Apollo panoramas for both the pose graph and robust bundle. Summing over camera attitudes and selecting the best path both reached 44/52.
