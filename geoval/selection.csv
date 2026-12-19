@@ -1,0 +1,7 @@
+kind,mission,stations,selections,minimum,mean,maximum
+original,15,9,18,8,8.333333333333334,9
+original,16,11,24,11,11.0,11
+original,17,11,1536,9,10.333333333333334,11
+masked,15,9,18,7,7.222222222222222,8
+masked,16,11,24,10,10.5,11
+masked,17,11,1536,9,10.354166666666666,11

@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Geographic validation](geoval/README.md) found 49/52 correct with the original graph, 48/52 after excluding other panoramas at the query station and 46/52 with a 1 km exclusion. At 1 km both original and fiducial-masked graphs made the same choices as independent localization.
+
 [Masked multiview comparison](marginal/README.md) found 48/52 correct Apollo panoramas for both the pose graph and robust bundle. Summing over camera attitudes and selecting the best path both reached 44/52.
 
 [Terrain landmarks under changing sunlight](semantic/README.md) identified 36/52 fiducial-masked Apollo panoramas. Skyline plus depth boundaries reached 40/52, but reflected terrain gave similar results.
