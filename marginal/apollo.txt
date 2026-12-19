@@ -1,0 +1,35 @@
+boundary absolute drift 0.00018052011728286743 over 1e-5 3 of 2349
+bundle links, train tracks, held out, fallback 17 597 150 []
+15 rotations 211 {'full': 10, 'sky': 10, 'independent': 10, 'map': 10, 'mirror': 11, 'free': 10, 'pivot': 11, 'graph': 11, 'bundle': 11}
+boundary absolute drift 4.9173831939697266e-06 over 1e-5 0 of 3828
+bundle links, train tracks, held out, fallback 16 392 98 []
+16 rotations 297 {'full': 13, 'sky': 12, 'independent': 11, 'map': 13, 'mirror': 13, 'free': 13, 'pivot': 15, 'graph': 16, 'bundle': 16}
+boundary absolute drift 0.00010295957326889038 over 1e-5 3 of 6325
+bundle links, train tracks, held out, fallback 39 2232 558 []
+17 rotations 462 {'full': 21, 'sky': 20, 'independent': 21, 'map': 21, 'mirror': 21, 'free': 21, 'pivot': 20, 'graph': 21, 'bundle': 21}
+apollo 52 hits NLL Brier ECE confidence correct>90% accepted
+full 44 0.89587 0.25767 0.09848 0.91998 35 38
+sky 42 0.88637 0.26598 0.11376 0.92145 36 40
+independent 42 0.98545 0.27565 0.12597 0.89963 34 37
+map 44 0.91708 0.25278 0.08943 0.92222 36 39
+mirror 45 0.87872 0.25951 0.1496 0.91342 34 37
+free 44 0.89587 0.25767 0.09848 0.91998 35 38
+pivot 46 0.6884 0.19674 0.1139 0.89892 31 34
+graph 48 0.5818 0.1318 0.05365 0.90768 35 35
+bundle 48 0.57086 0.12482 0.04333 0.91972 35 35
+full vs sky wins losses 2 0 95% station intervals [[ 0.      -0.1147  -0.08188]
+ [ 0.09259  0.11395  0.04521]]
+full vs independent wins losses 3 1 95% station intervals [[-0.03636 -0.2165  -0.05661]
+ [ 0.10909  0.01684  0.02022]]
+full vs map wins losses 0 0 95% station intervals [[ 0.      -0.07403 -0.01131]
+ [ 0.       0.01607  0.02145]]
+full vs mirror wins losses 0 1 95% station intervals [[-0.0566  -0.04682 -0.03976]
+ [ 0.       0.08809  0.03424]]
+full vs free wins losses 0 0 95% station intervals [[0. 0. 0.]
+ [0. 0. 0.]]
+full vs pivot wins losses 1 3 95% station intervals [[-0.11111 -0.02258 -0.0372 ]
+ [ 0.02174  0.47215  0.16932]]
+full vs graph wins losses 0 4 95% station intervals [[-0.14894  0.08033  0.03852]
+ [-0.01852  0.59178  0.22997]]
+full vs bundle wins losses 0 4 95% station intervals [[-0.14894  0.08747  0.04196]
+ [-0.01852  0.60882  0.24421]]

@@ -1,0 +1,38 @@
+simulation 1 usable frames 99 rotation links 27 linked groups 9 of 12
+reflected max and count exceeding .001 0.0 0
+boundary drift max, both channels over 1e-5 0.0 0
+reflection substitution max confidence delta 0.0
+simulation 3 usable frames 124 rotation links 21 linked groups 10 of 12
+reflected max and count exceeding .001 0.0 0
+boundary drift max, both channels over 1e-5 0.0 0
+reflection substitution max confidence delta 0.0
+simulation 5 usable frames 131 rotation links 0 linked groups 0 of 12
+reflected max and count exceeding .001 0.0 0
+boundary drift max, both channels over 1e-5 0.0 0
+reflection substitution max confidence delta 0.0
+simulation 7 usable frames 140 rotation links 1 linked groups 1 of 12
+reflected max and count exceeding .001 0.0 0
+boundary drift max, both channels over 1e-5 0.0 0
+reflection substitution max confidence delta 0.0
+groups, linked groups, links [48 20 49]
+archive substitution full decision changes 0, max confidence delta 0.0
+apollo 15 usable frames 242 rotation links 211 linked groups 14 of 14
+reflected max and count exceeding .001 0.0006259661 0
+boundary drift max, both channels over 1e-5 0.0006259661 5
+reflection substitution max confidence delta 2.8823622311158204e-07
+checked masked endpoints within, across 38895 1848
+bundle old vs masked changed 2
+apollo 16 usable frames 336 rotation links 297 linked groups 16 of 16
+reflected max and count exceeding .001 1.5743077e-05 0
+boundary drift max, both channels over 1e-5 1.5743077e-05 1
+reflection substitution max confidence delta 4.924675998108086e-07
+checked masked endpoints within, across 50565 1146
+bundle old vs masked changed 1
+apollo 17 usable frames 530 rotation links 462 linked groups 22 of 22
+reflected max and count exceeding .001 0.0012566745 1
+boundary drift max, both channels over 1e-5 0.0012566745 5
+reflection substitution max confidence delta 1.659321086755483e-06
+checked masked endpoints within, across 104380 16922
+bundle old vs masked changed 0
+groups, linked groups, links [ 52  52 970]
+archive substitution full decision changes 0, max confidence delta 1.994967698037975e-06

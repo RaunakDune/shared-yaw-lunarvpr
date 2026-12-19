@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Masked multiview comparison](marginal/README.md) found 48/52 correct Apollo panoramas for both the pose graph and robust bundle. Summing over camera attitudes and selecting the best path both reached 44/52.
+
 [Terrain landmarks under changing sunlight](semantic/README.md) identified 36/52 fiducial-masked Apollo panoramas. Skyline plus depth boundaries reached 40/52, but reflected terrain gave similar results.
 
 [Appearance-conditioned landmark discovery](appearance/README.md) identified 47/52 Apollo panoramas. Removing two nearby matches from a single Apollo 15 image pair erased the only gain over independent camera proposals.

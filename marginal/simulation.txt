@@ -1,0 +1,21 @@
+1 rotations 27 {'full': 11, 'sky': 11, 'independent': 11, 'map': 11, 'mirror': 11, 'free': 11}
+3 rotations 21 {'full': 12, 'sky': 12, 'independent': 12, 'map': 12, 'mirror': 12, 'free': 12}
+5 rotations 0 {'full': 11, 'sky': 11, 'independent': 11, 'map': 11, 'mirror': 11, 'free': 11}
+7 rotations 1 {'full': 7, 'sky': 7, 'independent': 7, 'map': 7, 'mirror': 7, 'free': 7}
+simulation 48 hits NLL Brier ECE confidence correct>90% accepted
+full 41 0.44687 0.18378 0.08892 0.93145 40 41
+sky 41 0.483 0.17856 0.08021 0.9245 38 39
+independent 41 0.45527 0.18874 0.09334 0.92882 40 41
+map 41 0.46066 0.18985 0.09027 0.93651 40 41
+mirror 41 0.48918 0.18857 0.08769 0.93312 40 41
+free 41 0.44687 0.18378 0.08892 0.93145 40 41
+full vs sky wins losses 0 0 95% station intervals [[ 0.      -0.14248 -0.01096]
+ [ 0.       0.04749  0.02125]]
+full vs independent wins losses 0 0 95% station intervals [[ 0.      -0.02192 -0.01331]
+ [ 0.      -0.00014  0.     ]]
+full vs map wins losses 0 0 95% station intervals [[ 0.      -0.03896 -0.01442]
+ [ 0.       0.00764  0.00059]]
+full vs mirror wins losses 0 0 95% station intervals [[ 0.      -0.11661 -0.0187 ]
+ [ 0.       0.01972  0.00597]]
+full vs free wins losses 0 0 95% station intervals [[0. 0. 0.]
+ [0. 0. 0.]]

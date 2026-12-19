@@ -1,0 +1,8 @@
+simulation conditioned on labeled station
+usable, changed mode, median max mass, median effective modes 494 32 [0.96468958 1.07347254]
+within 5 degrees: top sky, posterior mode, any retained mode [307 306 353] median errors [0.675 0.694 0.508]
+usable, changed mode, median max mass, median effective modes 79 6 [0.99945382 1.00109308]
+within 5 degrees: top sky, posterior mode, any retained mode [47 50 54] median errors [0.476 0.425 0.412]
+apollo conditioned on labeled station
+usable, changed mode, median max mass, median effective modes 1108 124 [0.99988698 1.00022607]
+usable, changed mode, median max mass, median effective modes 1073 122 [0.99995573 1.00008855]
