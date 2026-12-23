@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Dense lunar neighborhoods](neighborhoods/README.md) cover 144 stations in 12 non-Apollo NAC terrain models. Distance conditioning identified 75/144 held-out synthetic panoramas and preserved all 46/52 correct Apollo decisions.
+
 [Marginalized rendering and geographic hard negatives](discriminate/README.md) reached 48/48 on held-out simulation and 45/52 on masked Apollo panoramas. The median selected competitor was 4.02 km away during calibration and 0.60 km away on Apollo.
 
 [Joint inverse rendering](inverse/README.md) identified 45/52 masked Apollo panoramas compared with 46/52 for independent pivot localization. Fitting the Sun and attitude improved image agreement at both correct and competing stations.
