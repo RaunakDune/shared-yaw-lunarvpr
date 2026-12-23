@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Marginalized rendering and geographic hard negatives](discriminate/README.md) reached 48/48 on held-out simulation and 45/52 on masked Apollo panoramas. The median selected competitor was 4.02 km away during calibration and 0.60 km away on Apollo.
+
 [Joint inverse rendering](inverse/README.md) identified 45/52 masked Apollo panoramas compared with 46/52 for independent pivot localization. Fitting the Sun and attitude improved image agreement at both correct and competing stations.
 
 [Distant skyline landmarks](distant/README.md) gave 45/52 correct with explicit terrain visibility and 46/52 with independent pivot localization. A separate heading search recognized 8/52 using distant landmarks and 11/52 using all ranges.
