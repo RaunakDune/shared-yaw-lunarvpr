@@ -1,0 +1,9 @@
+# Marginalized rendering with geographic competitors
+
+Use the frozen independent pivot hypotheses from the inverse study, with no cross-panorama links. Hold out odd simulation regions and masked Apollo 15, 16 and 17. These missions have appeared in previous studies. Keep all stations and the original eight image slots per panorama.
+
+Integrate scores over a uniform discrete prior spanning regional or local terrain, seven shared rotation perturbations, sixteen Sun directions and two response exponents. Local terrain uses the synthetic fine-scale map or archived NAC cutouts. The rendering evidence is log mean exp of scaled alignment, divided by the scale. Subtract a fitted fraction of the same evidence for reflected photographs. This is a generalized Bayesian score based on correlation.
+
+Fit scale, reflection subtraction and additive weight on simulated regions 0, 2, 4 and 6 only. Minimize half full-list log loss plus half pairwise logistic loss against the most competitive pivot among the three geographically nearest wrong sites. Refit using full-list loss alone. Compare a separately calibrated grid maximum, the earlier optimized renderer, the pivot baseline and rendering without pivot logits. Also hold parameters fixed while restricting to each terrain scale, zero rotation, arithmetic mean, maximum, no reflection subtraction or reversed image orientation. Include zero in weight search and retain positive variants for diagnosis.
+
+Primary comparison is paired top-one versus pivot on 52 masked panoramas. Report log loss, Brier, confidence, station-weighted accuracy and a descriptive paired interval with 20,000 station resamples within mission, seed 14513. Count exact ties as misses. Report geographic pair results separately including distance in km and pair loss. Target identity determines competitors only for calibration and evaluation, never inference. Check archived pivot and optimized outputs. Freeze before scoring odd regions or Apollo.
