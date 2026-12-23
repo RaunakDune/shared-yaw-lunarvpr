@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Robust active localization](robust_active/README.md) identified 41/52 masked Apollo panoramas with six frames, tying farthest spacing. A movement penalty calibrated on simulation exceeded its travel target on Apollo terrain.
+
 [Active view selection](active/README.md) identified 35/52 masked Apollo panoramas from six photographs. Spreading six photographs around the sweep identified 41/52. Simulated movement added little over choosing a new heading.
 
 [Geographic observability](observability/README.md) placed five of six masked pivot errors in the most ambiguous quarter of station pairs. The pivot recovered 24/52 stations from centered quarter sequences and 46/52 from full panoramas.
