@@ -97,6 +97,7 @@ def make(m):
         query=tb.noise(src,step,rng)
         ids=[1,4,7,10]
     else:
+        tb.m=m
         tr.setup(m)
         ids=range(len(tr.positions))
     with Pool(4) as pool:results=pool.map(station,ids)
