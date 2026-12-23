@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Three-way selective refinement](threeway/README.md) identified more reliable simulated camera offsets. It scored 45/52 on masked Apollo panoramas, one below the pivot baseline.
+
 [Cross-view position fitting](crossview/README.md) improved held-out image agreement at the true station. The continuous estimator identified 44/52 masked Apollo panoramas, compared with 46/52 for the pivot baseline.
 
 [Dense lunar neighborhoods](neighborhoods/README.md) cover 144 stations in 12 non-Apollo NAC terrain models. Distance conditioning identified 75/144 held-out synthetic panoramas and preserved all 46/52 correct Apollo decisions.
