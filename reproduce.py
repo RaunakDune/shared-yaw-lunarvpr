@@ -47,6 +47,7 @@ for folder, scripts in {
     "horizon_design": ["study.py", "audit.py"],
     "decoder_design": ["design.py", "audit.py", "diagnose.py"],
     "contrast": ["replay.py", "audit.py"],
+    "dense_learning": ["study.py", "audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)

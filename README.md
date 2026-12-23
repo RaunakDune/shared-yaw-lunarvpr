@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Dense geometric learning](dense_learning/README.md) tied its matched skyline control at 43/52 masked Apollo panoramas. Differentiable shading improved some simulated geometry estimates but did not establish a station recognition advantage.
+
 [Terrain-conditioned contrastive retrieval](contrast/README.md) identified 42/52 masked Apollo panoramas with Shared-Yaw, tying skyline alone and verified NetVLAD. Verified DINOv2 identified 44/52. Removing the shared heading constraint left every terrain-head station choice unchanged.
 
 [Decoder-based frame planning](decoder_design/README.md) identified 37/52 masked Apollo panoramas with six frames and 43/52 with eight. Terrain improved score forecasts, but their average within-panorama correlation with realized loss was only 0.092.
