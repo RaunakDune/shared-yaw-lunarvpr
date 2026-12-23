@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Range-aware landmark learning](range_learning/README.md) improved simulated near-field shortlist recall with range weighting alone. The full reconstruction model identified 41/52 masked Apollo panoramas versus 43/52 for the skyline baseline.
+
 [Joint metric reprojection](metric_reprojection/README.md) tied the skyline baseline at 43/52 masked Apollo panoramas. Mean horizontal error on 48 held-out simulated sweeps was 33.30 m versus 33.06 m at the station center.
 
 [Dense geometric learning](dense_learning/README.md) tied its matched skyline control at 43/52 masked Apollo panoramas. Differentiable shading improved some simulated geometry estimates but did not establish a station recognition advantage.

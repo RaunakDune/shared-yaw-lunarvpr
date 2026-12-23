@@ -49,6 +49,7 @@ for folder, scripts in {
     "contrast": ["replay.py", "audit.py"],
     "dense_learning": ["study.py", "audit.py"],
     "metric_reprojection": ["study.py", "audit.py"],
+    "range_learning": ["study.py", "audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)

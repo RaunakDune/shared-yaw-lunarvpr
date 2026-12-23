@@ -1,0 +1,8 @@
+Maximum Jacobian difference 8.365080557126703e-07
+Schur complement and monotonicity checks passed.
+Training region, visible and near pairs 0 766 601
+Training region, visible and near pairs 1 975 64
+Training region, visible and near pairs 3 966 902
+Training region, visible and near pairs 5 465 262
+Training region, visible and near pairs 7 1886 456
+Training region, visible and near pairs 9 391 190
