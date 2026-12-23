@@ -35,6 +35,7 @@ for folder, scripts in {
     "marginal": ["checks.py", "recheck.py", "audit_chain.py", "support.py", "replay_bundle.py"],
     "geoval": ["validation_geo.py", "audit_geo.py", "edge_audit.py"],
     "distant": ["replay.py", "audit_far.py", "diagnose.py"],
+    "inverse": ["score.py", "audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
