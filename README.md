@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Joint metric reprojection](metric_reprojection/README.md) tied the skyline baseline at 43/52 masked Apollo panoramas. Mean horizontal error on 48 held-out simulated sweeps was 33.30 m versus 33.06 m at the station center.
+
 [Dense geometric learning](dense_learning/README.md) tied its matched skyline control at 43/52 masked Apollo panoramas. Differentiable shading improved some simulated geometry estimates but did not establish a station recognition advantage.
 
 [Terrain-conditioned contrastive retrieval](contrast/README.md) identified 42/52 masked Apollo panoramas with Shared-Yaw, tying skyline alone and verified NetVLAD. Verified DINOv2 identified 44/52. Removing the shared heading constraint left every terrain-head station choice unchanged.

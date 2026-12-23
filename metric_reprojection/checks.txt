@@ -1,0 +1,8 @@
+Identity projection maximum pixel error 0.0001068115234375
+Pose derivative check passed
+Exact correspondences, fixed angles True center error after 20 steps (m) 2.584532
+Exact correspondences, fixed angles False center error after 20 steps (m) 1.6489041
+region, valid pairs, median shift (px), share over 32 px 0 19098 146.05691528320312 0.7453660368919373
+region, valid pairs, median shift (px), share over 32 px 2 34847 8.006526947021484 0.3794300854206085
+region, valid pairs, median shift (px), share over 32 px 4 23819 84.92071533203125 0.6194214820861816
+region, valid pairs, median shift (px), share over 32 px 6 22484 66.93778228759766 0.5980252623558044
