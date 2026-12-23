@@ -1,0 +1,7 @@
+# Joint inverse rendering
+
+Use even simulated regions 0, 2, 4 and 6 only to fit weights by station log loss. Each region supplies 12 panoramas in one lighting condition, respectively low, reversed low, high and reversed high. Freeze before odd paired lighting conditions in separate regions and before masked Apollo 15, 16 and 17. The missions have been examined previously.
+
+Evaluate each panorama independently in the full mission station list. Initialize from the prior pivot solution for each station and fix the best simulated-prior offset. Select eight evenly spaced reliable frames, permitting repetitions for short sequences. Use the regional grid for all stations. Fit a shared Sun direction and a shared small rotation from interior appearance and depth edges. Evaluate the best objective from initialization and ten Adam updates. Use the same additive weight for initialization, fixed camera correction, no cast shadows and horizontally reflected photographs. Include the fitted rendering score without additive pivot logits, retaining its pose initialization.
+
+Primary endpoint is paired station accuracy against independent pivot. Report wins, losses, log loss, Brier, confidence and equal-station accuracy. Use 20,000 descriptive paired station bootstrap draws within regions with seed 1823. Report Sun errors at the true simulated station and fit improvement. Check against published pivot predictions. No Apollo tuning or relabeling. The best weight may be zero. Use the best strictly positive weight for ablations.
