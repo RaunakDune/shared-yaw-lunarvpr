@@ -1,0 +1,7 @@
+# Metric reprojection protocol
+
+Initialize from the previous simulation-trained rendering descriptor. Train on new translated views in regions 0,2,4,6 only. Use archived separate even-region sweeps for score calibration. Hold out odd regions and Apollo 15,16,17. These missions appeared in previous studies. Use the same fiducial-masked patches and masked skyline poses as dense_learning.
+
+Primary position metric is mean horizontal error relative to the known station on 48 held-out simulated panoramas. Select the weaker or stronger camera translation penalty by this criterion on even regions. Also report medians, fractions improved, end-to-end spherical errors including station mistakes and a simulation-only true-angle diagnostic. Never infer real metric precision from Apollo station labels.
+
+Primary Apollo test is exact station hits on 52 grouped panoramas versus the matched skyline baseline. Compare frozen center and attitude, adjustable attitude only, the earlier rendering descriptor, circularly permuted landmark scores, no direct skyline score and both position priors. Fit positive evidence scales and softmax temperature by simulation log loss. Include equal-weight controls using the primary model coefficients without additional fitting. Report paired changes and station-cluster resampling within missions. The true-angle diagnostic receives ground truth only for simulated regions in a separate solve after inference. No optimization or calibration on Apollo labels.
