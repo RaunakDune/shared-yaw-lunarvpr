@@ -40,6 +40,7 @@ for folder, scripts in {
     "neighborhoods": ["fit.py", "audit.py", "diagnose.py"],
     "crossview": ["score_cv.py", "audit.py", "agreement.py"],
     "threeway": ["select_cv.py", "audit.py", "rivals.py"],
+    "counterfactual": ["counter.py", "audit.py", "diagnostic.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
