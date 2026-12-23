@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Geographic observability](observability/README.md) placed five of six masked pivot errors in the most ambiguous quarter of station pairs. The pivot recovered 24/52 stations from centered quarter sequences and 46/52 from full panoramas.
+
 [Counterfactual predictive evidence](counterfactual/README.md) preserved all 52 Apollo station choices. A control with zero station evidence predicted which image match improved almost as often as the full model.
 
 [Three-way selective refinement](threeway/README.md) identified more reliable simulated camera offsets. It scored 45/52 on masked Apollo panoramas, one below the pivot baseline.
