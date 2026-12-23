@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Terrain-conditioned contrastive retrieval](contrast/README.md) identified 42/52 masked Apollo panoramas with Shared-Yaw, tying skyline alone and verified NetVLAD. Verified DINOv2 identified 44/52. Removing the shared heading constraint left every terrain-head station choice unchanged.
+
 [Decoder-based frame planning](decoder_design/README.md) identified 37/52 masked Apollo panoramas with six frames and 43/52 with eight. Terrain improved score forecasts, but their average within-panorama correlation with realized loss was only 0.092.
 
 [Finite-horizon planning](horizon_design/README.md) identified 34/52 masked Apollo panoramas from six frames versus 41/52 for greedy selection. In matched terrain simulations, saving a move for the last look improved the use of a limited travel budget.

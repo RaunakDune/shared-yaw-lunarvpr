@@ -46,6 +46,7 @@ for folder, scripts in {
     "robust_active": ["study.py", "audit.py", "budget.py"],
     "horizon_design": ["study.py", "audit.py"],
     "decoder_design": ["design.py", "audit.py", "diagnose.py"],
+    "contrast": ["replay.py", "audit.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
