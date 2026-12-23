@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Cross-view position fitting](crossview/README.md) improved held-out image agreement at the true station. The continuous estimator identified 44/52 masked Apollo panoramas, compared with 46/52 for the pivot baseline.
+
 [Dense lunar neighborhoods](neighborhoods/README.md) cover 144 stations in 12 non-Apollo NAC terrain models. Distance conditioning identified 75/144 held-out synthetic panoramas and preserved all 46/52 correct Apollo decisions.
 
 [Marginalized rendering and geographic hard negatives](discriminate/README.md) reached 48/48 on held-out simulation and 45/52 on masked Apollo panoramas. The median selected competitor was 4.02 km away during calibration and 0.60 km away on Apollo.
