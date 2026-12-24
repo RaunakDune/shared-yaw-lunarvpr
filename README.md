@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Robust geographic evidence](robust_evidence/README.md) found that heavy-tailed errors improved the fit to masked Apollo observations. The simulation-trained spatial model assigned zero weight to map relief. Its forced-signal control gained 0.065 bits per panorama over uniform guessing, with a station bootstrap interval spanning zero.
+
 [Short-baseline terrain observability](relief_limits/README.md) separates relief sensitivity from geographic recognition. A local model predicted much stronger station discrimination than the masked Apollo observations supported. The accompanying stereo simulation measures how target range and camera separation affect recovery.
 
 [Joint camera and terrain bundle adjustment](joint_gp/README.md) slightly reduced simulated pose errors. Forced terrain scoring and a fresh skyline search with corrected rotations both preserved all masked Apollo station decisions, including the robust bundle's 48/52.
