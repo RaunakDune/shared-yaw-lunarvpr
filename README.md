@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Five-viewpoint acquisition](coverage/README.md) reduced simulated sweeps without visible sampled landmarks from 16 to 9 of 48. Dense learned weighting identified 42/52 masked Apollo panoramas versus 43/52 for skyline alone.
+
 [Independent distant and near-field matchers](dual/README.md) identified 42/52 masked Apollo panoramas with simulation-calibrated gating and 41/52 with both stages active. The skyline baseline identified 43/52.
 
 [Range-aware landmark learning](range_learning/README.md) improved simulated near-field shortlist recall with range weighting alone. The full reconstruction model identified 41/52 masked Apollo panoramas versus 43/52 for the skyline baseline.
