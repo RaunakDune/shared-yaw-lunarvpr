@@ -1,0 +1,7 @@
+# Local observability of relief
+
+Use the previous simulation and reserved track split. Fit bearing noise, non-map scatter and camera prior scales in blocks 0 and 2 and select a station coefficient by log loss on 4 and 6. Every positive tested weight hurt calibration, so the calibrated classifier keeps the pivot. Report unit-weight scoring, center-only terrain scores and reflected terrain separately. Use blocks 1,3,5,7 and masked Apollo 15,16,17 once settings are fixed.
+
+Retain connected tracks with nominal 2 to 80 m ranges. Compare exact, constrained and unconstrained pose using the same linearization. Test the pure rotation and unanchored plane null spaces. Primary endpoint is the number of eigenvalues at least one after whitening a 0.25 m RMS smooth relief field of correlation length twice the map cell size. Also report 0.5 m and 1 m, wave response, Gaussian channel diagnostics and actual decisions. Geographic diagnostics are conditional on supplied templates and image-derived attitudes. Do not interpret them as universal limits.
+
+In simulation use ideal identified targets in a centered rectified stereo rig with 49 degree field of view. Vary separation from zero to 16 m, counting field exits, negative disparities and zero baseline as failures. Report fractions within 2 m and 5 m horizontal range error for four distance bands. Compare exact and perturbed geometry. The diagnostic assumes target identity and clear lines of sight.
