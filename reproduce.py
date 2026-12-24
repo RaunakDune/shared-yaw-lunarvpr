@@ -53,6 +53,7 @@ for folder, scripts in {
     "dual": ["study.py", "audit.py"],
     "coverage": ["study.py", "audit.py"],
     "structure": ["replay.py"],
+    "ground_gp": ["replay.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)

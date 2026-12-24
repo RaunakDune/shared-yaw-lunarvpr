@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Ground-constrained Bayesian inverse depth](ground_gp/README.md) predicted 78.3% of held-out Apollo bearings within tolerance versus 83.1% for flat ground. Adding its terrain scores reduced robust bundle recognition from 48 to 46 of 52 panoramas.
+
 [Triangulated terrain relief](structure/README.md) preserved all 46/52 masked pivot decisions that were correct and fixed none of the errors. Adding relief to the robust bundle reduced recognition from 48 to 47. A flat-ground model predicted the final observation of a track more often than unconstrained triangulation.
 
 [Five-viewpoint acquisition](coverage/README.md) reduced simulated sweeps without visible sampled landmarks from 16 to 9 of 48. Dense learned weighting identified 42/52 masked Apollo panoramas versus 43/52 for skyline alone.
