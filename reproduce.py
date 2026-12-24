@@ -55,6 +55,7 @@ for folder, scripts in {
     "structure": ["replay.py"],
     "ground_gp": ["replay.py"],
     "joint_gp": ["replay.py"],
+    "relief_limits": ["replay.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)

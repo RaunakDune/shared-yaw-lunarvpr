@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Short-baseline terrain observability](relief_limits/README.md) separates relief sensitivity from geographic recognition. A local model predicted much stronger station discrimination than the masked Apollo observations supported. The accompanying stereo simulation measures how target range and camera separation affect recovery.
+
 [Joint camera and terrain bundle adjustment](joint_gp/README.md) slightly reduced simulated pose errors. Forced terrain scoring and a fresh skyline search with corrected rotations both preserved all masked Apollo station decisions, including the robust bundle's 48/52.
 
 [Ground-constrained Bayesian inverse depth](ground_gp/README.md) predicted 78.3% of held-out Apollo bearings within tolerance versus 83.1% for flat ground. Adding its terrain scores reduced robust bundle recognition from 48 to 46 of 52 panoramas.
