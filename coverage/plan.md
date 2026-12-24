@@ -1,0 +1,5 @@
+# Five-viewpoint acquisition
+
+Regions 0,1,3,5 train the shared patch model. Regions 7,9 select station and position weights separately from a fixed grid by mean log loss and mean horizontal error. Use pose noise from the earlier local diagnostic. Evaluation uses regions 2,4,6,8,10,11 and masked Apollo 15,16,17. Reuse fixed skyline hypotheses and historical groups. No Apollo position labels.
+
+Primary comparison is multi versus sky on Apollo panorama hits and bits. Compare center, center64, equal (same 256 sampled rays as center divided over five viewpoints), multi64, plain without predicted reliability and shifted patch associations. Same score weights for all arms. The additional equal-budget and shifted controls were finalized after the first simulation calibration and before testing. Report paired station bootstrap intervals by mission. Count visible and correctly shortlisted map rays at the true heading in simulation separately from retrieval. Report true-site expected horizontal position error with both weights.
