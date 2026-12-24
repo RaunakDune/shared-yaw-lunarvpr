@@ -68,7 +68,13 @@ def transform(e,tau):
         xy=e['xy'];d=np.linalg.norm(xy[:,None]-xy[None],axis=2)
         K=np.exp(-d/8)*(e['part'][:,None]==e['part'][None])
         B=np.c_[B,tau*A@np.linalg.cholesky(K+np.eye(len(K))*1e-9)]
-    Q,s,_=np.linalg.svd(B,full_matrices=False)
+    try:
+        Q,s,_=np.linalg.svd(B,full_matrices=False)
+    except np.linalg.LinAlgError:
+        # Same symmetric inverse square root via the left Gram matrix.
+        if not np.isfinite(B).all():raise
+        lam,Q=np.linalg.eigh(B@B.T)
+        s=np.sqrt(lam.clip(0))
     def apply(X):return X-Q@((1-1/np.sqrt(1+s*s))[:,None]*(Q.T@X))
     V=apply(np.column_stack([y,A]))
     return V[:,0],V[:,1:],float(np.log1p(s*s).sum()/2)
