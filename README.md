@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Cast shadows and gradient polarity](cast_shadow/README.md) identified 43/52 masked Apollo panoramas with the skyline score. Local shading alone and displaced shadows gave identical station choices. Signed gradients recovered the simulated Sun's azimuth in 29/48 cases versus 11/48 for unsigned gradients. The masked robust bundle remained ahead at 48/52.
+
 [Multiscale unbalanced transport](morph_ot/README.md) identified 42/52 masked Apollo panoramas with the skyline score, versus 41/52 for skyline alone. Balanced transport and reflected terrain made the same correction. On simulation, the full model recovered the closest solar azimuth bin on 26/48 sweeps given the true site.
 
 [Robust geographic evidence](robust_evidence/README.md) found that heavy-tailed errors improved the fit to masked Apollo observations. The simulation-trained spatial model assigned zero weight to map relief. Its forced-signal control gained 0.065 bits per panorama over uniform guessing, with a station bootstrap interval spanning zero.
