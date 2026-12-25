@@ -59,6 +59,7 @@ for folder, scripts in {
     "robust_evidence": ["replay.py"],
     "morph_ot": ["study.py", "audit.py", "diagnostic.py"],
     "cast_shadow": ["study.py", "audit.py", "diagnostic.py"],
+    "orientation": ["horizons.py", "study.py", "audit.py", "diagnose.py", "control.py", "paired_light.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
