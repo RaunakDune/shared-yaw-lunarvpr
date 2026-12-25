@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="536" viewBox="0 0 960 536">
+<title>Station fixes per attempt under four stopping rules</title>
+<rect width="960" height="536" fill="#f6f8fb"/>
+<g font-family="Arial,sans-serif" fill="#192e44">
+<text x="28" y="36" font-size="25" font-weight="700">What happens when the system can decline a fix?</text>
+<rect x="30" y="59" width="17" height="14" fill="#087469"/>
+<text x="54" y="72" font-size="16" font-weight="400">Correct</text>
+<rect x="173" y="59" width="17" height="14" fill="#bc4923"/>
+<text x="197" y="72" font-size="16" font-weight="400">Wrong</text>
+<rect x="317" y="59" width="17" height="14" fill="#dbe3ed"/>
+<text x="341" y="72" font-size="16" font-weight="400">Abstained</text>
+<text x="678" y="72" font-size="15" font-weight="400">Counts in the same order</text>
+<text x="30" y="108" font-size="19" font-weight="700">Masked Apollo 15, 16 and 17   /   52 attempts</text>
+<text x="30" y="141" font-size="16" font-weight="400">First fix at 0.75</text>
+<rect x="200" y="124" width="259.61538461538464" height="23" fill="#087469"/>
+<rect x="459.61538461538464" y="124" width="62.30769230769231" height="23" fill="#bc4923"/>
+<rect x="521.9230769230769" y="124" width="218.07692307692307" height="23" fill="#dbe3ed"/>
+<text x="775" y="141" font-size="16" font-weight="600">25</text>
+<text x="830" y="141" font-size="16" font-weight="600">6</text>
+<text x="890" y="141" font-size="16" font-weight="600">21</text>
+<text x="30" y="179" font-size="16" font-weight="400">First fix at 0.90</text>
+<rect x="200" y="162" width="197.30769230769232" height="23" fill="#087469"/>
+<rect x="397.3076923076923" y="162" width="31.153846153846153" height="23" fill="#bc4923"/>
+<rect x="428.46153846153845" y="162" width="311.53846153846155" height="23" fill="#dbe3ed"/>
+<text x="775" y="179" font-size="16" font-weight="600">19</text>
+<text x="830" y="179" font-size="16" font-weight="600">3</text>
+<text x="890" y="179" font-size="16" font-weight="600">30</text>
+<text x="30" y="217" font-size="16" font-weight="400">First fix at 0.99</text>
+<rect x="200" y="200" width="83.07692307692308" height="23" fill="#087469"/>
+<rect x="283.0769230769231" y="200" width="0.0" height="23" fill="#bc4923"/>
+<rect x="283.0769230769231" y="200" width="456.9230769230769" height="23" fill="#dbe3ed"/>
+<text x="775" y="217" font-size="16" font-weight="600">8</text>
+<text x="830" y="217" font-size="16" font-weight="600">0</text>
+<text x="890" y="217" font-size="16" font-weight="600">44</text>
+<text x="30" y="255" font-size="16" font-weight="400">Frame six at 0.75*</text>
+<rect x="200" y="238" width="218.07692307692307" height="23" fill="#087469"/>
+<rect x="418.0769230769231" y="238" width="41.53846153846154" height="23" fill="#bc4923"/>
+<rect x="459.61538461538464" y="238" width="280.38461538461536" height="23" fill="#dbe3ed"/>
+<text x="775" y="255" font-size="16" font-weight="600">21</text>
+<text x="830" y="255" font-size="16" font-weight="600">4</text>
+<text x="890" y="255" font-size="16" font-weight="600">27</text>
+<text x="30" y="317" font-size="19" font-weight="700">South polar simulation below 1 degree   /   144 attempts</text>
+<text x="30" y="350" font-size="16" font-weight="400">First fix at 0.75</text>
+<rect x="200" y="333" width="52.5" height="23" fill="#087469"/>
+<rect x="252.5" y="333" width="33.75" height="23" fill="#bc4923"/>
+<rect x="286.25" y="333" width="453.75" height="23" fill="#dbe3ed"/>
+<text x="775" y="350" font-size="16" font-weight="600">14</text>
+<text x="830" y="350" font-size="16" font-weight="600">9</text>
+<text x="890" y="350" font-size="16" font-weight="600">121</text>
+<text x="30" y="388" font-size="16" font-weight="400">First fix at 0.90</text>
+<rect x="200" y="371" width="30.0" height="23" fill="#087469"/>
+<rect x="230.0" y="371" width="0.0" height="23" fill="#bc4923"/>
+<rect x="230.0" y="371" width="510.0" height="23" fill="#dbe3ed"/>
+<text x="775" y="388" font-size="16" font-weight="600">8</text>
+<text x="830" y="388" font-size="16" font-weight="600">0</text>
+<text x="890" y="388" font-size="16" font-weight="600">136</text>
+<text x="30" y="426" font-size="16" font-weight="400">First fix at 0.99</text>
+<rect x="200" y="409" width="3.75" height="23" fill="#087469"/>
+<rect x="203.75" y="409" width="0.0" height="23" fill="#bc4923"/>
+<rect x="203.75" y="409" width="536.25" height="23" fill="#dbe3ed"/>
+<text x="775" y="426" font-size="16" font-weight="600">1</text>
+<text x="830" y="426" font-size="16" font-weight="600">0</text>
+<text x="890" y="426" font-size="16" font-weight="600">143</text>
+<text x="30" y="464" font-size="16" font-weight="400">Frame six at 0.75*</text>
+<rect x="200" y="447" width="45.0" height="23" fill="#087469"/>
+<rect x="245.0" y="447" width="3.75" height="23" fill="#bc4923"/>
+<rect x="248.75" y="447" width="491.25" height="23" fill="#dbe3ed"/>
+<text x="775" y="464" font-size="16" font-weight="600">12</text>
+<text x="830" y="464" font-size="16" font-weight="600">1</text>
+<text x="890" y="464" font-size="16" font-weight="600">131</text>
+<text x="30" y="516" font-size="15" font-weight="400">* Exploratory replay. Each bar includes all attempts. The polar sample repeats 48 stations at three Sun angles.</text>
+</g></svg>
