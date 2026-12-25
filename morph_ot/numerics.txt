@@ -1,0 +1,6 @@
+mean transported mass 0.5671185043767052
+envelope directional error 4.0226820080535575e-07
+full cost discrepancy vs 180 steps 2.9753977059954195e-13
+balanced max row L1 discrepancy 0.00022857350469808121
+balanced max col L1 discrepancy 1.8041124150158794e-16
+balanced cost discrepancy vs 180 steps 5.073389352266977e-05
