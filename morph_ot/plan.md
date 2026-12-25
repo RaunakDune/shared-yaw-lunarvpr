@@ -1,0 +1,5 @@
+# Multiscale image transport and shared illumination
+
+Learn six cost weights from the four masked solar variants of simulation regions 0 and 2. Use 4 and 6 to calibrate station coefficients for a shared Sun over 16 azimuth and elevation combinations. Use the single best archived masked skyline attitude at each frame and candidate for every arm. Use the existing region-indexed variant on 1, 3, 5, 7 and masked photographs on Apollo 15, 16, 17.
+
+The primary comparison is full multiscale unbalanced transport plus skyline against the matched top-pose skyline on panorama accuracy and log loss. The secondaries include independent method calibration and identical-coefficient controls, balanced transport, aligned cells, unordered patches, axial versus signed channels, single scales, equal weights, reflected rendering, averaging and independent solar inference. Also add the full and reflected increments to the frozen masked robust bundle. Report conditional solar recovery on simulation and paired station bootstrap intervals by mission. No test-based tuning.
