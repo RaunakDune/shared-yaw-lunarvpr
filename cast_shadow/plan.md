@@ -1,0 +1,7 @@
+# Frozen comparison
+
+Train on regions 0 and 2, calibrate on 4 and 6, test on 1, 3, 5 and 7, then score masked Apollo 15, 16 and 17 once. Each development region contributes four illuminations of the same 12 sweeps. Each simulation test region contributes one lighting condition. All regions and missions have been used in previous research. The freeze applies to this experiment.
+
+Primary comparison is full versus sky and local. Report panorama top-1, true-station log loss in bits and Brier score. A claim of useful cast geometry also requires improvement over shifted shadows and reversed shadow polarity at the same gain. Compare signed and unsigned matching, a single rendered intensity gradient, boundary-only evidence, fixed pose, independent lighting and uniform averaging. Equal standardized weights check for training collapse. Report the best strictly positive full gain in common-gain controls if calibration disables the cue. Bundle fusion is secondary and uses the same calibrated full increment. Exact top ties count as failures.
+
+The solar diagnostic supplies the true simulated station and measures nearest azimuth bin and correct elevation separately for informative sweeps. No Apollo illumination labels enter the study. Bootstrap paired differences by resampling stations within each mission, retaining all panoramas per draw. Intervals are descriptive given repeated use of this benchmark.
