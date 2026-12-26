@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Two-station verification with image-measured camera rotations](verify/README.md) confirmed 13 of 52 masked Apollo panoramas, with 11 correct. Tracking through intermediate photographs required 17.75 images on average. With six images alone the method issued no fixes. Neither subdegree south polar simulation set had complete visual rotation chains.
+
 [Terrain prediction and a withheld confirmation view](confirm/README.md) produced five correct fixes in 52 masked Apollo attempts and thirteen in 144 new south polar simulations. No wrong fix passed, but coverage stayed below 10% on both tests. Illumination helped predict overall visibility more than it helped choose a specific view.
 
 [Active sensing and abstention](visibility/README.md) gave 25 correct fixes and six errors in 52 Apollo attempts. Below 1 degree of Sun elevation, the system gave 14 correct fixes and nine errors in 144 simulated south polar sweeps. Waiting until frame six reduced the polar errors to one while retaining 12 correct fixes in an exploratory replay.
