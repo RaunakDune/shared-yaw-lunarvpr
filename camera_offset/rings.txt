@@ -1,0 +1,14 @@
+Apollo 11, 12, 14 (new film) complete turns 7 {11: 1, 12: 5, 14: 1}
+  nom_rotation  excess turn median 41.6, median size 41.6, range 34.0 to 59.9 | full residual median 44.4, median size 44.4, range 39.8 to 60.8
+  cal_rotation  excess turn median 24.1, median size 24.1, range 9.6 to 38.1 | full residual median 28.6, median size 28.6, range 18.6 to 43.7
+  nom_offset    excess turn median 27.4, median size 27.4, range 18.2 to 36.0 | full residual median 27.4, median size 27.4, range 18.2 to 36.6
+  cal_offset    excess turn median 1.8, median size 1.8, range -0.3 to 14.2 | full residual median 2.8, median size 2.8, range 2.4 to 14.3
+  offset closer than rotation in 7 of 7 Wilcoxon signed rank p (two sided) 0.0156 | offset per camera height median 0.4, median size 0.4, range 0.2 to 0.4
+Apollo 15 to 17 (known film) complete turns 25 {15: 7, 16: 7, 17: 11}
+  nom_rotation  excess turn median 29.9, median size 30.7, range -62.1 to 48.3 | full residual median 35.0, median size 35.0, range 18.8 to 66.0
+  cal_rotation  excess turn median 12.5, median size 13.5, range -78.5 to 27.3 | full residual median 22.6, median size 22.6, range 8.6 to 82.2
+  nom_offset    excess turn median 18.9, median size 19.0, range -71.7 to 32.5 | full residual median 20.1, median size 20.1, range 12.8 to 72.7
+  cal_offset    excess turn median 3.4, median size 3.5, range -88.1 to 14.3 | full residual median 6.0, median size 6.0, range 1.5 to 89.7
+  offset closer than rotation in 24 of 25 Wilcoxon signed rank p (two sided) 0.0000 | offset per camera height median 0.3, median size 0.3, range 0.1 to 0.4
+fixed camera 175 turns | rotation median 0.0, median size 0.1, range -0.8 to 1.3 | offset median -0.0, median size 0.3, range -2.1 to 2.6 | fitted minus true offset median 0.0, median size 0.0, range 0.0 to 0.0
+moving camera 90 turns | rotation median 18.7, median size 18.7, range 1.3 to 58.8 | offset median -0.6, median size 2.3, range -7.3 to 11.7 | fitted minus true offset median 0.0, median size 0.0, range -0.1 to 0.0

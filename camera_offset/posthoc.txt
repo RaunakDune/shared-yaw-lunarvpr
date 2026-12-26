@@ -1,0 +1,5 @@
+rotation only  links     change of log evidence, medians: true station -5.11, mean wrong -1.20, best wrong -0.00 | true gains most in 9/52
+rotation only  reversed  change of log evidence, medians: true station -11.10, mean wrong -1.82, best wrong -0.01 | true gains most in 0/52
+with offset    links     change of log evidence, medians: true station +9.89, mean wrong -0.13, best wrong +3.72 | true gains most in 38/52
+with offset    reversed  change of log evidence, medians: true station -9.03, mean wrong -1.36, best wrong -0.00 | true gains most in 1/52
+finer lattice: correct 46 against 45, decisions changed 1, bits 0.755 against 0.809

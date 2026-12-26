@@ -1,0 +1,8 @@
+frozen files unchanged 589
+archived solver, same Apollo decisions 52 of 52 largest difference in bits 2.1e-14
+polar sweeps 576 without a skyline 142 other ties [(406, 15, 0, 'filter_off'), (406, 15, 0, 'filter_off_reversed'), (406, 15, 0, 'filter_perfect')]
+all rendered image streams distinct
+posteriors recomputed 9312
+complete turns 32 largest difference from rings.csv 0.005 deg
+summed heading steps minus residual about the vertical, median size 2.11, largest 17.46 deg
+new film, offset closer in 7 of 7 exact two-sided p 0.0156
