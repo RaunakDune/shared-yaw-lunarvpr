@@ -1,0 +1,85 @@
+{
+ "comment": "Latitude north and longitude east in degrees. LM, ALSEP and Surveyor 3 of Apollo 11, 12 and 14 are from the LROC coordinate list of 2016. Numbered and lettered stations are from the station layers of the Apollo Analyst's Notebook, as in the earlier studies. Victory is the stop LRV-7 and EP7 the position of Explosive Package 7 in the same layers.",
+ "11": {
+  "LM": [
+   0.67416,
+   23.47314
+  ]
+ },
+ "12": {
+  "LM": [
+   -3.0128,
+   336.5781
+  ],
+  "ALSEP": [
+   -3.0098,
+   336.5751
+  ]
+ },
+ "14": {
+  "LM": [
+   -3.64589,
+   342.52806
+  ],
+  "ALSEP": [
+   -3.64419,
+   342.52232
+  ],
+  "A": [
+   -3.64308,
+   342.533405
+  ],
+  "B": [
+   -3.641511,
+   342.539832
+  ],
+  "B1": [
+   -3.640831,
+   342.549033
+  ],
+  "B2": [
+   -3.640256,
+   342.553793
+  ],
+  "B3": [
+   -3.634337,
+   342.56557
+  ],
+  "C'": [
+   -3.631838,
+   342.571892
+  ],
+  "F": [
+   -3.646866,
+   342.541672
+  ],
+  "G": [
+   -3.647343,
+   342.536612
+  ],
+  "H": [
+   -3.643477,
+   342.526979
+  ]
+ },
+ "15": {
+  "6": [
+   25.975812,
+   3.68056
+  ],
+  "7": [
+   25.98308,
+   3.667524
+  ]
+ },
+ "17": {
+  "Victory": [
+   20.216606,
+   30.668944
+  ],
+  "EP7": [
+   20.172307,
+   30.785573
+  ]
+ }
+}

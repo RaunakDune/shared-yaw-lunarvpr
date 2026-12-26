@@ -1,0 +1,83 @@
+photographs            processed                          113/261  86/348 262/575 total 461/1184
+photographs            best                               113/261  93/348 299/575 total 505/1184
+panoramas_masked       attitude, skyline only              10/14  12/16  20/22 total 42/52
+panoramas_masked       attitude, no rotations              10/14  11/16  21/22 total 42/52
+panoramas_masked       attitude model                      10/14  13/16  21/22 total 44/52
+panoramas_masked       independent pivot                   11/14  15/16  20/22 total 46/52
+panoramas_masked       pose graph                          11/14  16/16  21/22 total 48/52
+panoramas_masked       robust bundle                       11/14  16/16  21/22 total 48/52
+panoramas_unmasked     attitude, skyline only              10/14  13/16  20/22 total 43/52
+panoramas_unmasked     attitude, no rotations              10/14  12/16  21/22 total 43/52
+panoramas_unmasked     attitude model                      10/14  14/16  21/22 total 45/52
+panoramas_unmasked     independent pivot                   11/14  15/16  20/22 total 46/52
+panoramas_unmasked     pose graph                          12/14  15/16  21/22 total 48/52
+panoramas_unmasked     robust bundle                       13/14  15/16  21/22 total 49/52
+contrast               skyline only                        10/14  12/16  20/22 total 42/52
+contrast_photographs   skyline only                       109/261  87/348 296/575 total 492/1184
+contrast               DINOv2 CLS                          10/14  13/16  21/22 total 44/52
+contrast_photographs   DINOv2 CLS                         118/261  84/348 309/575 total 511/1184
+contrast               DINOv2 mean patch                   10/14  13/16  21/22 total 44/52
+contrast_photographs   DINOv2 mean patch                  123/261  80/348 304/575 total 507/1184
+contrast               NetVLAD                             10/14  11/16  21/22 total 42/52
+contrast_photographs   NetVLAD                            116/261  77/348 307/575 total 500/1184
+contrast               ordered head                        10/14  13/16  21/22 total 44/52
+contrast_photographs   ordered head                       114/261  84/348 304/575 total 502/1184
+contrast               terrain head                        10/14  12/16  20/22 total 42/52
+contrast_photographs   terrain head                       110/261  89/348 302/575 total 501/1184
+contrast               terrain head, separate headings     10/14  12/16  20/22 total 42/52
+contrast_photographs   terrain head, separate headings    111/261  81/348 301/575 total 493/1184
+contrast               terrain head, heading reversed      10/14  11/16  21/22 total 42/52
+contrast_photographs   terrain head, heading reversed     101/261  90/348 300/575 total 491/1184
+dense_learning         skyline only                        10/14  12/16  21/22 total 43/52
+dense_learning         full rendering model                10/14  13/16  20/22 total 43/52
+dense                  skyline                            113/261  93/348 283/575 total 489/1184
+dense                  skyline, ridges, rims and light    126/261  86/348 297/575 total 509/1184
+panorama_twelve        skyline score sum                   10/14  12/16  20/22 total 42/52
+panorama_twelve        horizon vector                      12/14   7/16  15/22 total 34/52
+panorama_twelve        sum of best-light frame scores      11/14  13/16  21/22 total 45/52
+panorama_twelve        independent offsets and lights      12/14  14/16  21/22 total 47/52
+panorama_twelve        shared position                     10/14  15/16  21/22 total 46/52
+panorama_twelve        shared position and Sun             10/14  15/16  21/22 total 46/52
+despina                v2nv_global                         29/261 total 29/261
+despina                v2nv_corrected                      35/261 total 35/261
+despina                v2ot_global                         29/261 total 29/261
+despina                v2ot_corrected                      29/261 total 29/261
+despina                v1s0nv_global                       55/261 total 55/261
+despina                v1s0nv_corrected                    37/261 total 37/261
+despina                v1s1nv_global                       59/261 total 59/261
+despina                v1s1nv_corrected                    37/261 total 37/261
+despina                v1s2nv_global                       47/261 total 47/261
+despina                v1s2nv_corrected                    38/261 total 38/261
+photographs            processed                          published [113, 86, 262] repeated [113, 86, 262] 
+photographs            best                               published [113, 93, 299] repeated [113, 93, 299] 
+panoramas_masked       attitude, skyline only             published [10, 12, 20] repeated [10, 12, 20] 
+panoramas_masked       attitude, no rotations             published [10, 11, 21] repeated [10, 11, 21] 
+panoramas_masked       attitude model                     published [10, 13, 21] repeated [10, 13, 21] 
+panoramas_masked       independent pivot                  published [11, 15, 20] repeated [11, 15, 20] 
+panoramas_masked       pose graph                         published [11, 16, 21] repeated [11, 16, 21] 
+panoramas_masked       robust bundle                      published [11, 16, 21] repeated [11, 16, 21] 
+panoramas_unmasked     independent pivot                  published [11, 15, 20] repeated [11, 15, 20] 
+panoramas_unmasked     pose graph                         published [12, 15, 21] repeated [12, 15, 21] 
+panoramas_unmasked     robust bundle                      published [13, 15, 21] repeated [13, 15, 21] 
+contrast               skyline only                       published [10, 12, 20] repeated [10, 12, 20] 
+contrast               DINOv2 CLS                         published [10, 13, 21] repeated [10, 13, 21] 
+contrast               DINOv2 mean patch                  published [10, 13, 21] repeated [10, 13, 21] 
+contrast               NetVLAD                            published [10, 11, 21] repeated [10, 11, 21] 
+contrast               ordered head                       published [10, 13, 21] repeated [10, 13, 21] 
+contrast               terrain head                       published [10, 12, 20] repeated [10, 12, 20] 
+contrast               terrain head, separate headings    published [10, 12, 20] repeated [10, 12, 20] 
+dense_learning         skyline only                       published [10, 12, 21] repeated [10, 12, 21] 
+dense_learning         full rendering model               published [10, 13, 20] repeated [10, 13, 20] 
+dense                  skyline                            published [113, 93, 283] repeated [113, 93, 283] 
+dense                  skyline, ridges, rims and light    published [126, 86, 297] repeated [126, 86, 297] 
+despina                v2nv_corrected                     published [35] repeated [35] 
+despina                v1s0nv_corrected                   published [37] repeated [37] 
+despina                v1s1nv_corrected                   published [37] repeated [37] 
+despina                v1s2nv_corrected                   published [38] repeated [38] 
+panorama_twelve        skyline score sum                  published [10, 12, 20] repeated [10, 12, 20] 
+panorama_twelve        horizon vector                     published [12, 7, 15] repeated [12, 7, 15] 
+panorama_twelve        sum of best-light frame scores     published [11, 13, 21] repeated [11, 13, 21] 
+panorama_twelve        independent offsets and lights     published [12, 14, 21] repeated [12, 14, 21] 
+panorama_twelve        shared position                    published [10, 15, 21] repeated [10, 15, 21] 
+panorama_twelve        shared position and Sun            published [10, 15, 21] repeated [10, 15, 21] 
+controls that repeat the published count: 32 of 32
