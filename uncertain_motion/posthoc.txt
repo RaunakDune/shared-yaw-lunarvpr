@@ -1,0 +1,35 @@
+$ python band_table.py
+links refitted here equal the archive within 5.8e-06 deg on 1868 pairs
+rotation from features more than 16 deg below the skyline / from features up to 4 deg below the skyline: pairs 450 median 1.033 IQR 1.005 to 1.069
+rotation from features more than 16 deg below the skyline / from features 4 to 9: pairs 578 median 1.029 IQR 1.003 to 1.062
+rotation from features more than 16 deg below the skyline / from features 9 to 16: pairs 1031 median 1.017 IQR 1.000 to 1.044
+15 median vertical excess of complete rings by focal factor {1.0: (40.2, 6), 1.03: (29.1, 6), 1.06: (18.6, 6), 1.09: (10.6, 7), 1.12: (1.3, 6), 1.15: (-9.9, 6)}
+16 median vertical excess of complete rings by focal factor {1.0: (27.7, 4), 1.03: (17.9, 3), 1.06: (7.3, 3), 1.09: (-1.8, 3), 1.12: (-10.9, 3), 1.15: (-19.8, 4)}
+17 median vertical excess of complete rings by focal factor {1.0: (35.4, 4), 1.03: (23.7, 5), 1.06: (13.7, 5), 1.09: (1.5, 5), 1.12: (-6.0, 5), 1.15: (-14.4, 5)}
+
+$ python link_disagreement.py
+as measured 15 pairs 54 both views >27 21 and within 25 deg 17 | median excess turn 4.5, across-axis (pitch) 3.4, along view (roll) 6.1 | total median 8.8, link sd 1.0 | within 3 deg 0.02
+as measured 16 pairs 69 both views >27 31 and within 25 deg 6 | median excess turn 3.4, across-axis (pitch) 5.6, along view (roll) 7.1 | total median 11.2, link sd 1.0 | within 3 deg 0.00
+as measured 17 pairs 88 both views >27 18 and within 25 deg 13 | median excess turn 2.4, across-axis (pitch) 0.8, along view (roll) 1.1 | total median 3.8, link sd 1.0 | within 3 deg 0.08
+loop scaled 15 pairs 54 both views >27 21 and within 25 deg 17 | median excess turn -1.3, across-axis (pitch) 3.1, along view (roll) 5.3 | total median 7.6, link sd 1.0 | within 3 deg 0.02
+loop scaled 16 pairs 68 both views >27 30 and within 25 deg 5 | median excess turn -0.1, across-axis (pitch) 8.4, along view (roll) 6.6 | total median 12.4, link sd 1.0 | within 3 deg 0.00
+loop scaled 17 pairs 88 both views >27 18 and within 25 deg 13 | median excess turn -2.1, across-axis (pitch) 1.5, along view (roll) 1.0 | total median 3.6, link sd 1.0 | within 3 deg 0.12
+
+$ python loop_closure.py
+synthetic loop inflated by .10 recovers 0.098
+15 closed loops 6 of 14 median scale 0.112
+16 closed loops 4 of 16 median scale 0.077
+17 closed loops 4 of 22 median scale 0.099
+vertical excess: all positive True median 38.3 range 24.2 to 51.2 deg
+filter       35/52 bits 2.886 brier 0.529 | by mission [7, 10, 18]
+reversed     35/52 bits 2.894 brier 0.525 | by mission [7, 10, 18]
+soft         37/52 bits 2.189 brier 0.441 | by mission [9, 9, 19]
+soft_frozen  38/52 bits 2.133 brier 0.440 | by mission [10, 9, 19]
+link gain in nats, true station -4.37, mean wrong -0.90, best wrong -0.00 (medians). True gains most in 0.08
+
+$ python posthoc.py 15 16 17
+film sweeps with a link 52 linked pairs 211 of 236 | link gain true / mean wrong / best wrong -4.23 -0.95 -0.00 nats (medians) | reversed -4.95 -1.14 -0.00 | true gains more than every wrong station: links 0.08 reversed 0.02 | pose vs link mismatch median 60.98, within 2 deg 0.02, within 5 deg 0.10, above 20 deg 0.64
+
+$ python posthoc.py 201 ... 212
+fixed eye sweeps with a link 157 linked pairs 400 of 412 | link gain true / mean wrong / best wrong 9.99 -0.50 1.67 nats (medians) | reversed -7.68 -2.71 -0.78 | true gains more than every wrong station: links 0.84 reversed 0.11 | pose vs link mismatch median 42.75, within 2 deg 0.23, within 5 deg 0.28, above 20 deg 0.64
+moving eye sweeps with a link 153 linked pairs 389 of 404 | link gain true / mean wrong / best wrong 4.26 -0.54 0.60 nats (medians) | reversed -7.42 -2.87 -0.83 | true gains more than every wrong station: links 0.67 reversed 0.05 | pose vs link mismatch median 45.93, within 2 deg 0.21, within 5 deg 0.29, above 20 deg 0.63

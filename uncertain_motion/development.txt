@@ -1,0 +1,75 @@
+$ python checks.py
+ideal skylines: heading of the best cell at the true station within 0.00 deg
+exact-link limit: filter -14.930 brute force -14.925 difference -0.005 nats
+no-link limit 105 1 max difference 7.1e-15
+no-link limit 107 5 max difference 0.0e+00
+archive 7 dense previous solver 1.4e-14 rigid integral 0.0e+00
+archive 7 fusion previous solver 2.7e-13 rigid integral 0.0e+00
+archive 7 single previous solver 0.0e+00 rigid integral 0.0e+00
+archive 8 dense previous solver 9.9e-14 rigid integral 0.0e+00
+archive 8 fusion previous solver 4.3e-14 rigid integral 0.0e+00
+archive 8 single previous solver 0.0e+00 rigid integral 0.0e+00
+exact                                median margin of the true station   42.5 nats, first in 16/16
+one bad link, declared exact         median margin of the true station   10.8 nats, first in 11/16
+one bad link, failure .01 per link   median margin of the true station   25.1 nats, first in 16/16
+one bad skyline, no view floor       median margin of the true station   38.9 nats, first in 15/16
+one bad skyline                      median margin of the true station   25.1 nats, first in 15/16
+
+$ python failures.py
+views with a usable skyline at the true station and true orientation
+86 N, Sun 0.2 to 3 deg         fixed eye  n 239 | true tilt outside the ridge box 0.31 | score at truth below the bad-view floor 0.33, median score 25.9 | best heading off by >5 deg 0.44 | station first from this view alone 0.53
+86 N, Sun 0.2 to 3 deg         moving eye n 237 | true tilt outside the ridge box 0.34 | score at truth below the bad-view floor 0.65, median score 16.9 | best heading off by >5 deg 0.44 | station first from this view alone 0.54
+32 N to 35 S, Sun 6 to 35 deg  fixed eye  n 555 | true tilt outside the ridge box 0.06 | score at truth below the bad-view floor 0.09, median score 30.5 | best heading off by >5 deg 0.29 | station first from this view alone 0.71
+32 N to 35 S, Sun 6 to 35 deg  moving eye n 553 | true tilt outside the ridge box 0.12 | score at truth below the bad-view floor 0.39, median score 22.7 | best heading off by >5 deg 0.26 | station first from this view alone 0.72
+
+$ python coverage.py
+fixed eye  vision      keyframe interval linked 269/320 error median 0.04 p90 0.52 max 4.0 deg, predicted median 0.15 | truth inside 50% region 0.95, 90% region 0.97
+fixed eye  vision      whole sweep       linked  43/64 error median 0.09 p90 0.22 max 4.6 deg, predicted median 0.34 | truth inside 50% region 1.00, 90% region 1.00
+fixed eye  gyro+vision keyframe interval linked 320/320 error median 0.10 p90 0.39 max 0.8 deg, predicted median 0.14 | truth inside 50% region 0.81, 90% region 0.96
+fixed eye  gyro+vision whole sweep       linked  64/64 error median 0.21 p90 1.15 max 2.1 deg, predicted median 0.33 | truth inside 50% region 0.84, 90% region 1.00
+moving eye vision      keyframe interval linked 244/320 error median 1.64 p90 4.26 max 22.1 deg, predicted median 2.08 | truth inside 50% region 0.67, 90% region 0.93
+moving eye vision      whole sweep       linked  40/64 error median 5.00 p90 9.01 max 26.1 deg, predicted median 6.40 | truth inside 50% region 0.75, 90% region 1.00
+moving eye gyro+vision keyframe interval linked 320/320 error median 0.49 p90 0.77 max 1.2 deg, predicted median 0.45 | truth inside 50% region 0.39, 90% region 0.82
+moving eye gyro+vision whole sweep       linked  64/64 error median 1.60 p90 2.72 max 4.6 deg, predicted median 1.34 | truth inside 50% region 0.41, 90% region 0.81
+
+$ python converge.py fit.json
+base n 32 bits dense/fusion/single [0.594, 0.237, 1.424] hits [27, 30, 22] changed decisions [0, 0, 0] median |margin change| [0.0, 0.0, 0.0] 40 s
+N1440 n 32 bits dense/fusion/single [0.599, 0.24, 1.428] hits [27, 30, 22] changed decisions [0, 0, 0] median |margin change| [0.09, 0.07, 0.03] 82 s
+tilt13 half step n 32 bits dense/fusion/single [0.536, 0.23, 1.466] hits [27, 30, 22] changed decisions [0, 0, 0] median |margin change| [2.77, 2.81, 1.82] 89 s
+tilt11 same step n 32 bits dense/fusion/single [0.638, 0.236, 1.425] hits [26, 30, 22] changed decisions [2, 0, 0] median |margin change| [0.63, 0.09, 0.0] 58 s
+base/9 n 32 bits dense/fusion/single [0.595, 0.237, 1.424] hits [27, 30, 22] changed decisions [0, 0, 0] median |margin change| [0.0, 0.0, 0.0] 38 s
+base/1 n 32 bits dense/fusion/single [0.596, 0.237, 1.424] hits [27, 30, 22] changed decisions [0, 0, 0] median |margin change| [0.01, 0.03, 0.0] 15 s
+
+$ python ablate.py ablation.csv
+method                    train fixed eye       train moving      cal fixed eye         cal moving          polar all
+single                       87/128 1.150       89/128 1.143        46/64 0.902        46/64 0.899       86/192 1.808
+filter_dense                 96/128 0.829       92/128 0.940        48/64 0.759        46/64 0.861       93/192 1.656
+noview_dense                 87/128 5.820       88/128 2.570        46/64 3.477        44/64 2.968       82/192 6.210
+nolink_dense                 96/128 0.829       91/128 0.959        48/64 0.759        46/64 0.861       92/192 1.669
+nodrift_dense                96/128 0.866       90/128 0.999        48/64 0.763        46/64 0.857       92/192 1.710
+noslack_dense                97/128 0.787       86/128 1.226        48/64 0.758        46/64 0.861       94/192 1.622
+reversed_dense               76/128 2.106       63/128 2.660        46/64 0.925        42/64 1.119       64/192 3.004
+filter_fusion                98/128 0.742       97/128 0.782        48/64 0.751        48/64 0.755       99/192 1.510
+noview_fusion                87/128 5.832       91/128 5.169        45/64 3.488        45/64 3.063       81/192 8.008
+nolink_fusion                98/128 0.742       97/128 0.782        48/64 0.751        48/64 0.755       99/192 1.510
+nodrift_fusion               98/128 0.742       97/128 0.776        48/64 0.751        48/64 0.757       99/192 1.509
+noslack_fusion               98/128 0.746       97/128 0.816        48/64 0.751        48/64 0.754       99/192 1.533
+reversed_fusion              68/128 2.516       72/128 2.497        44/64 1.162        42/64 1.147       62/192 3.569
+filter_gyro                  97/128 0.772       97/128 0.830        48/64 0.752        48/64 0.754       98/192 1.557
+filter_perfect               98/128 0.741       98/128 0.764        48/64 0.751        48/64 0.752      100/192 1.494
+skyline_frozen               92/128 1.179       91/128 1.170        47/64 0.828        46/64 0.830       89/192 1.742
+skyline                      91/128 1.197       92/128 1.172        47/64 0.796        46/64 0.806       89/192 1.843
+integral_frozen              86/128 1.309       86/128 1.315        46/64 0.840        46/64 0.840       86/192 1.846
+integral                     86/128 1.343       86/128 1.353        46/64 0.832        46/64 0.834       86/192 1.908
+soft_frozen_dense            88/128 1.103       83/128 1.195        46/64 0.872        46/64 0.877       92/192 1.639
+soft_dense                   90/128 1.021       89/128 1.080        46/64 0.836        46/64 0.842       90/192 1.665
+rigid_frozen_dense           96/128 0.866       68/128 1.786        42/64 1.317        41/64 1.288       74/192 2.101
+rigid_dense                  92/128 0.991       64/128 1.843        42/64 1.297        41/64 1.434       72/192 2.170
+soft_frozen_fusion           89/128 1.070       84/128 1.126        46/64 0.849        46/64 0.853       93/192 1.593
+soft_fusion                  90/128 1.009       89/128 1.051        46/64 0.825        46/64 0.831       90/192 1.643
+rigid_frozen_fusion          91/128 0.935       77/128 1.532        44/64 1.236        40/64 1.536       85/192 1.946
+rigid_fusion                 91/128 1.039       76/128 1.508        44/64 1.194        40/64 1.473       84/192 1.978
+soft_frozen_perfect          89/128 1.069       85/128 1.125        46/64 0.849        46/64 0.853       94/192 1.588
+soft_perfect                 90/128 1.008       89/128 1.051        46/64 0.825        46/64 0.830       90/192 1.641
+rigid_frozen_perfect         96/128 0.839       78/128 1.397        44/64 1.236        42/64 1.407       84/192 1.909
+rigid_perfect                96/128 0.951       80/128 1.433        44/64 1.176        42/64 1.337       84/192 1.941

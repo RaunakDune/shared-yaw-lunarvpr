@@ -35,6 +35,12 @@ The lattice was checked by doubling the heading count, halving the tilt step, wi
 
 [scene.py](scene.py) executes the archived renderer's helpers. The fixed-eye arm repeats its random draws, and a block rendered with the old seed matched all 24 archived image digests. In the moving-eye arm the optical center swings on a radius drawn from 0.2 to 0.6 m with 0.12 m of wander per axis and 0.04 m of bob, focal length varies by 1% and the principal point by 4 pixels. Each new eye has its own first-hit table, so near ground shows parallax. These numbers are assumptions about a hand-held or chest-mounted camera and were not matched to Apollo residuals.
 
+## Checks made after the test
+
+None of these changed a setting. [posthoc.py](posthoc.py) compares station evidence with links kept, removed and reversed. [posthoc_scores.py](posthoc_scores.py) tabulates view counts, confident errors and hindsight multipliers. [loop_closure.py](loop_closure.py) multiplies the archived one-step rotations of an Apollo panorama, including the step from the last frame to the first, and takes the vertical component of the residual rotation in the direction of the turn. A ring is complete when every step has at least five inliers. The closing scale s divides each rotation angle by 1 + s until that component is zero. On a synthetic ring inflated by .100 it returned .098. The exploratory replay corrects every link of a panorama with its own s, or with the median of its mission, and sets the persistent scale mean to zero.
+
+[bands.py](bands.py) matches the source photographs again with the archived detector, reproduces the archived links, and fits each pair separately from features in four bands of depth below the detected skyline. It also refits the rings at rescaled focal lengths. [band_table.py](band_table.py) prints the tables from the archived fits. [link_disagreement.py](link_disagreement.py) compares linked skyline poses at the true station before and after the scaling. It uses station labels.
+
 ## Reproduction
 
 With Python 3.11, NumPy, SciPy and g++ run from this directory:
@@ -46,6 +52,7 @@ With Python 3.11, NumPy, SciPy and g++ run from this directory:
     python fit.py fit.json && python refit_controls.py refit_controls.json && python configure.py
     python ablate.py ablation.csv
     python test.py 201 202 203 204 205 206 207 208 209 210 211 212 15 16 17
-    python report.py
+    python report.py && python audit.py
+    python posthoc_scores.py && python loop_closure.py && python band_table.py
 
-report.py needs NumPy only and reads the archived station logits in data/. Run the fit in a separate copy, since it rewrites link.json. Rendering needs the LOLA LDEM 128 strips and the original dense/ tools: from dense/ run python ../uncertain_motion/scene.py OUTPUT BLOCKS with BANDS pointing at the strips. The 83 S strip is the file band-83.img with SHA-256 ac92d9849cff8e3d67973eba2fd27e0dabd0fca3c23936f2803161b0655070d0, cut from the same product with 320 lines centered on 83 S.
+report.py, audit.py and posthoc_scores.py need NumPy only and read the archived station logits in data/. Run the fit in a separate copy, since it rewrites link.json. Rendering needs the LOLA LDEM 128 strips and the original dense/ tools: from dense/ run python ../uncertain_motion/scene.py OUTPUT BLOCKS with BANDS pointing at the strips. The 83 S strip is the file band-83.img with SHA-256 ac92d9849cff8e3d67973eba2fd27e0dabd0fca3c23936f2803161b0655070d0, cut from the same product with 320 lines centered on 83 S.
