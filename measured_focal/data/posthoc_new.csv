@@ -1,0 +1,157 @@
+study,unit,method,focal,mission,item,station,pred,hit,bits,brier
+geograph,panorama,first pose graph,new,15,0,8,8,1,0.007267,5e-05
+geograph,panorama,first pose graph,new,15,1,8,8,1,0.05667,0.002967
+geograph,panorama,first pose graph,new,15,2,8,8,1,0.015661,0.000233
+geograph,panorama,first pose graph,new,15,3,7,7,1,0.495561,0.16903
+geograph,panorama,first pose graph,new,15,4,7,7,1,0.575954,0.216689
+geograph,panorama,first pose graph,new,15,5,2,2,1,0.000678,0.0
+geograph,panorama,first pose graph,new,15,6,7,8,0,3.148358,1.574302
+geograph,panorama,first pose graph,new,15,7,2,2,1,4.2e-05,0.0
+geograph,panorama,first pose graph,new,15,8,0,0,1,4e-06,0.0
+geograph,panorama,first pose graph,new,15,9,1,1,1,0.022106,0.000462
+geograph,panorama,first pose graph,new,15,10,3,3,1,0.0,0.0
+geograph,panorama,first pose graph,new,15,11,4,4,1,0.0,0.0
+geograph,panorama,first pose graph,new,15,12,5,5,1,0.00075,1e-06
+geograph,panorama,first pose graph,new,15,13,6,6,1,0.0,0.0
+geograph,panorama,one message pass,new,15,0,8,8,1,0.011773,0.000132
+geograph,panorama,one message pass,new,15,1,8,8,1,0.051853,0.002493
+geograph,panorama,one message pass,new,15,2,8,8,1,0.035443,0.001178
+geograph,panorama,one message pass,new,15,3,7,7,1,0.51787,0.181922
+geograph,panorama,one message pass,new,15,4,7,7,1,0.575418,0.216361
+geograph,panorama,one message pass,new,15,5,2,2,1,0.000389,0.0
+geograph,panorama,one message pass,new,15,6,7,8,0,3.281753,1.60985
+geograph,panorama,one message pass,new,15,7,2,2,1,3.8e-05,0.0
+geograph,panorama,one message pass,new,15,8,0,0,1,3e-06,0.0
+geograph,panorama,one message pass,new,15,9,1,1,1,0.021201,0.000426
+geograph,panorama,one message pass,new,15,10,3,3,1,0.0,0.0
+geograph,panorama,one message pass,new,15,11,4,4,1,0.0,0.0
+geograph,panorama,one message pass,new,15,12,5,5,1,0.000347,0.0
+geograph,panorama,one message pass,new,15,13,6,6,1,0.0,0.0
+geograph,panorama,first pose graph,new,16,0,9,9,1,0.072497,0.004476
+geograph,panorama,first pose graph,new,16,1,10,10,1,0.002207,4e-06
+geograph,panorama,first pose graph,new,16,2,0,0,1,0.004245,1.4e-05
+geograph,panorama,first pose graph,new,16,3,0,0,1,0.025334,0.000378
+geograph,panorama,first pose graph,new,16,4,1,1,1,0.785765,0.339651
+geograph,panorama,first pose graph,new,16,5,9,6,0,1.555207,0.617395
+geograph,panorama,first pose graph,new,16,6,2,2,1,0.051249,0.002435
+geograph,panorama,first pose graph,new,16,7,2,2,1,0.04987,0.002309
+geograph,panorama,first pose graph,new,16,8,3,3,1,0.221446,0.040453
+geograph,panorama,first pose graph,new,16,9,4,4,1,0.058525,0.002708
+geograph,panorama,first pose graph,new,16,10,5,5,1,0.649802,0.263002
+geograph,panorama,first pose graph,new,16,11,6,6,1,0.0003,0.0
+geograph,panorama,first pose graph,new,16,12,10,10,1,0.117173,0.011595
+geograph,panorama,first pose graph,new,16,13,9,9,1,0.128937,0.014607
+geograph,panorama,first pose graph,new,16,14,7,7,1,0.014692,0.000137
+geograph,panorama,first pose graph,new,16,15,8,8,1,9e-06,0.0
+geograph,panorama,one message pass,new,16,0,9,9,1,0.087236,0.00586
+geograph,panorama,one message pass,new,16,1,10,10,1,0.002207,4e-06
+geograph,panorama,one message pass,new,16,2,0,0,1,0.003971,1.3e-05
+geograph,panorama,one message pass,new,16,3,0,0,1,0.340474,0.081886
+geograph,panorama,one message pass,new,16,4,1,1,1,0.744668,0.311385
+geograph,panorama,one message pass,new,16,5,9,6,0,1.525702,0.598218
+geograph,panorama,one message pass,new,16,6,2,2,1,0.034666,0.001126
+geograph,panorama,one message pass,new,16,7,2,2,1,0.006191,3.7e-05
+geograph,panorama,one message pass,new,16,8,3,3,1,0.205317,0.035138
+geograph,panorama,one message pass,new,16,9,4,4,1,0.050141,0.002075
+geograph,panorama,one message pass,new,16,10,5,5,1,0.608376,0.236761
+geograph,panorama,one message pass,new,16,11,6,6,1,0.000451,0.0
+geograph,panorama,one message pass,new,16,12,10,10,1,0.117173,0.011595
+geograph,panorama,one message pass,new,16,13,9,9,1,0.128937,0.014607
+geograph,panorama,one message pass,new,16,14,7,7,1,0.014692,0.000137
+geograph,panorama,one message pass,new,16,15,8,8,1,9e-06,0.0
+geograph,panorama,first pose graph,new,17,0,9,9,1,0.02474,0.000578
+geograph,panorama,first pose graph,new,17,1,10,10,1,0.051815,0.002489
+geograph,panorama,first pose graph,new,17,2,10,10,1,0.401486,0.118022
+geograph,panorama,first pose graph,new,17,3,0,0,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,4,0,0,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,5,9,9,1,0.013728,0.000179
+geograph,panorama,first pose graph,new,17,6,1,1,1,-0.0,0.0
+geograph,panorama,first pose graph,new,17,7,1,1,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,8,2,2,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,9,3,3,1,2e-06,0.0
+geograph,panorama,first pose graph,new,17,10,3,3,1,-0.0,0.0
+geograph,panorama,first pose graph,new,17,11,4,4,1,-0.0,0.0
+geograph,panorama,first pose graph,new,17,12,4,4,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,13,9,9,1,0.011633,0.000129
+geograph,panorama,first pose graph,new,17,14,5,5,1,0.000116,0.0
+geograph,panorama,first pose graph,new,17,15,5,5,1,1e-06,0.0
+geograph,panorama,first pose graph,new,17,16,6,10,0,23.704768,1.346712
+geograph,panorama,first pose graph,new,17,17,6,6,1,0.00024,0.0
+geograph,panorama,first pose graph,new,17,18,7,7,1,-0.0,0.0
+geograph,panorama,first pose graph,new,17,19,7,7,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,20,8,8,1,0.0,0.0
+geograph,panorama,first pose graph,new,17,21,8,8,1,-0.0,0.0
+geograph,panorama,one message pass,new,17,0,9,9,1,0.02582,0.000629
+geograph,panorama,one message pass,new,17,1,10,10,1,0.050742,0.002389
+geograph,panorama,one message pass,new,17,2,10,10,1,0.400659,0.117601
+geograph,panorama,one message pass,new,17,3,0,0,1,0.0,0.0
+geograph,panorama,one message pass,new,17,4,0,0,1,0.0,0.0
+geograph,panorama,one message pass,new,17,5,9,9,1,0.014361,0.000196
+geograph,panorama,one message pass,new,17,6,1,1,1,-0.0,0.0
+geograph,panorama,one message pass,new,17,7,1,1,1,0.0,0.0
+geograph,panorama,one message pass,new,17,8,2,2,1,0.0,0.0
+geograph,panorama,one message pass,new,17,9,3,3,1,2e-06,0.0
+geograph,panorama,one message pass,new,17,10,3,3,1,-0.0,0.0
+geograph,panorama,one message pass,new,17,11,4,4,1,-0.0,0.0
+geograph,panorama,one message pass,new,17,12,4,4,1,0.0,0.0
+geograph,panorama,one message pass,new,17,13,9,9,1,0.013208,0.000166
+geograph,panorama,one message pass,new,17,14,5,5,1,0.000117,0.0
+geograph,panorama,one message pass,new,17,15,5,5,1,1e-06,0.0
+geograph,panorama,one message pass,new,17,16,6,10,0,23.678031,1.347062
+geograph,panorama,one message pass,new,17,17,6,6,1,0.000239,0.0
+geograph,panorama,one message pass,new,17,18,7,7,1,-0.0,0.0
+geograph,panorama,one message pass,new,17,19,7,7,1,0.0,0.0
+geograph,panorama,one message pass,new,17,20,8,8,1,0.0,0.0
+geograph,panorama,one message pass,new,17,21,8,8,1,-0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,0,8,8,1,0.001833,3e-06
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,1,8,8,1,0.013756,0.00018
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,2,8,8,1,0.014065,0.000188
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,3,7,8,0,1.849936,1.044288
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,4,7,8,0,1.507855,0.840758
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,5,2,2,1,9.6e-05,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,6,7,8,0,3.03125,1.540639
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,7,2,2,1,0.000558,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,8,0,0,1,0.000188,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,9,1,6,0,4.425391,1.818143
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,10,3,3,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,11,4,4,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,12,5,5,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,15,13,6,6,1,6.8e-05,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,0,9,9,1,0.007891,4.2e-05
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,1,10,10,1,0.039773,0.001135
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,2,0,0,1,0.136615,0.013456
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,3,0,0,1,0.423316,0.094208
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,4,1,1,1,0.707183,0.183715
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,5,9,9,1,0.88697,0.311448
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,6,2,4,0,3.34865,1.103095
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,7,2,2,1,0.171497,0.018023
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,8,3,4,0,1.89488,0.821776
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,9,4,4,1,0.291525,0.042687
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,10,5,5,1,0.235348,0.045313
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,11,6,6,1,0.015043,0.000215
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,12,10,9,0,1.546606,0.86463
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,13,9,9,1,0.000213,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,14,7,7,1,0.011082,7.9e-05
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,16,15,8,8,1,0.010047,9.6e-05
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,0,9,9,1,0.113303,0.011409
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,1,10,10,1,0.349686,0.092661
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,2,10,10,1,0.121928,0.013135
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,3,0,0,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,4,0,0,1,-0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,5,9,9,1,0.005614,3e-05
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,6,1,1,1,-0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,7,1,1,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,8,2,2,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,9,3,3,1,1e-06,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,10,3,3,1,-0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,11,4,4,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,12,4,4,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,13,9,9,1,0.031821,0.000952
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,14,5,5,1,0.002323,5e-06
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,15,5,5,1,5e-06,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,16,6,2,0,30.741122,1.977637
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,17,6,6,1,0.000169,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,18,7,7,1,-0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,19,7,7,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,20,8,8,1,0.0,0.0
+contrast,panorama,"terrain head, heading reversed, aligned weights",new,17,21,8,8,1,-0.0,0.0

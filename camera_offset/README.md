@@ -25,7 +25,7 @@ The fitted offsets on new film are 0.23 to 0.44 of the camera's height, or about
 
 The camera's glass plate has crosses 10 mm apart, and the lens data sheet gives a focal length of 61.1 mm. On frames without a raw-scan calibration the crosses imply about 595 pixels. The main results of earlier studies used 561.7, which is 6% shorter. This affects 831 of the 1,184 Apollo 15 to 17 photographs. For the other 353 the change is from 568.9 to 579.3 pixels. ([Values by film magazine](focal.csv))
 
-With the measured focal length, the soft skyline score identified 40/52 masked panoramas against 37/52 before. Three decisions were corrected and none broken, and log loss fell by 0.390 bits (95% interval 0.135 to 0.692). Apollo results elsewhere in this repository still use the old values and have not been recomputed.
+With the measured focal length, the soft skyline score identified 40/52 masked panoramas against 37/52 before. Three decisions were corrected and none broken, and log loss fell by 0.390 bits (95% interval 0.135 to 0.692). The main Apollo results have since been [repeated](../measured_focal/README.md) with a measured value.
 
 ## Recognition
 

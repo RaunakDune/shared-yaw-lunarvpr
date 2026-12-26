@@ -1,0 +1,86 @@
+method minus reference, correct decisions and bits, before and after
+photographs        best                                   vs processed                          
+      before  505 vs  461   +3.7 [ +2.0,  +5.6] +55 -11 
+      after   594 vs  590   +0.3 [ -0.5,  +1.3] +20 -16
+panoramas_masked   attitude, no rotations                 vs attitude, skyline only             
+      before   42 vs   42   +0.0 [ -9.6, +11.4] +3 -3  bits +0.143 [-0.150, +0.423] 
+      after    42 vs   46   -7.7 [-14.0,  -2.0] +0 -4  bits +0.150 [-0.040, +0.354]
+panoramas_masked   attitude model                         vs attitude, skyline only             
+      before   44 vs   42   +3.8 [ +0.0,  +9.3] +2 -0  bits +0.014 [-0.162, +0.166] 
+      after    45 vs   46   -1.9 [ -5.7,  +0.0] +0 -1  bits +0.034 [-0.052, +0.121]
+panoramas_masked   independent pivot                      vs attitude, skyline only             
+      before   46 vs   42   +7.7 [ +1.9, +14.3] +4 -0  bits -0.286 [-0.614, -0.018] 
+      after    47 vs   46   +1.9 [ -4.1,  +8.3] +2 -1  bits -0.086 [-0.271, +0.058]
+panoramas_masked   pose graph                             vs attitude, skyline only             
+      before   48 vs   42  +11.5 [ +3.6, +21.6] +6 -0  bits -0.439 [-0.843, -0.108] 
+      after    48 vs   46   +3.8 [ -3.4, +11.8] +3 -1  bits -0.160 [-0.394, +0.029]
+panoramas_masked   robust bundle                          vs attitude, skyline only             
+      before   48 vs   42  +11.5 [ +3.5, +21.6] +6 -0  bits -0.455 [-0.875, -0.118] 
+      after    48 vs   46   +3.8 [ -3.4, +11.8] +3 -1  bits -0.156 [-0.395, +0.038]
+panoramas_unmasked independent pivot                      vs attitude, skyline only             
+      before   46 vs   43   +5.8 [ +0.0, +11.7] +3 -0  bits -0.368 [-0.770, -0.027] 
+      after    49 vs   48   +1.9 [ -4.3,  +8.2] +2 -1  bits -0.135 [-0.377, +0.066]
+panoramas_unmasked pose graph                             vs attitude, skyline only             
+      before   48 vs   43   +9.6 [ -2.0, +21.2] +6 -1  bits -0.524 [-1.071, -0.085] 
+      after    48 vs   48   +0.0 [ -7.4,  +7.4] +2 -2  bits -0.245 [-0.641, +0.047]
+panoramas_unmasked robust bundle                          vs attitude, skyline only             
+      before   49 vs   43  +11.5 [ +0.0, +23.2] +7 -1  bits -0.538 [-1.088, -0.102] 
+      after    49 vs   48   +1.9 [ -4.3,  +8.0] +2 -1  bits -0.247 [-0.663, +0.048]
+contrast           DINOv2 CLS                             vs skyline only                       
+      before   44 vs   42   +3.8 [ -3.6, +11.5] +3 -1  bits -0.454 [-1.343, +0.053] 
+      after    46 vs   46   +0.0 [ -5.3,  +5.9] +1 -1  bits -0.288 [-1.101, +0.152]
+contrast           DINOv2 mean patch                      vs skyline only                       
+      before   44 vs   42   +3.8 [ -3.5, +11.8] +3 -1  bits -0.056 [-0.372, +0.215] 
+      after    46 vs   46   +0.0 [ -5.3,  +5.9] +1 -1  bits -0.089 [-0.475, +0.216]
+contrast           NetVLAD                                vs skyline only                       
+      before   42 vs   42   +0.0 [ -8.9,  +9.6] +3 -3  bits +0.194 [-0.174, +0.677] 
+      after    47 vs   46   +1.9 [ -3.8,  +8.3] +2 -1  bits +0.144 [-0.171, +0.574]
+contrast           ordered head                           vs skyline only                       
+      before   44 vs   42   +3.8 [ -3.5, +11.8] +3 -1  bits -0.013 [-0.182, +0.176] 
+      after    45 vs   46   -1.9 [ -7.7,  +4.3] +1 -2  bits -0.018 [-0.168, +0.141]
+contrast           terrain head                           vs skyline only                       
+      before   42 vs   42   +0.0 [ -5.3,  +5.9] +1 -1  bits -0.023 [-0.157, +0.115] 
+      after    46 vs   46   +0.0 [ -5.1,  +5.8] +1 -1  bits -0.031 [-0.153, +0.081]
+contrast           terrain head                           vs terrain head, heading reversed, aligned weights 
+      before   42 vs   43   -1.9 [ -8.2,  +4.2] +1 -2  bits -0.027 [-0.112, +0.049] 
+      after    46 vs   44   +3.8 [ +0.0,  +9.4] +2 -0  bits -0.062 [-0.151, +0.009]
+dense_learning     full rendering model                   vs skyline only                       
+      before   43 vs   43   +0.0 [ -5.2,  +5.8] +1 -1  bits -0.021 [-0.099, +0.064] 
+      after    46 vs   46   +0.0 [ +0.0,  +0.0] +0 -0  bits +0.004 [-0.067, +0.075]
+dense              skyline, ridges, rims and light        vs skyline                            
+      before  509 vs  489   +1.7 [ -0.6,  +4.2] +83 -63  bits -0.012 [-0.079, +0.050] 
+      after   547 vs  543   +0.3 [ -2.0,  +2.6] +80 -76  bits +0.010 [-0.049, +0.062]
+panorama_twelve    independent offsets and lights         vs skyline score sum                  
+      before   47 vs   42   +9.6 [ +0.0, +20.4] +6 -1  bits -0.150 [-0.382, +0.107] 
+      after    47 vs   46   +1.9 [ -4.0,  +8.5] +2 -1  bits -0.099 [-0.311, +0.153]
+panorama_twelve    shared position and Sun                vs skyline score sum                  
+      before   46 vs   42   +7.7 [ +0.0, +16.1] +5 -1  bits -0.084 [-0.338, +0.190] 
+      after    44 vs   46   -3.8 [-12.5,  +5.7] +2 -4  bits +0.010 [-0.278, +0.363]
+six_views          trajectory filter, links with offset   vs soft solver, links with offset     
+      before   37 vs   37   +0.0 [-13.2, +12.3] +6 -6  bits -1.101 [-2.749, +0.286] 
+      after    45 vs   42   +5.8 [ -2.0, +13.7] +4 -1  bits -1.492 [-2.752, -0.387]
+six_views          trajectory filter, links with offset   vs trajectory filter, rotation-only links 
+      before   37 vs   36   +1.9 [ -9.4, +12.0] +4 -3  bits -0.159 [-0.495, +0.228] 
+      after    45 vs   39  +11.5 [ +0.0, +23.5] +8 -2  bits -0.519 [-0.865, -0.145]
+six_views          trajectory filter, links with offset   vs trajectory filter, no links        
+      before   37 vs   37   +0.0 [-11.5, +11.3] +5 -5  bits -0.632 [-2.093, +0.568] 
+      after    45 vs   41   +7.7 [ +0.0, +17.0] +4 -0  bits -0.914 [-1.952, -0.113]
+six_views          trajectory filter, links with offset   vs soft skyline score                 
+      before   37 vs   37   +0.0 [-13.0, +12.3] +6 -6  bits -1.165 [-2.801, +0.265] 
+      after    45 vs   41   +7.7 [ -1.9, +18.0] +5 -1  bits -1.557 [-2.872, -0.418]
+six_views          soft solver, links with offset         vs soft skyline score                 
+      before   37 vs   37   +0.0 [ +0.0,  +0.0] +0 -0  bits -0.064 [-0.196, +0.058] 
+      after    42 vs   41   +1.9 [ +0.0,  +6.0] +1 -0  bits -0.065 [-0.209, +0.066]
+despina            v2nv_corrected                         vs v2nv_global                        
+      before   35 vs   29   +2.3 [ -3.9, +11.4] +29 -23 
+      after    40 vs   29   +4.2 [ -2.5, +13.7] +35 -24
+despina            v2ot_corrected                         vs v2ot_global                        
+      before   29 vs   29   +0.0 [ -5.7,  +8.0] +22 -22 
+      after    32 vs   29   +1.1 [ -4.8,  +9.7] +25 -22
+DESPINA, v1 mean of three seeds, old Shared-Yaw 14.30% NetVLAD 20.56%
+   v2, sign flips over 9 stations, net frames per station [-1, 2, 8, 0, 2, 0, 2, -4, -3] two-sided p 0.6875
+DESPINA, v1 mean of three seeds, new Shared-Yaw 15.33% NetVLAD 20.56%
+   v2, sign flips over 9 stations, net frames per station [-1, 3, 10, -1, 2, 0, 2, -3, -1] two-sided p 0.5000
+full turns, scored before magazine scale: n 25, median excess turn 3.4 deg, median size 3.5 deg
+full turns, scored before scan scale: n 25, median excess turn 1.5 deg, median size 3.4 deg
+full turns, not scored before scan scale: n 10, median excess turn 5.8 deg, median size 5.8 deg

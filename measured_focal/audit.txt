@@ -1,0 +1,23 @@
+frozen files unchanged 42
+Apollo 11: 15.631 px per mm, crop 638 to 822 of 1,100 px, field of view of the middle half 45.96 to 46.52 deg
+Apollo 12: 15.611 px per mm, crop 648 to 833 of 1,100 px, field of view of the middle half 45.91 to 46.47 deg
+Apollo 14: 15.488 px per mm, crop 704 to 842 of 1,100 px, field of view of the middle half 46.34 to 47.87 deg
+Apollo 15: 15.517 px per mm, crop 639 to 857 of 1,100 px, field of view of the middle half 46.26 to 47.08 deg
+Apollo 16: 15.673 px per mm, crop 677 to 831 of 1,100 px, field of view of the middle half 46.61 to 47.68 deg
+Apollo 17: 15.630 px per mm, crop 637 to 864 of 1,100 px, field of view of the middle half 46.11 to 47.68 deg
+largest control difference in log score, masked 7.6e-06 {'unmasked pivot 15': '7.4e-06', 'unmasked graph 15': '3.5e-01', 'unmasked bundle 15': '3.5e-01', 'unmasked pivot 16': '7.6e-06', 'unmasked graph 16': '7.6e-06', 'unmasked bundle 16': '7.6e-06', 'unmasked pivot 17': '7.6e-06', 'unmasked graph 17': '6.6e-01', 'unmasked bundle 17': '5.9e-01'}
+decisions recomputed 31328 that differ 0
+photographs old {'processed': [113, 86, 262], 'best': [113, 93, 299]} {'processed': 461, 'best': 505}
+photographs magazine {'processed': [150, 105, 334], 'best': [150, 102, 341]} {'processed': 589, 'best': 593}
+photographs scan {'processed': [150, 103, 337], 'best': [150, 100, 344]} {'processed': 590, 'best': 594}
+photographs corrected and broken 116 27
+unscored film, posteriors recomputed 456
+filter_off against soft_off 15 17 corrected 0 broken 2 exact sign test p 0.500 accuracy interval -9.1 to -4.0 points bits +0.069 (-0.343 to +0.440)
+filter_off against filter_rot 15 13 corrected 3 broken 1 exact sign test p 0.625 accuracy interval -3.4 to 20.8 points bits -0.517 (-0.798 to -0.329)
+filter_off above 90% confidence: 9 right of 9
+soft_off above 90% confidence: 12 right of 13
+soft_sky above 90% confidence: 10 right of 11
+filter_rot above 90% confidence: 0 right of 0
+Apollo 11 decoys 10 nearest neighbor 942 m farthest from the lunar module 5916 m horizon relief, SD in deg, stations [0.62] decoys 0.31 to 1.13
+Apollo 12 decoys 10 nearest neighbor 638 m farthest from the lunar module 3793 m horizon relief, SD in deg, stations [0.36, 0.37] decoys 0.26 to 0.51
+Apollo 14 decoys 10 nearest neighbor 709 m farthest from the lunar module 4895 m horizon relief, SD in deg, stations [1.21, 0.9, 1.35, 1.75, 2.48, 2.44, 2.43, 1.21, 1.68, 1.45, 1.14] decoys 1.38 to 6.25

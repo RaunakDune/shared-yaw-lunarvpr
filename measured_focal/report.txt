@@ -1,0 +1,215 @@
+photographs            processed                          published [113, 86, 262] repeated [113, 86, 262] 
+photographs            best                               published [113, 93, 299] repeated [113, 93, 299] 
+panoramas_masked       attitude, skyline only             published [10, 12, 20] repeated [10, 12, 20] 
+panoramas_masked       attitude, no rotations             published [10, 11, 21] repeated [10, 11, 21] 
+panoramas_masked       attitude model                     published [10, 13, 21] repeated [10, 13, 21] 
+panoramas_masked       independent pivot                  published [11, 15, 20] repeated [11, 15, 20] 
+panoramas_masked       pose graph                         published [11, 16, 21] repeated [11, 16, 21] 
+panoramas_masked       robust bundle                      published [11, 16, 21] repeated [11, 16, 21] 
+panoramas_unmasked     independent pivot                  published [11, 15, 20] repeated [11, 15, 20] 
+panoramas_unmasked     pose graph                         published [12, 15, 21] repeated [12, 15, 21] 
+panoramas_unmasked     robust bundle                      published [13, 15, 21] repeated [13, 15, 21] 
+contrast               skyline only                       published [10, 12, 20] repeated [10, 12, 20] 
+contrast               DINOv2 CLS                         published [10, 13, 21] repeated [10, 13, 21] 
+contrast               DINOv2 mean patch                  published [10, 13, 21] repeated [10, 13, 21] 
+contrast               NetVLAD                            published [10, 11, 21] repeated [10, 11, 21] 
+contrast               ordered head                       published [10, 13, 21] repeated [10, 13, 21] 
+contrast               terrain head                       published [10, 12, 20] repeated [10, 12, 20] 
+contrast               terrain head, separate headings    published [10, 12, 20] repeated [10, 12, 20] 
+dense_learning         skyline only                       published [10, 12, 21] repeated [10, 12, 21] 
+dense_learning         full rendering model               published [10, 13, 20] repeated [10, 13, 20] 
+dense                  skyline                            published [113, 93, 283] repeated [113, 93, 283] 
+dense                  skyline, ridges, rims and light    published [126, 86, 297] repeated [126, 86, 297] 
+despina                v2nv_corrected                     published [35] repeated [35] 
+despina                v1s0nv_corrected                   published [37] repeated [37] 
+despina                v1s1nv_corrected                   published [37] repeated [37] 
+despina                v1s2nv_corrected                   published [38] repeated [38] 
+panorama_twelve        skyline score sum                  published [10, 12, 20] repeated [10, 12, 20] 
+panorama_twelve        horizon vector                     published [12, 7, 15] repeated [12, 7, 15] 
+panorama_twelve        sum of best-light frame scores     published [11, 13, 21] repeated [11, 13, 21] 
+panorama_twelve        independent offsets and lights     published [12, 14, 21] repeated [12, 14, 21] 
+panorama_twelve        shared position                    published [10, 15, 21] repeated [10, 15, 21] 
+panorama_twelve        shared position and Sun            published [10, 15, 21] repeated [10, 15, 21] 
+controls that repeat the published count: 32 of 32
+
+Rerun with the measured focal length: before, after, corrected, broken, accuracy change in points, bits before and after with change
+photographs            processed                               461 ->  590 /1184  +158 -29  +10.9 [+7.0, +15.4] 
+photographs            best                                    505 ->  594 /1184  +116 -27  +7.5 [+4.4, +11.2] 
+panoramas_masked       attitude, skyline only                   42 ->   46 /52    +4 -0  +7.7 [+0.0, +16.7]   bits 1.279 -> 0.896  -0.383 [-0.717, -0.109]
+panoramas_masked       attitude, no rotations                   42 ->   42 /52    +0 -0  +0.0 [+0.0, +0.0]   bits 1.422 -> 1.046  -0.376 [-0.705, -0.100]
+panoramas_masked       attitude model                           44 ->   45 /52    +1 -0  +1.9 [+0.0, +6.0]   bits 1.292 -> 0.930  -0.363 [-0.691, -0.088]
+panoramas_masked       independent pivot                        46 ->   47 /52    +1 -0  +1.9 [+0.0, +5.9]   bits 0.993 -> 0.810  -0.183 [-0.330, -0.061]
+panoramas_masked       pose graph                               48 ->   48 /52    +0 -0  +0.0 [+0.0, +0.0]   bits 0.839 -> 0.736  -0.103 [-0.185, -0.035]
+panoramas_masked       robust bundle                            48 ->   48 /52    +0 -0  +0.0 [+0.0, +0.0]   bits 0.824 -> 0.740  -0.084 [-0.161, -0.023]
+panoramas_unmasked     attitude, skyline only                   43 ->   48 /52    +5 -0  +9.6 [+1.9, +19.2]   bits 1.254 -> 0.873  -0.380 [-0.693, -0.119]
+panoramas_unmasked     attitude, no rotations                   43 ->   43 /52    +1 -1  +0.0 [-5.6, +5.4]   bits 1.428 -> 1.011  -0.418 [-0.795, -0.103]
+panoramas_unmasked     attitude model                           45 ->   46 /52    +2 -1  +1.9 [-4.0, +8.7]   bits 1.301 -> 0.913  -0.388 [-0.750, -0.086]
+panoramas_unmasked     independent pivot                        46 ->   49 /52    +3 -0  +5.8 [+0.0, +11.9]   bits 0.886 -> 0.738  -0.148 [-0.282, -0.038]
+panoramas_unmasked     pose graph                               48 ->   48 /52    +2 -2  +0.0 [-7.0, +8.0]   bits 0.730 -> 0.628  -0.102 [-0.279, +0.029]
+panoramas_unmasked     robust bundle                            49 ->   49 /52    +1 -1  +0.0 [-5.8, +5.8]   bits 0.716 -> 0.626  -0.090 [-0.263, +0.024]
+contrast               skyline only                             42 ->   46 /52    +4 -0  +7.7 [+1.9, +14.8]   bits 1.362 -> 0.968  -0.394 [-0.712, -0.135]
+contrast_photographs   skyline only                            492 ->  580 /1184  +116 -28  +7.4 [+4.8, +10.3]   bits 3.321 -> 2.940  -0.381 [-0.521, -0.264]
+contrast               DINOv2 CLS                               44 ->   46 /52    +2 -0  +3.8 [+0.0, +9.3]   bits 0.908 -> 0.680  -0.228 [-0.415, -0.073]
+contrast_photographs   DINOv2 CLS                              511 ->  589 /1184  +112 -34  +6.6 [+4.2, +9.3]   bits 2.486 -> 2.286  -0.200 [-0.277, -0.137]
+contrast               DINOv2 mean patch                        44 ->   46 /52    +2 -0  +3.8 [+0.0, +9.3]   bits 1.306 -> 0.879  -0.427 [-0.816, -0.113]
+contrast_photographs   DINOv2 mean patch                       507 ->  577 /1184  +105 -35  +5.9 [+4.2, +7.7]   bits 3.203 -> 2.839  -0.363 [-0.516, -0.236]
+contrast               NetVLAD                                  42 ->   47 /52    +5 -0  +9.6 [+3.9, +15.1]   bits 1.556 -> 1.112  -0.445 [-0.826, -0.131]
+contrast_photographs   NetVLAD                                 500 ->  579 /1184  +104 -25  +6.7 [+4.6, +8.8]   bits 3.326 -> 2.946  -0.380 [-0.526, -0.258]
+contrast               ordered head                             44 ->   45 /52    +1 -0  +1.9 [+0.0, +6.0]   bits 1.349 -> 0.950  -0.399 [-0.742, -0.115]
+contrast_photographs   ordered head                            502 ->  594 /1184  +116 -24  +7.8 [+5.6, +10.1]   bits 3.274 -> 2.896  -0.378 [-0.522, -0.259]
+contrast               terrain head                             42 ->   46 /52    +4 -0  +7.7 [+2.0, +14.3]   bits 1.339 -> 0.937  -0.403 [-0.740, -0.122]
+contrast_photographs   terrain head                            501 ->  588 /1184  +113 -26  +7.3 [+5.1, +9.7]   bits 3.262 -> 2.887  -0.375 [-0.516, -0.257]
+contrast               terrain head, separate headings          42 ->   44 /52    +2 -0  +3.8 [+0.0, +9.3]   bits 1.361 -> 0.977  -0.384 [-0.709, -0.118]
+contrast_photographs   terrain head, separate headings         493 ->  577 /1184  +112 -28  +7.1 [+4.7, +9.8]   bits 3.317 -> 2.939  -0.379 [-0.521, -0.261]
+contrast               terrain head, heading reversed           42 ->   44 /52    +2 -0  +3.8 [+0.0, +9.1]   bits 1.475 -> 1.109  -0.366 [-0.694, -0.092]
+contrast_photographs   terrain head, heading reversed          491 ->  565 /1184  +108 -34  +6.2 [+3.5, +9.3]   bits 3.433 -> 3.037  -0.396 [-0.536, -0.275]
+dense_learning         skyline only                             43 ->   46 /52    +3 -0  +5.8 [+0.0, +12.0]   bits 1.361 -> 0.968  -0.393 [-0.708, -0.130]
+dense_learning         full rendering model                     43 ->   46 /52    +3 -0  +5.8 [+0.0, +11.8]   bits 1.340 -> 0.972  -0.368 [-0.671, -0.115]
+dense                  skyline                                 489 ->  543 /1184  +93 -39  +4.6 [+2.4, +6.8]   bits 2.462 -> 2.285  -0.177 [-0.236, -0.126]
+dense                  skyline, ridges, rims and light         509 ->  547 /1184  +91 -53  +3.2 [+0.8, +5.7]   bits 2.451 -> 2.295  -0.156 [-0.214, -0.104]
+panorama_twelve        skyline score sum                        42 ->   46 /52    +4 -0  +7.7 [+1.9, +14.5]   bits 1.085 -> 0.829  -0.256 [-0.499, -0.072]
+panorama_twelve        horizon vector                           34 ->   36 /52    +5 -3  +3.8 [-7.0, +15.7]   bits 2.501 -> 2.375  -0.126 [-0.174, -0.085]
+panorama_twelve        sum of best-light frame scores           45 ->   46 /52    +2 -1  +1.9 [-4.0, +8.3]   bits 1.052 -> 0.846  -0.206 [-0.484, -0.012]
+panorama_twelve        independent offsets and lights           47 ->   47 /52    +1 -1  +0.0 [-5.2, +5.6]   bits 0.935 -> 0.730  -0.205 [-0.456, -0.027]
+panorama_twelve        shared position                          46 ->   47 /52    +2 -1  +1.9 [-4.1, +8.0]   bits 1.007 -> 0.816  -0.191 [-0.385, -0.040]
+panorama_twelve        shared position and Sun                  46 ->   44 /52    +0 -2  -3.8 [-8.9, +0.0]   bits 1.001 -> 0.839  -0.162 [-0.342, -0.014]
+despina                v2nv_global                              29 ->   29 /261   +0 -0  +0.0 [+0.0, +0.0] 
+despina                v2nv_corrected                           35 ->   40 /261   +7 -2  +1.9 [+0.0, +3.4] 
+despina                v2ot_global                              29 ->   29 /261   +0 -0  +0.0 [+0.0, +0.0] 
+despina                v2ot_corrected                           29 ->   32 /261   +3 -0  +1.1 [+0.0, +2.6] 
+despina                v1s0nv_global                            55 ->   55 /261   +0 -0  +0.0 [+0.0, +0.0] 
+despina                v1s0nv_corrected                         37 ->   42 /261   +7 -2  +1.9 [+0.6, +3.3] 
+despina                v1s1nv_global                            59 ->   59 /261   +0 -0  +0.0 [+0.0, +0.0] 
+despina                v1s1nv_corrected                         37 ->   37 /261   +3 -3  +0.0 [-1.8, +1.4] 
+despina                v1s2nv_global                            47 ->   47 /261   +0 -0  +0.0 [+0.0, +0.0] 
+despina                v1s2nv_corrected                         38 ->   41 /261   +4 -1  +1.1 [+0.0, +2.7] 
+six_views              trajectory filter, links with offset     37 ->   45 /52    +9 -1  +15.4 [+5.9, +26.3]   bits 1.616 -> 0.793  -0.823 [-1.345, -0.383]
+six_views              trajectory filter, rotation-only links   36 ->   39 /52    +6 -3  +5.8 [-3.7, +15.4]   bits 1.775 -> 1.312  -0.463 [-0.665, -0.287]
+six_views              trajectory filter, no links              37 ->   41 /52    +4 -0  +7.7 [+1.9, +14.5]   bits 2.248 -> 1.707  -0.541 [-0.915, -0.221]
+six_views              soft solver, links with offset           37 ->   42 /52    +5 -0  +9.6 [+2.2, +16.7]   bits 2.718 -> 2.285  -0.433 [-0.769, -0.141]
+six_views              soft skyline score                       37 ->   41 /52    +4 -0  +7.7 [+1.9, +14.3]   bits 2.782 -> 2.350  -0.432 [-0.759, -0.146]
+six_views              soft solver, archived settings           36 ->   41 /52    +5 -0  +9.6 [+2.2, +16.7]   bits 2.129 -> 1.819  -0.310 [-0.527, -0.115]
+
+magazine medians instead of the scan scale: {'trajectory filter, links with offset': 45, 'trajectory filter, rotation-only links': 40, 'trajectory filter, no links': 39, 'soft solver, links with offset': 40, 'soft skyline score': 40, 'soft solver, archived settings': 40}
+
+all 29, primary
+  filter_none          15/29 ties 0 bits 2.194 brier 0.528 confidence 0.55
+  filter_rot           13/29 ties 0 bits 2.695 brier 0.705 confidence 0.30
+  filter_off           15/29 ties 1 bits 2.177 brier 0.513 confidence 0.54
+  filter_off_reversed   8/29 ties 1 bits 2.854 brier 0.757 confidence 0.34
+  soft_sky             17/29 ties 0 bits 2.173 brier 0.564 confidence 0.61
+  soft_off             17/29 ties 0 bits 2.108 brier 0.549 confidence 0.64
+  rigid_off             5/29 ties 0 bits 3.720 brier 0.938 confidence 0.42
+  soft_archived        14/29 ties 0 bits 1.970 brier 0.556 confidence 0.59
+    filter_off vs soft_off             -6.9 points [-9.1, -4.0] corrected 0 broken 2, bits +0.069 [-0.358, +0.448]
+    filter_off vs filter_rot           +6.9 points [-3.3, +20.8] corrected 3 broken 1, bits -0.517 [-0.789, -0.328]
+    filter_off vs soft_archived        +3.4 points [+0.0, +8.7] corrected 1 broken 0, bits +0.208 [+0.049, +0.400]
+    filter_off vs soft_sky             -6.9 points [-9.1, -4.0] corrected 0 broken 2, bits +0.004 [-0.426, +0.429]
+    filter_off vs filter_none          +0.0 points [-6.7, +8.3] corrected 1 broken 1, bits -0.017 [-0.102, +0.070]
+    filter_off vs filter_off_reversed  +24.1 points [+10.3, +43.5] corrected 7 broken 0, bits -0.677 [-0.998, -0.425]
+    soft_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 1 broken 1, bits -0.065 [-0.111, -0.001]
+    filter_off vs rigid_off            +34.5 points [+20.0, +56.5] corrected 10 broken 0, bits -1.542 [-1.889, -1.093]
+
+Apollo 11, 12, 14 with decoys
+  filter_none           9/21 ties 0 bits 2.667 brier 0.589 confidence 0.49
+  filter_rot            7/21 ties 0 bits 3.214 brier 0.821 confidence 0.23
+  filter_off           10/21 ties 0 bits 2.589 brier 0.579 confidence 0.50
+  filter_off_reversed   5/21 ties 0 bits 3.326 brier 0.855 confidence 0.28
+  soft_sky             12/21 ties 0 bits 2.233 brier 0.563 confidence 0.52
+  soft_off             12/21 ties 0 bits 2.168 brier 0.544 confidence 0.54
+  rigid_off             2/21 ties 0 bits 4.491 brier 1.073 confidence 0.40
+  soft_archived         9/21 ties 0 bits 2.229 brier 0.593 confidence 0.50
+    filter_off vs soft_off             -9.5 points [-11.5, -6.2] corrected 0 broken 2, bits +0.421 [+0.268, +0.668]
+    filter_off vs filter_rot           +14.3 points [+0.0, +37.5] corrected 3 broken 0, bits -0.625 [-1.053, -0.367]
+    filter_off vs soft_archived        +4.8 points [+0.0, +12.5] corrected 1 broken 0, bits +0.360 [+0.223, +0.565]
+    filter_off vs soft_sky             -9.5 points [-11.5, -6.2] corrected 0 broken 2, bits +0.357 [+0.157, +0.679]
+    filter_off vs filter_none          +4.8 points [+0.0, +12.5] corrected 1 broken 0, bits -0.077 [-0.133, -0.037]
+    filter_off vs filter_off_reversed  +23.8 points [+7.7, +50.0] corrected 5 broken 0, bits -0.737 [-1.118, -0.500]
+    soft_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 1 broken 1, bits -0.064 [-0.117, +0.021]
+    filter_off vs rigid_off            +38.1 points [+19.2, +68.8] corrected 8 broken 0, bits -1.902 [-2.195, -1.450]
+
+Apollo 15, 17 stations
+  filter_none           6/8 ties 0 bits 0.954 brier 0.368 confidence 0.73
+  filter_rot            6/8 ties 0 bits 1.332 brier 0.399 confidence 0.51
+  filter_off            5/8 ties 1 bits 1.096 brier 0.339 confidence 0.63
+  filter_off_reversed   3/8 ties 1 bits 1.616 brier 0.500 confidence 0.49
+  soft_sky              5/8 ties 0 bits 2.018 brier 0.566 confidence 0.86
+  soft_off              5/8 ties 0 bits 1.951 brier 0.564 confidence 0.88
+  rigid_off             3/8 ties 0 bits 1.694 brier 0.586 confidence 0.48
+  soft_archived         5/8 ties 0 bits 1.290 brier 0.460 confidence 0.81
+    filter_off vs soft_off             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.855 [-2.417, +0.322]
+    filter_off vs filter_rot           -12.5 points [-37.5, +0.0] corrected 0 broken 1, bits -0.236 [-0.450, +0.061]
+    filter_off vs soft_archived        +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.193 [-0.686, +0.290]
+    filter_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.922 [-2.540, +0.303]
+    filter_off vs filter_none          -12.5 points [-37.5, +0.0] corrected 0 broken 1, bits +0.142 [-0.139, +0.483]
+    filter_off vs filter_off_reversed  +25.0 points [+0.0, +50.0] corrected 2 broken 0, bits -0.519 [-1.238, +0.186]
+    soft_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.067 [-0.122, -0.012]
+    filter_off vs rigid_off            +25.0 points [+0.0, +66.7] corrected 2 broken 0, bits -0.598 [-1.349, +0.002]
+
+Apollo 11
+  filter_none           0/5 ties 0 bits 6.002 brier 1.109 confidence 0.26
+  filter_rot            0/5 ties 0 bits 5.067 brier 1.051 confidence 0.20
+  filter_off            0/5 ties 0 bits 5.982 brier 1.127 confidence 0.28
+  filter_off_reversed   0/5 ties 0 bits 5.267 brier 1.060 confidence 0.19
+  soft_sky              1/5 ties 0 bits 3.966 brier 0.967 confidence 0.23
+  soft_off              1/5 ties 0 bits 4.073 brier 0.973 confidence 0.26
+  rigid_off             0/5 ties 0 bits 4.563 brier 1.158 confidence 0.36
+  soft_archived         0/5 ties 0 bits 3.728 brier 0.996 confidence 0.29
+
+Apollo 12
+  filter_none           0/7 ties 0 bits 3.433 brier 0.911 confidence 0.14
+  filter_rot            0/7 ties 0 bits 3.473 brier 0.912 confidence 0.11
+  filter_off            1/7 ties 0 bits 3.286 brier 0.885 confidence 0.14
+  filter_off_reversed   0/7 ties 0 bits 3.794 brier 0.964 confidence 0.17
+  soft_sky              2/7 ties 0 bits 3.602 brier 0.935 confidence 0.24
+  soft_off              2/7 ties 0 bits 3.382 brier 0.882 confidence 0.27
+  rigid_off             0/7 ties 0 bits 6.829 brier 1.317 confidence 0.49
+  soft_archived         0/7 ties 0 bits 3.513 brier 0.941 confidence 0.28
+
+Apollo 14
+  filter_none           9/9 ties 0 bits 0.218 brier 0.049 confidence 0.88
+  filter_rot            7/9 ties 0 bits 1.982 brier 0.622 confidence 0.33
+  filter_off            9/9 ties 0 bits 0.163 brier 0.036 confidence 0.90
+  filter_off_reversed   5/9 ties 0 bits 1.884 brier 0.657 confidence 0.42
+  soft_sky              9/9 ties 0 bits 0.205 brier 0.049 confidence 0.89
+  soft_off              9/9 ties 0 bits 0.166 brier 0.043 confidence 0.91
+  rigid_off             2/9 ties 0 bits 2.633 brier 0.835 confidence 0.36
+  soft_archived         9/9 ties 0 bits 0.398 brier 0.098 confidence 0.80
+
+Apollo 15
+  filter_none           3/5 ties 0 bits 0.626 brier 0.327 confidence 0.84
+  filter_rot            3/5 ties 0 bits 1.036 brier 0.334 confidence 0.58
+  filter_off            3/5 ties 0 bits 0.897 brier 0.335 confidence 0.65
+  filter_off_reversed   2/5 ties 0 bits 1.402 brier 0.462 confidence 0.55
+  soft_sky              3/5 ties 0 bits 0.980 brier 0.449 confidence 0.88
+  soft_off              3/5 ties 0 bits 0.940 brier 0.460 confidence 0.89
+  rigid_off             2/5 ties 0 bits 1.504 brier 0.593 confidence 0.53
+  soft_archived         3/5 ties 0 bits 0.709 brier 0.355 confidence 0.84
+
+Apollo 17
+  filter_none           3/3 ties 0 bits 1.500 brier 0.435 confidence 0.55
+  filter_rot            3/3 ties 0 bits 1.826 brier 0.508 confidence 0.39
+  filter_off            2/3 ties 1 bits 1.429 brier 0.347 confidence 0.58
+  filter_off_reversed   1/3 ties 1 bits 1.972 brier 0.564 confidence 0.39
+  soft_sky              2/3 ties 0 bits 3.749 brier 0.762 confidence 0.84
+  soft_off              2/3 ties 0 bits 3.637 brier 0.737 confidence 0.86
+  rigid_off             1/3 ties 0 bits 2.012 brier 0.575 confidence 0.40
+  soft_archived         2/3 ties 0 bits 2.258 brier 0.636 confidence 0.76
+
+Apollo 14 traverse, 11 stations
+  filter_none           8/9 ties 0 bits 0.631 brier 0.209 confidence 0.70
+  filter_rot            5/9 ties 0 bits 2.313 brier 0.722 confidence 0.28
+  filter_off            9/9 ties 0 bits 0.439 brier 0.140 confidence 0.78
+  filter_off_reversed   3/9 ties 0 bits 2.559 brier 0.788 confidence 0.41
+  soft_sky              9/9 ties 0 bits 0.567 brier 0.177 confidence 0.71
+  soft_off              9/9 ties 0 bits 0.471 brier 0.136 confidence 0.76
+  rigid_off             2/9 ties 0 bits 2.943 brier 0.818 confidence 0.31
+  soft_archived         8/9 ties 0 bits 0.996 brier 0.339 confidence 0.59
+    filter_off vs soft_off             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.032 [-0.229, +0.192]
+    filter_off vs filter_rot           +44.4 points [+11.1, +77.8] corrected 4 broken 0, bits -1.875 [-2.444, -1.376]
+    filter_off vs soft_archived        +11.1 points [+0.0, +33.3] corrected 1 broken 0, bits -0.557 [-0.846, -0.265]
+    filter_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.128 [-0.362, +0.099]
+    filter_off vs filter_none          +11.1 points [+0.0, +33.3] corrected 1 broken 0, bits -0.193 [-0.469, +0.043]
+    filter_off vs filter_off_reversed  +66.7 points [+33.3, +100.0] corrected 6 broken 0, bits -2.121 [-3.182, -1.266]
+    soft_off vs soft_sky             +0.0 points [+0.0, +0.0] corrected 0 broken 0, bits -0.096 [-0.187, -0.021]
+    filter_off vs rigid_off            +77.8 points [+44.4, +100.0] corrected 7 broken 0, bits -2.504 [-3.208, -1.735]

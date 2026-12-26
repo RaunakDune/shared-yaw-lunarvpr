@@ -1,5 +1,7 @@
 # Geographic pose graphs for Apollo panoramas
 
+**Later correction.** This study used a focal length that was about 6% too short for most photographs. With the [measured value](../measured_focal/README.md) this graph, one pass and independent pivot localization each identify 49/52, and the skyline score alone identifies 48/52. These totals no longer show a benefit of cross-panorama matches.
+
 **The frozen graph identified 49 of 52 panoramas. Independent pivot localization got 46. One pass over the same links got 50.** The observations support the value of cross-panorama matches. They provide little evidence that repeatedly propagating station beliefs improves recognition.
 
 [Freeze](https://github.com/RaunakDune/shared-yaw-lunarvpr/commit/fd0a0b4) · [Protocol](plan.md) · [Calibration](config.json) · [Apollo decisions](apollo.csv) · [Complete simulation](simulation.csv) · [Split simulation](split.csv)

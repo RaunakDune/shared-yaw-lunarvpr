@@ -1,5 +1,7 @@
 # Continuous geographic bundle adjustment on lunar panoramas
 
+**Later correction.** This study used a focal length that was about 6% too short for most photographs. With the [measured value](../measured_focal/README.md) the robust bundle still identifies 49/52, and the skyline score alone identifies 48/52.
+
 **Fitting shared landmarks corrected one station decision compared with the matched graph. Moving the cameras added no station corrections.** The clearest gain was in predicting an unseen bearing on Apollo 17. There is no evidence for improved absolute position accuracy.
 
 [Freeze](https://github.com/RaunakDune/shared-yaw-lunarvpr/commit/9531f85) · [Protocol](plan.md) · [Simulation calibration](config.json) · [Apollo decisions](apollo.csv) · [Held-out errors](bearing_errors.csv) · [Fit summaries](apollo.json)

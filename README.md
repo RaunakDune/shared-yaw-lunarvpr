@@ -4,7 +4,9 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
-[A camera carried off the turning axis](camera_offset/README.md) and a focal length 6% too short together explain why Apollo rotations did not close. On new film from Apollo 11, 12 and 14, seven complete turns exceeded 360 degrees by a median of 1.8 degrees with both corrected, against 41.6 before. With the corrected links the trajectory filter scored 45/52 on masked Apollo 15 to 17 panoramas against 40/52 for the soft solver. On fresh polar simulations it scored 175/288 against 184/288. Apollo results in the entries below still use the old focal length.
+[The main Apollo results with the measured focal length](measured_focal/README.md) replace a value that was about 6% too short. The terrain solver now identifies 594 of 1,184 Apollo 15 to 17 photographs against 505 before. On masked panoramas the skyline score rose from 42/52 to 46/52, while the pose graph and the robust bundle stayed at 48/52, so their advantage over the skyline is no longer supported. On 29 panoramas from Apollo 11 to 17 that no map-based study here had scored, the trajectory filter identified 15 and the soft solver 17.
+
+[A camera carried off the turning axis](camera_offset/README.md) and a focal length 6% too short together explain why Apollo rotations did not close. On new film from Apollo 11, 12 and 14, seven complete turns exceeded 360 degrees by a median of 1.8 degrees with both corrected, against 41.6 before. With the corrected links the trajectory filter scored 45/52 on masked Apollo 15 to 17 panoramas against 40/52 for the soft solver. On fresh polar simulations it scored 175/288 against 184/288. Apollo results in the entries below use the old focal length.
 
 [A filter over uncertain camera motion](uncertain_motion/README.md) scored 172/288 on fresh south polar simulations and 35/52 on masked Apollo panoramas, against 176/288 and 37/52 for the refitted soft solver. A later check found that image rotations on Apollo exceed a full turn by 24 to 51 degrees in all 14 panoramas whose links form a complete ring.
 

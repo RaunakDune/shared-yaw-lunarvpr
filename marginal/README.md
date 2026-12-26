@@ -1,5 +1,7 @@
 # Marginalizing camera attitude over terrain boundaries
 
+**Later correction.** This study used a focal length that was about 6% too short for most photographs. With the [measured value](../measured_focal/README.md) the robust bundle still identifies 48/52, but the skyline score alone rises from 42/52 to 46/52. The advantage of the bundle over the skyline score is no longer supported.
+
 **The masked robust bundle identified 48 of 52 Apollo panoramas. Summing over attitude paths identified 44.** The bundle made the same station choices as its input graph. On Apollo the attitude sum made the same choices as the single best path. Neither refinement added a station correction over its immediate baseline.
 
 [Published freeze](https://github.com/RaunakDune/shared-yaw-lunarvpr/commit/5f80cb7) · [Protocol](plan.md) · [Methods and replay](methods.md) · [Calibration](config.json) · [Apollo predictions](apollo.csv) · [Numerical audit](audit.txt) · [Attitude support](support.txt)
