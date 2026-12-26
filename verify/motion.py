@@ -14,7 +14,7 @@ def synthetic(name,index):
     rng.normal(0,30,2);rng.uniform(size=2)
     rng.normal(size=(811,811))
     if m<8:rng.uniform(size=2)
-    yaw=rng.uniform(0,360);speed=rng.choice([1,-1])*rng.uniform(17,30)
+    yaw=rng.uniform(0,360);speed=rng.choice([-1,1] if m<8 else [1,-1])*rng.uniform(17,30)
     matrices=[]
     for i in range(12):
         matrices.append(rotation([yaw+i*speed+rng.normal(0,2),rng.uniform(-22,6),rng.uniform(-18,18)]))
