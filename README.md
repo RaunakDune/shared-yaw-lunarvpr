@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Shared camera trajectory integration](trajectory/README.md) recovered six of nine lost pilot fixes with exact rotations. On fresh south polar simulations it scored 59/96 with exact rotations and 58/96 with fusion, against 63/96 for the previous solver. On masked Apollo panoramas, enforcing the measured visual trajectory reduced recognition from 36/52 to 9/52.
+
 [Persistent terrain and multi-rate tracking](persistent/README.md) reduced median simulated rotation error from 1.33° to 0.78° below 1° solar elevation. Gyro, fused and exact relative rotations gave identical station decisions on all 96 sweeps. Each scored 57/96 against 66/96 with skylines alone. Dense visual tracking scored 36/52 on masked Apollo panoramas against 37/52 with skylines alone.
 
 [Two-station verification with image-measured camera rotations](verify/README.md) confirmed 13 of 52 masked Apollo panoramas, with 11 correct. Tracking through intermediate photographs required 17.75 images on average. With six images alone the method issued no fixes. Neither subdegree south polar simulation set had complete visual rotation chains.

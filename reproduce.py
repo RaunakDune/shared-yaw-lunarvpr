@@ -64,6 +64,7 @@ for folder, scripts in {
     "confirm": ["evaluate.py", "audit.py", "angles.py", "diagnostic.py", "forecast_check.py"],
     "verify": ["evaluate.py", "audit.py", "diagnostic.py"],
     "persistent": ["study.py", "audit.py", "diagnostic.py"],
+    "trajectory": ["evaluate.py", "audit.py", "transfer.py"],
 }.items():
     for script in scripts:
         print(f"Running {folder}/{script}", flush=True)
