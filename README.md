@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Persistent terrain and multi-rate tracking](persistent/README.md) reduced median simulated rotation error from 1.33° to 0.78° below 1° solar elevation. Gyro, fused and exact relative rotations gave identical station decisions on all 96 sweeps. Each scored 57/96 against 66/96 with skylines alone. Dense visual tracking scored 36/52 on masked Apollo panoramas against 37/52 with skylines alone.
+
 [Two-station verification with image-measured camera rotations](verify/README.md) confirmed 13 of 52 masked Apollo panoramas, with 11 correct. Tracking through intermediate photographs required 17.75 images on average. With six images alone the method issued no fixes. Neither subdegree south polar simulation set had complete visual rotation chains.
 
 [Terrain prediction and a withheld confirmation view](confirm/README.md) produced five correct fixes in 52 masked Apollo attempts and thirteen in 144 new south polar simulations. No wrong fix passed, but coverage stayed below 10% on both tests. Illumination helped predict overall visibility more than it helped choose a specific view.
