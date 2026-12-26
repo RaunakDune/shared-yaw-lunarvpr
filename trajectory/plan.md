@@ -1,0 +1,5 @@
+# Shared trajectory test
+
+Pilot on the older blocks 3-6 at unit score weight and 1/sqrt(6) output scale, exact rotations first. Double heading sampling and use 5x5 tilt samples on pilot block 3 as a numerical check. Fit score weight by station log loss on 0 and 1, then posterior scale on 2. Pool dense and fused for shared settings, fit independent views separately. All controls inherit the previous simulation configuration.
+
+Test new blocks 7-10 at 86 S and 21, 115, 191 and 318 E with eight stations each and solar elevations 0.15, 0.45 and 0.85 degrees. Use the fixed texture arm only. Compare exact then fused and dense versus previous matched motion solver, original skyline and new independent integration. Evaluate dense visual only and independent views on masked Apollo 15-17. Start a new trajectory after any missing visual link. No synthetic gyro on Apollo. Report unique top-1 with ties failed, bits and Brier, paired 95% station bootstrap stratified by region or mission, 20000 replicates. No updates to the estimator after this point.
