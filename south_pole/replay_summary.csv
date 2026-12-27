@@ -1,0 +1,57 @@
+film,views,method,n,correct,bits,brier,above_90,above_90_right
+"Apollo 12 traverse, decoys",all,no Sun,8,4,3.036,0.675,3,2
+"Apollo 12 traverse, decoys",all,Sun heading of the last study,8,3,2.96,0.809,3,2
+"Apollo 12 traverse, decoys",all,network of the last study with unknown bend,8,4,2.365,0.675,3,3
+"Apollo 12 traverse, decoys",all,new Sun heading with unknown bend,8,4,2.614,0.706,4,3
+"Apollo 12 traverse, decoys",six,no Sun,8,5,2.011,0.582,2,2
+"Apollo 12 traverse, decoys",six,Sun heading of the last study,8,2,3.455,0.935,3,2
+"Apollo 12 traverse, decoys",six,network of the last study with unknown bend,8,3,3.245,0.851,2,2
+"Apollo 12 traverse, decoys",six,new Sun heading with unknown bend,8,3,2.872,0.819,3,2
+"Apollo 12 traverse, own stations",all,no Sun,8,6,1.392,0.394,2,2
+"Apollo 12 traverse, own stations",all,Sun heading of the last study,8,4,1.623,0.561,3,3
+"Apollo 12 traverse, own stations",all,network of the last study with unknown bend,8,6,1.063,0.378,4,4
+"Apollo 12 traverse, own stations",all,new Sun heading with unknown bend,8,4,1.224,0.425,4,4
+"Apollo 12 traverse, own stations",six,no Sun,8,5,1.752,0.488,2,2
+"Apollo 12 traverse, own stations",six,Sun heading of the last study,8,2,2.333,0.813,2,2
+"Apollo 12 traverse, own stations",six,network of the last study with unknown bend,8,4,2.025,0.694,2,2
+"Apollo 12 traverse, own stations",six,new Sun heading with unknown bend,8,3,2.029,0.727,2,2
+Apollo 11 and 12,all,no Sun,12,5,5.364,0.975,4,2
+Apollo 11 and 12,all,Sun heading of the last study,12,6,2.331,0.657,5,4
+Apollo 11 and 12,all,network of the last study with unknown bend,12,6,2.116,0.592,5,5
+Apollo 11 and 12,all,new Sun heading with unknown bend,12,6,2.079,0.624,6,5
+Apollo 11 and 12,six,no Sun,12,2,5.679,1.295,1,0
+Apollo 11 and 12,six,Sun heading of the last study,12,5,4.11,0.864,1,0
+Apollo 11 and 12,six,network of the last study with unknown bend,12,5,4.237,0.896,1,0
+Apollo 11 and 12,six,new Sun heading with unknown bend,12,4,4.333,0.963,1,0
+Apollo 14,all,no Sun,9,9,0.001,0.0,9,9
+Apollo 14,all,Sun heading of the last study,9,9,0.0,0.0,9,9
+Apollo 14,all,network of the last study with unknown bend,9,9,0.0,0.0,9,9
+Apollo 14,all,new Sun heading with unknown bend,9,9,0.0,0.0,9,9
+Apollo 14,six,no Sun,9,7,1.111,0.237,7,7
+Apollo 14,six,Sun heading of the last study,9,8,0.675,0.186,7,7
+Apollo 14,six,network of the last study with unknown bend,9,8,0.628,0.174,7,7
+Apollo 14,six,new Sun heading with unknown bend,9,7,0.664,0.182,7,7
+"Apollo 15 and 17, new in an earlier study",all,no Sun,8,6,1.551,0.364,5,5
+"Apollo 15 and 17, new in an earlier study",all,Sun heading of the last study,8,6,1.034,0.299,5,5
+"Apollo 15 and 17, new in an earlier study",all,network of the last study with unknown bend,8,6,1.164,0.334,5,5
+"Apollo 15 and 17, new in an earlier study",all,new Sun heading with unknown bend,8,7,0.798,0.207,5,5
+"Apollo 15 and 17, new in an earlier study",six,no Sun,8,7,1.573,0.442,4,3
+"Apollo 15 and 17, new in an earlier study",six,Sun heading of the last study,8,7,1.324,0.396,3,3
+"Apollo 15 and 17, new in an earlier study",six,network of the last study with unknown bend,8,6,1.298,0.403,4,4
+"Apollo 15 and 17, new in an earlier study",six,new Sun heading with unknown bend,8,6,1.239,0.382,4,4
+"Apollo 15 to 17, known",all,no Sun,52,48,0.413,0.119,46,46
+"Apollo 15 to 17, known",all,Sun heading of the last study,52,49,0.254,0.088,44,44
+"Apollo 15 to 17, known",all,network of the last study with unknown bend,52,49,0.251,0.091,45,45
+"Apollo 15 to 17, known",all,new Sun heading with unknown bend,52,49,0.212,0.086,45,45
+"Apollo 15 to 17, known",six,no Sun,52,40,1.549,0.409,25,23
+"Apollo 15 to 17, known",six,Sun heading of the last study,52,40,1.168,0.341,25,23
+"Apollo 15 to 17, known",six,network of the last study with unknown bend,52,40,1.116,0.314,30,28
+"Apollo 15 to 17, known",six,new Sun heading with unknown bend,52,43,1.14,0.315,30,28
+all 89 panoramas,all,no Sun,89,72,1.377,0.295,67,64
+all 89 panoramas,all,Sun heading of the last study,89,73,0.822,0.24,66,64
+all 89 panoramas,all,network of the last study with unknown bend,89,74,0.749,0.224,67,67
+all 89 panoramas,all,new Sun heading with unknown bend,89,75,0.711,0.217,69,67
+all 89 panoramas,six,no Sun,89,61,2.105,0.53,39,35
+all 89 panoramas,six,Sun heading of the last study,89,62,1.734,0.454,39,35
+all 89 panoramas,six,network of the last study with unknown bend,89,62,1.695,0.434,44,41
+all 89 panoramas,six,new Sun heading with unknown bend,89,63,1.687,0.44,45,41

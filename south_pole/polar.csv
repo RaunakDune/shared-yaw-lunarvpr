@@ -1,0 +1,101 @@
+links,views,part,method,n,correct,bits,brier,confidence,above_90,above_90_right
+as found,all,all,"true skyline, no Sun",132,110,0.942,0.235,0.832,85,82
+as found,all,all,"true skyline, Sun heading of the last study",132,115,0.763,0.212,0.843,88,85
+as found,all,all,"skyline and lit edge, no Sun heading",132,124,0.292,0.079,0.936,114,113
+as found,all,all,"skyline, lit edge and Sun heading",132,130,0.089,0.029,0.973,124,124
+as found,all,all,as before without a bend,132,130,0.121,0.023,0.994,129,128
+as found,all,all,"skyline, lit edge and true headings",132,130,0.072,0.023,0.968,122,122
+as found,all,sunlight,"true skyline, no Sun",80,59,1.484,0.368,0.753,38,35
+as found,all,sunlight,"true skyline, Sun heading of the last study",80,64,1.166,0.323,0.778,42,39
+as found,all,sunlight,"skyline and lit edge, no Sun heading",80,73,0.424,0.115,0.917,65,64
+as found,all,sunlight,"skyline, lit edge and Sun heading",80,78,0.12,0.04,0.969,74,74
+as found,all,sunlight,as before without a bend,80,78,0.192,0.036,0.995,79,78
+as found,all,sunlight,"skyline, lit edge and true headings",80,78,0.095,0.03,0.96,72,72
+as found,all,shadow,"true skyline, no Sun",52,51,0.109,0.03,0.955,47,47
+as found,all,shadow,"true skyline, Sun heading of the last study",52,51,0.144,0.041,0.943,46,46
+as found,all,shadow,"skyline and lit edge, no Sun heading",52,51,0.088,0.025,0.965,49,49
+as found,all,shadow,"skyline, lit edge and Sun heading",52,52,0.041,0.014,0.979,50,50
+as found,all,shadow,as before without a bend,52,52,0.013,0.003,0.992,50,50
+as found,all,shadow,"skyline, lit edge and true headings",52,52,0.036,0.012,0.982,50,50
+as found,all,Sun below 2,"true skyline, no Sun",57,47,1.003,0.265,0.833,40,38
+as found,all,Sun below 2,"true skyline, Sun heading of the last study",57,47,0.937,0.264,0.87,42,40
+as found,all,Sun below 2,"skyline and lit edge, no Sun heading",57,54,0.326,0.082,0.947,50,49
+as found,all,Sun below 2,"skyline, lit edge and Sun heading",57,57,0.028,0.008,0.984,55,55
+as found,all,Sun below 2,as before without a bend,57,57,0.007,0.002,0.996,56,56
+as found,all,Sun below 2,"skyline, lit edge and true headings",57,57,0.035,0.008,0.979,53,53
+as found,six,all,soft solver,132,105,1.013,0.266,0.788,68,68
+as found,six,all,"true skyline, no Sun",132,93,1.389,0.367,0.697,59,59
+as found,six,all,"true skyline, Sun heading of the last study",132,101,1.09,0.299,0.757,68,67
+as found,six,all,"skyline and lit edge, no Sun heading",132,119,0.747,0.151,0.946,115,112
+as found,six,all,"skyline, lit edge and Sun heading",132,123,0.303,0.096,0.951,120,118
+as found,six,all,as before without a bend,132,122,0.301,0.096,0.949,118,116
+as found,six,all,"skyline, lit edge and true headings",132,123,0.261,0.088,0.946,114,114
+as found,six,sunlight,soft solver,80,55,1.42,0.396,0.674,21,21
+as found,six,sunlight,"true skyline, no Sun",80,43,2.103,0.553,0.553,18,18
+as found,six,sunlight,"true skyline, Sun heading of the last study",80,53,1.606,0.44,0.648,27,26
+as found,six,sunlight,"skyline and lit edge, no Sun heading",80,69,1.024,0.197,0.922,65,63
+as found,six,sunlight,"skyline, lit edge and Sun heading",80,73,0.389,0.123,0.933,70,69
+as found,six,sunlight,as before without a bend,80,72,0.384,0.122,0.933,68,67
+as found,six,sunlight,"skyline, lit edge and true headings",80,72,0.391,0.13,0.929,65,65
+as found,six,shadow,soft solver,52,50,0.388,0.067,0.962,47,47
+as found,six,shadow,"true skyline, no Sun",52,50,0.289,0.081,0.919,41,41
+as found,six,shadow,"true skyline, Sun heading of the last study",52,48,0.295,0.084,0.924,41,41
+as found,six,shadow,"skyline and lit edge, no Sun heading",52,50,0.32,0.081,0.983,50,49
+as found,six,shadow,"skyline, lit edge and Sun heading",52,50,0.171,0.054,0.977,50,49
+as found,six,shadow,as before without a bend,52,50,0.173,0.056,0.976,50,49
+as found,six,shadow,"skyline, lit edge and true headings",52,51,0.06,0.023,0.971,49,49
+as found,six,Sun below 2,soft solver,57,44,0.987,0.258,0.811,33,33
+as found,six,Sun below 2,"true skyline, no Sun",57,41,1.315,0.329,0.747,32,32
+as found,six,Sun below 2,"true skyline, Sun heading of the last study",57,43,1.087,0.29,0.804,36,35
+as found,six,Sun below 2,"skyline and lit edge, no Sun heading",57,49,0.861,0.198,0.937,49,46
+as found,six,Sun below 2,"skyline, lit edge and Sun heading",57,51,0.448,0.147,0.949,51,49
+as found,six,Sun below 2,as before without a bend,57,50,0.448,0.147,0.948,50,48
+as found,six,Sun below 2,"skyline, lit edge and true headings",57,50,0.396,0.136,0.935,46,46
+sparse,all,all,"true skyline, no Sun",132,105,1.055,0.255,0.833,83,82
+sparse,all,all,"true skyline, Sun heading of the last study",132,109,0.957,0.258,0.814,83,81
+sparse,all,all,"skyline and lit edge, no Sun heading",132,122,0.362,0.097,0.939,115,114
+sparse,all,all,"skyline, lit edge and Sun heading",132,127,0.119,0.043,0.972,123,123
+sparse,all,all,as before without a bend,132,127,0.285,0.062,0.995,130,127
+sparse,all,all,"skyline, lit edge and true headings",132,128,0.1,0.038,0.973,123,123
+sparse,all,sunlight,"true skyline, no Sun",80,54,1.669,0.399,0.749,35,34
+sparse,all,sunlight,"true skyline, Sun heading of the last study",80,58,1.499,0.404,0.72,36,34
+sparse,all,sunlight,"skyline and lit edge, no Sun heading",80,70,0.57,0.154,0.913,66,65
+sparse,all,sunlight,"skyline, lit edge and Sun heading",80,75,0.192,0.07,0.956,72,72
+sparse,all,sunlight,as before without a bend,80,75,0.471,0.103,0.992,78,75
+sparse,all,sunlight,"skyline, lit edge and true headings",80,76,0.161,0.062,0.958,71,71
+sparse,all,shadow,"true skyline, no Sun",52,51,0.11,0.034,0.963,48,48
+sparse,all,shadow,"true skyline, Sun heading of the last study",52,51,0.123,0.034,0.959,47,47
+sparse,all,shadow,"skyline and lit edge, no Sun heading",52,52,0.041,0.01,0.978,49,49
+sparse,all,shadow,"skyline, lit edge and Sun heading",52,52,0.007,0.001,0.995,51,51
+sparse,all,shadow,as before without a bend,52,52,0.0,0.0,1.0,52,52
+sparse,all,shadow,"skyline, lit edge and true headings",52,52,0.005,0.0,0.996,52,52
+sparse,all,Sun below 2,"true skyline, no Sun",57,45,0.89,0.243,0.836,38,38
+sparse,all,Sun below 2,"true skyline, Sun heading of the last study",57,47,0.925,0.262,0.819,38,37
+sparse,all,Sun below 2,"skyline and lit edge, no Sun heading",57,53,0.284,0.093,0.937,49,49
+sparse,all,Sun below 2,"skyline, lit edge and Sun heading",57,55,0.106,0.038,0.977,54,54
+sparse,all,Sun below 2,as before without a bend,57,55,0.342,0.069,1.0,57,55
+sparse,all,Sun below 2,"skyline, lit edge and true headings",57,56,0.06,0.019,0.971,54,54
+sparse,six,all,"true skyline, no Sun",132,92,1.518,0.386,0.712,61,61
+sparse,six,all,"true skyline, Sun heading of the last study",132,96,1.324,0.381,0.737,63,62
+sparse,six,all,"skyline and lit edge, no Sun heading",132,111,1.268,0.23,0.949,112,107
+sparse,six,all,"skyline, lit edge and Sun heading",132,121,0.444,0.12,0.941,113,112
+sparse,six,all,as before without a bend,132,122,0.436,0.118,0.94,113,112
+sparse,six,all,"skyline, lit edge and true headings",132,122,0.269,0.093,0.937,113,113
+sparse,six,sunlight,"true skyline, no Sun",80,42,2.342,0.588,0.586,19,19
+sparse,six,sunlight,"true skyline, Sun heading of the last study",80,46,2.027,0.582,0.63,21,20
+sparse,six,sunlight,"skyline and lit edge, no Sun heading",80,63,1.953,0.324,0.937,66,61
+sparse,six,sunlight,"skyline, lit edge and Sun heading",80,70,0.694,0.186,0.918,64,63
+sparse,six,sunlight,as before without a bend,80,71,0.679,0.183,0.917,64,63
+sparse,six,sunlight,"skyline, lit edge and true headings",80,70,0.429,0.149,0.904,62,62
+sparse,six,shadow,"true skyline, no Sun",52,50,0.252,0.074,0.904,42,42
+sparse,six,shadow,"true skyline, Sun heading of the last study",52,50,0.243,0.071,0.902,42,42
+sparse,six,shadow,"skyline and lit edge, no Sun heading",52,48,0.214,0.086,0.966,46,46
+sparse,six,shadow,"skyline, lit edge and Sun heading",52,51,0.059,0.018,0.976,49,49
+sparse,six,shadow,as before without a bend,52,51,0.061,0.018,0.975,49,49
+sparse,six,shadow,"skyline, lit edge and true headings",52,52,0.024,0.006,0.987,51,51
+sparse,six,Sun below 2,"true skyline, no Sun",57,40,1.198,0.328,0.747,30,30
+sparse,six,Sun below 2,"true skyline, Sun heading of the last study",57,44,1.092,0.313,0.768,31,30
+sparse,six,Sun below 2,"skyline and lit edge, no Sun heading",57,50,0.698,0.182,0.963,51,49
+sparse,six,Sun below 2,"skyline, lit edge and Sun heading",57,55,0.287,0.081,0.953,50,49
+sparse,six,Sun below 2,as before without a bend,57,55,0.283,0.079,0.957,50,49
+sparse,six,Sun below 2,"skyline, lit edge and true headings",57,54,0.194,0.073,0.94,49,49

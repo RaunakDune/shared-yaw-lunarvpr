@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Low Sun at the Artemis candidate regions](south_pole/README.md) leaves much of the skyline dark. A matcher that expects the edge of the sunlit ground, with a Sun network trained on polar light, identified 121 of 132 new simulated places from six photographs with sparse links, against 96 for the matcher of the last study. With all links it identified 123 and the soft solver 105. On eight real Chang'e 3 panoramas, with all their views, it ranked the landing site first or second of 201 places. On 19 single photographs from Chandrayaan-3 it did no better than guessing. In at least five of them relief less than 40 m away, which the map lacks, forms the horizon.
+
 [A heading from the Sun's direction](sun_heading/README.md) joins views that image matches leave apart. On fresh simulated mare with sparse links it raised recognition from 93 to 100 of 110. On eight Apollo 12 panoramas that no study here had scored, the search without the Sun identified 5 and the search with it 3. On film the network bends its headings toward the Sun by up to about 14 degrees. Image rotations show this without a map, and correcting it lowers the median heading error at Apollo 12 from 9.4 to 2.5 degrees.
 
 [Craters and slopes near the camera](flat_sites/README.md) help to identify flat sites on simulated mare. With the camera position searched within 60 m, a new matcher identified 103 of 110 fresh panoramas, against 91 without ground nearer than 500 m and 95 at the listed coordinate. On the flat sites of Apollo 11 and 12 it identified 4 of 12, against 3 at the listed coordinate, so the gain has not been shown on film. On known Apollo 15 to 17 film it identified 48/52.

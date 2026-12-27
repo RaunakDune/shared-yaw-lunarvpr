@@ -1,0 +1,97 @@
+panorama,name,links,views,method,rank,places
+0,"rover A, first",full,all,none,2,201
+0,"rover A, first",full,all,frozen,1,201
+0,"rover A, first",full,all,new,1,201
+0,"rover A, first",full,six,none,120,201
+0,"rover A, first",full,six,frozen,66,201
+0,"rover A, first",full,six,new,30,201
+0,"rover A, first",sparse,all,none,24,201
+0,"rover A, first",sparse,all,frozen,122,201
+0,"rover A, first",sparse,all,new,20,201
+0,"rover A, first",sparse,six,none,112,201
+0,"rover A, first",sparse,six,frozen,36,201
+0,"rover A, first",sparse,six,new,29,201
+1,"rover A, second",full,all,none,5,201
+1,"rover A, second",full,all,frozen,3,201
+1,"rover A, second",full,all,new,2,201
+1,"rover A, second",full,six,none,9,201
+1,"rover A, second",full,six,frozen,4,201
+1,"rover A, second",full,six,new,3,201
+1,"rover A, second",sparse,all,none,5,201
+1,"rover A, second",sparse,all,frozen,3,201
+1,"rover A, second",sparse,all,new,2,201
+1,"rover A, second",sparse,six,none,9,201
+1,"rover A, second",sparse,six,frozen,4,201
+1,"rover A, second",sparse,six,new,3,201
+2,rover B,full,all,none,8,201
+2,rover B,full,all,frozen,2,201
+2,rover B,full,all,new,2,201
+2,rover B,full,six,none,11,201
+2,rover B,full,six,frozen,2,201
+2,rover B,full,six,new,2,201
+2,rover B,sparse,all,none,13,201
+2,rover B,sparse,all,frozen,2,201
+2,rover B,sparse,all,new,5,201
+2,rover B,sparse,six,none,46,201
+2,rover B,sparse,six,frozen,2,201
+2,rover B,sparse,six,new,2,201
+3,rover C,full,all,none,3,201
+3,rover C,full,all,frozen,1,201
+3,rover C,full,all,new,1,201
+3,rover C,full,six,none,80,201
+3,rover C,full,six,frozen,1,201
+3,rover C,full,six,new,1,201
+3,rover C,sparse,all,none,6,201
+3,rover C,sparse,all,frozen,1,201
+3,rover C,sparse,all,new,1,201
+3,rover C,sparse,six,none,81,201
+3,rover C,sparse,six,frozen,1,201
+3,rover C,sparse,six,new,1,201
+4,rover D,full,all,none,1,201
+4,rover D,full,all,frozen,1,201
+4,rover D,full,all,new,1,201
+4,rover D,full,six,none,3,201
+4,rover D,full,six,frozen,2,201
+4,rover D,full,six,new,1,201
+4,rover D,sparse,all,none,2,201
+4,rover D,sparse,all,frozen,1,201
+4,rover D,sparse,all,new,1,201
+4,rover D,sparse,six,none,4,201
+4,rover D,sparse,six,frozen,1,201
+4,rover D,sparse,six,new,1,201
+5,"lander, Sun 44",full,all,none,1,201
+5,"lander, Sun 44",full,all,frozen,1,201
+5,"lander, Sun 44",full,all,new,1,201
+5,"lander, Sun 44",full,six,none,1,201
+5,"lander, Sun 44",full,six,frozen,1,201
+5,"lander, Sun 44",full,six,new,1,201
+5,"lander, Sun 44",sparse,all,none,1,201
+5,"lander, Sun 44",sparse,all,frozen,1,201
+5,"lander, Sun 44",sparse,all,new,1,201
+5,"lander, Sun 44",sparse,six,none,1,201
+5,"lander, Sun 44",sparse,six,frozen,1,201
+5,"lander, Sun 44",sparse,six,new,1,201
+6,"lander, Sun 25",full,all,none,1,201
+6,"lander, Sun 25",full,all,frozen,1,201
+6,"lander, Sun 25",full,all,new,1,201
+6,"lander, Sun 25",full,six,none,1,201
+6,"lander, Sun 25",full,six,frozen,1,201
+6,"lander, Sun 25",full,six,new,1,201
+6,"lander, Sun 25",sparse,all,none,1,201
+6,"lander, Sun 25",sparse,all,frozen,1,201
+6,"lander, Sun 25",sparse,all,new,1,201
+6,"lander, Sun 25",sparse,six,none,3,201
+6,"lander, Sun 25",sparse,six,frozen,4,201
+6,"lander, Sun 25",sparse,six,new,4,201
+7,"lander, Sun 17",full,all,none,1,201
+7,"lander, Sun 17",full,all,frozen,1,201
+7,"lander, Sun 17",full,all,new,1,201
+7,"lander, Sun 17",full,six,none,1,201
+7,"lander, Sun 17",full,six,frozen,1,201
+7,"lander, Sun 17",full,six,new,1,201
+7,"lander, Sun 17",sparse,all,none,1,201
+7,"lander, Sun 17",sparse,all,frozen,1,201
+7,"lander, Sun 17",sparse,all,new,1,201
+7,"lander, Sun 17",sparse,six,none,1,201
+7,"lander, Sun 17",sparse,six,frozen,1,201
+7,"lander, Sun 17",sparse,six,new,1,201

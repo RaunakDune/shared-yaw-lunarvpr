@@ -1,0 +1,13 @@
+condition,views,method,correct,n,bits,above_90,above_90_right
+as tested,all,"true skyline, Sun heading of the last study",55,66,0.944,41,41
+as tested,all,"skyline, lit edge and Sun heading",64,66,0.1,62,62
+as tested,six,"true skyline, Sun heading of the last study",53,66,1.044,34,34
+as tested,six,"skyline, lit edge and Sun heading",62,66,0.333,56,56
+clock 12 hours wrong,all,"true skyline, Sun heading of the last study",55,66,0.931,43,42
+clock 12 hours wrong,all,"skyline, lit edge and Sun heading",64,66,0.127,59,59
+clock 12 hours wrong,six,"true skyline, Sun heading of the last study",50,66,1.066,35,35
+clock 12 hours wrong,six,"skyline, lit edge and Sun heading",58,66,0.414,54,54
+map error of 1 m added twice,all,"true skyline, Sun heading of the last study",54,66,1.116,38,38
+map error of 1 m added twice,all,"skyline, lit edge and Sun heading",62,66,0.236,57,57
+map error of 1 m added twice,six,"true skyline, Sun heading of the last study",49,66,1.267,30,30
+map error of 1 m added twice,six,"skyline, lit edge and Sun heading",60,66,0.435,53,53

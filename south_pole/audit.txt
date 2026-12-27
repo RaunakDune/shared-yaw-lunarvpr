@@ -1,0 +1,35 @@
+frozen files unchanged 48
+test regions [1, 2, 4, 7, 10, 11] others [0, 3, 5, 6, 8, 12] nearest centers 34.2 km
+nearest test station to any station of another split 26.9 km 132 test stations
+mare: nearest test region to any earlier region 116 km
+output multipliers within 0.003 bits of the optimum 22
+polar decisions recomputed 3300 ties 0 panoramas 132 every method on every panorama True
+polar ('sparse', 'six', 'full') against ('sparse', 'six', 'geosun') 121 and 96 of 132, corrected 26 broken 1, exact sign test p 4.2e-07, +18.9 points (+12.1 to +25.8), -0.880 bits (-1.169 to -0.597)
+polar ('as found', 'six', 'full') against ('as found', 'six', 'soft') 123 and 105 of 132, corrected 21 broken 3, exact sign test p 0.00028, +13.6 points (+6.8 to +20.5), -0.710 bits (-1.042 to -0.400)
+polar ('sparse', 'six', 'lit') against ('sparse', 'six', 'geo') 111 and 92 of 132, corrected 23 broken 4, exact sign test p 0.00031, +14.4 points (+7.6 to +21.2), -0.250 bits (-0.769 to +0.312)
+polar ('sparse', 'six', 'full') against ('sparse', 'six', 'lit') 121 and 111 of 132, corrected 10 broken 0, exact sign test p 0.002, +7.6 points (+3.8 to +12.1), -0.824 bits (-1.267 to -0.439)
+polar ('sparse', 'all', 'full') against ('sparse', 'all', 'geosun') 127 and 109 of 132, corrected 19 broken 1, exact sign test p 4e-05, +13.6 points (+7.6 to +19.7), -0.838 bits (-1.126 to -0.571)
+polar ('sparse', 'six', 'true') against ('sparse', 'six', 'full') 122 and 121 of 132, corrected 2 broken 1, exact sign test p 1, +0.8 points (-1.5 to +3.0), -0.174 bits (-0.314 to -0.060)
+geosun all above 90% confidence: 81 right of 83
+geosun six above 90% confidence: 62 right of 63
+full all above 90% confidence: 123 right of 123
+full six above 90% confidence: 112 right of 113
+mare decisions recomputed 2640 ties 0 panoramas 66
+mare ('bent', 'sparse', 'all', 'self') against ('bent', 'sparse', 'all', 'frozen') 63 and 63 of 66, corrected 0 broken 0, exact sign test p 1, +0.0 points (+0.0 to +0.0), -0.070 bits (-0.124 to -0.015)
+mare ('bent', 'sparse', 'six', 'self') against ('bent', 'sparse', 'six', 'frozen') 57 and 56 of 66, corrected 2 broken 1, exact sign test p 1, +1.5 points (-3.0 to +7.6), -0.031 bits (-0.128 to +0.062)
+mare ('as they are', 'sparse', 'all', 'self') against ('as they are', 'sparse', 'all', 'frozen') 62 and 62 of 66, corrected 0 broken 0, exact sign test p 1, +0.0 points (+0.0 to +0.0), -0.002 bits (-0.023 to +0.019)
+Chang'e 3 full all {'none': '5 of 8, ranks among 11 [1, 2, 3, 2, 1, 1, 1, 1], among 201 [2, 5, 8, 3, 1, 1, 1, 1]', 'frozen': '7 of 8, ranks among 11 [1, 1, 2, 1, 1, 1, 1, 1], among 201 [1, 3, 2, 1, 1, 1, 1, 1]', 'new': '7 of 8, ranks among 11 [1, 1, 2, 1, 1, 1, 1, 1], among 201 [1, 2, 2, 1, 1, 1, 1, 1]'}
+Chang'e 3 full six {'none': '4 of 8, ranks among 11 [6, 3, 2, 5, 1, 1, 1, 1], among 201 [120, 9, 11, 80, 3, 1, 1, 1]', 'frozen': '7 of 8, ranks among 11 [8, 1, 1, 1, 1, 1, 1, 1], among 201 [66, 4, 2, 1, 2, 1, 1, 1]', 'new': '7 of 8, ranks among 11 [6, 1, 1, 1, 1, 1, 1, 1], among 201 [30, 3, 2, 1, 1, 1, 1, 1]'}
+Chang'e 3 sparse all {'none': '4 of 8, ranks among 11 [5, 2, 5, 2, 1, 1, 1, 1], among 201 [24, 5, 13, 6, 2, 1, 1, 1]', 'frozen': '6 of 8, ranks among 11 [8, 1, 2, 1, 1, 1, 1, 1], among 201 [122, 3, 2, 1, 1, 1, 1, 1]', 'new': '6 of 8, ranks among 11 [5, 1, 2, 1, 1, 1, 1, 1], among 201 [20, 2, 5, 1, 1, 1, 1, 1]'}
+Chang'e 3 sparse six {'none': '3 of 8, ranks among 11 [3, 3, 3, 5, 1, 1, 3, 1], among 201 [112, 9, 46, 81, 4, 1, 3, 1]', 'frozen': '6 of 8, ranks among 11 [4, 1, 2, 1, 1, 1, 1, 1], among 201 [36, 4, 2, 1, 1, 1, 4, 1]', 'new': '6 of 8, ranks among 11 [3, 1, 2, 1, 1, 1, 1, 1], among 201 [29, 3, 2, 1, 1, 1, 4, 1]'}
+Chang'e 3 rover median heading error: last study 13.6, new 10.2, new with bend 8.4
+Chang'e 3 lander median heading error: last study 14.7, new 13.4, new with bend 13.6
+Chandrayaan-3 none rank 5 of 11, 79 of 201
+Chandrayaan-3 frozen rank 9 of 11, 113 of 201
+Chandrayaan-3 new rank 8 of 11, 94 of 201
+photographs on the map of the other block, true place absent: the station with the same number wins geosun 9 of 132
+photographs on the map of the other block, true place absent: the station with the same number wins full 12 of 132
+candidates in reverse order geosun 43 of 66
+   largest difference from the test scores 0
+candidates in reverse order full 59 of 66
+   largest difference from the test scores 0

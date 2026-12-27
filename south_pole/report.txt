@@ -1,0 +1,211 @@
+as found all all       true skyline, no Sun                           110/132  bits 0.942  Brier 0.235  above 90%: 82 of 85
+as found all all       true skyline, Sun heading of the last study    115/132  bits 0.763  Brier 0.212  above 90%: 85 of 88
+as found all all       skyline and lit edge, no Sun heading           124/132  bits 0.292  Brier 0.079  above 90%: 113 of 114
+as found all all       skyline, lit edge and Sun heading              130/132  bits 0.089  Brier 0.029  above 90%: 124 of 124
+as found all all       as before without a bend                       130/132  bits 0.121  Brier 0.023  above 90%: 128 of 129
+as found all all       skyline, lit edge and true headings            130/132  bits 0.072  Brier 0.023  above 90%: 122 of 122
+as found all sunlight  true skyline, no Sun                            59/80  bits 1.484  Brier 0.368  above 90%: 35 of 38
+as found all sunlight  true skyline, Sun heading of the last study     64/80  bits 1.166  Brier 0.323  above 90%: 39 of 42
+as found all sunlight  skyline and lit edge, no Sun heading            73/80  bits 0.424  Brier 0.115  above 90%: 64 of 65
+as found all sunlight  skyline, lit edge and Sun heading               78/80  bits 0.120  Brier 0.040  above 90%: 74 of 74
+as found all sunlight  as before without a bend                        78/80  bits 0.192  Brier 0.036  above 90%: 78 of 79
+as found all sunlight  skyline, lit edge and true headings             78/80  bits 0.095  Brier 0.030  above 90%: 72 of 72
+as found all shadow    true skyline, no Sun                            51/52  bits 0.109  Brier 0.030  above 90%: 47 of 47
+as found all shadow    true skyline, Sun heading of the last study     51/52  bits 0.144  Brier 0.041  above 90%: 46 of 46
+as found all shadow    skyline and lit edge, no Sun heading            51/52  bits 0.088  Brier 0.025  above 90%: 49 of 49
+as found all shadow    skyline, lit edge and Sun heading               52/52  bits 0.041  Brier 0.014  above 90%: 50 of 50
+as found all shadow    as before without a bend                        52/52  bits 0.013  Brier 0.003  above 90%: 50 of 50
+as found all shadow    skyline, lit edge and true headings             52/52  bits 0.036  Brier 0.012  above 90%: 50 of 50
+as found all Sun below 2 true skyline, no Sun                            47/57  bits 1.003  Brier 0.265  above 90%: 38 of 40
+as found all Sun below 2 true skyline, Sun heading of the last study     47/57  bits 0.937  Brier 0.264  above 90%: 40 of 42
+as found all Sun below 2 skyline and lit edge, no Sun heading            54/57  bits 0.326  Brier 0.082  above 90%: 49 of 50
+as found all Sun below 2 skyline, lit edge and Sun heading               57/57  bits 0.028  Brier 0.008  above 90%: 55 of 55
+as found all Sun below 2 as before without a bend                        57/57  bits 0.007  Brier 0.002  above 90%: 56 of 56
+as found all Sun below 2 skyline, lit edge and true headings             57/57  bits 0.035  Brier 0.008  above 90%: 53 of 53
+as found six all       soft solver                                    105/132  bits 1.013  Brier 0.266  above 90%: 68 of 68
+as found six all       true skyline, no Sun                            93/132  bits 1.389  Brier 0.367  above 90%: 59 of 59
+as found six all       true skyline, Sun heading of the last study    101/132  bits 1.090  Brier 0.299  above 90%: 67 of 68
+as found six all       skyline and lit edge, no Sun heading           119/132  bits 0.747  Brier 0.151  above 90%: 112 of 115
+as found six all       skyline, lit edge and Sun heading              123/132  bits 0.303  Brier 0.096  above 90%: 118 of 120
+as found six all       as before without a bend                       122/132  bits 0.301  Brier 0.096  above 90%: 116 of 118
+as found six all       skyline, lit edge and true headings            123/132  bits 0.261  Brier 0.088  above 90%: 114 of 114
+as found six sunlight  soft solver                                     55/80  bits 1.420  Brier 0.396  above 90%: 21 of 21
+as found six sunlight  true skyline, no Sun                            43/80  bits 2.103  Brier 0.553  above 90%: 18 of 18
+as found six sunlight  true skyline, Sun heading of the last study     53/80  bits 1.606  Brier 0.440  above 90%: 26 of 27
+as found six sunlight  skyline and lit edge, no Sun heading            69/80  bits 1.024  Brier 0.197  above 90%: 63 of 65
+as found six sunlight  skyline, lit edge and Sun heading               73/80  bits 0.389  Brier 0.123  above 90%: 69 of 70
+as found six sunlight  as before without a bend                        72/80  bits 0.384  Brier 0.122  above 90%: 67 of 68
+as found six sunlight  skyline, lit edge and true headings             72/80  bits 0.391  Brier 0.130  above 90%: 65 of 65
+as found six shadow    soft solver                                     50/52  bits 0.388  Brier 0.067  above 90%: 47 of 47
+as found six shadow    true skyline, no Sun                            50/52  bits 0.289  Brier 0.081  above 90%: 41 of 41
+as found six shadow    true skyline, Sun heading of the last study     48/52  bits 0.295  Brier 0.084  above 90%: 41 of 41
+as found six shadow    skyline and lit edge, no Sun heading            50/52  bits 0.320  Brier 0.081  above 90%: 49 of 50
+as found six shadow    skyline, lit edge and Sun heading               50/52  bits 0.171  Brier 0.054  above 90%: 49 of 50
+as found six shadow    as before without a bend                        50/52  bits 0.173  Brier 0.056  above 90%: 49 of 50
+as found six shadow    skyline, lit edge and true headings             51/52  bits 0.060  Brier 0.023  above 90%: 49 of 49
+as found six Sun below 2 soft solver                                     44/57  bits 0.987  Brier 0.258  above 90%: 33 of 33
+as found six Sun below 2 true skyline, no Sun                            41/57  bits 1.315  Brier 0.329  above 90%: 32 of 32
+as found six Sun below 2 true skyline, Sun heading of the last study     43/57  bits 1.087  Brier 0.290  above 90%: 35 of 36
+as found six Sun below 2 skyline and lit edge, no Sun heading            49/57  bits 0.861  Brier 0.198  above 90%: 46 of 49
+as found six Sun below 2 skyline, lit edge and Sun heading               51/57  bits 0.448  Brier 0.147  above 90%: 49 of 51
+as found six Sun below 2 as before without a bend                        50/57  bits 0.448  Brier 0.147  above 90%: 48 of 50
+as found six Sun below 2 skyline, lit edge and true headings             50/57  bits 0.396  Brier 0.136  above 90%: 46 of 46
+sparse all all       true skyline, no Sun                           105/132  bits 1.055  Brier 0.255  above 90%: 82 of 83
+sparse all all       true skyline, Sun heading of the last study    109/132  bits 0.957  Brier 0.258  above 90%: 81 of 83
+sparse all all       skyline and lit edge, no Sun heading           122/132  bits 0.362  Brier 0.097  above 90%: 114 of 115
+sparse all all       skyline, lit edge and Sun heading              127/132  bits 0.119  Brier 0.043  above 90%: 123 of 123
+sparse all all       as before without a bend                       127/132  bits 0.285  Brier 0.062  above 90%: 127 of 130
+sparse all all       skyline, lit edge and true headings            128/132  bits 0.100  Brier 0.038  above 90%: 123 of 123
+sparse all sunlight  true skyline, no Sun                            54/80  bits 1.669  Brier 0.399  above 90%: 34 of 35
+sparse all sunlight  true skyline, Sun heading of the last study     58/80  bits 1.499  Brier 0.404  above 90%: 34 of 36
+sparse all sunlight  skyline and lit edge, no Sun heading            70/80  bits 0.570  Brier 0.154  above 90%: 65 of 66
+sparse all sunlight  skyline, lit edge and Sun heading               75/80  bits 0.192  Brier 0.070  above 90%: 72 of 72
+sparse all sunlight  as before without a bend                        75/80  bits 0.471  Brier 0.103  above 90%: 75 of 78
+sparse all sunlight  skyline, lit edge and true headings             76/80  bits 0.161  Brier 0.062  above 90%: 71 of 71
+sparse all shadow    true skyline, no Sun                            51/52  bits 0.110  Brier 0.034  above 90%: 48 of 48
+sparse all shadow    true skyline, Sun heading of the last study     51/52  bits 0.123  Brier 0.034  above 90%: 47 of 47
+sparse all shadow    skyline and lit edge, no Sun heading            52/52  bits 0.041  Brier 0.010  above 90%: 49 of 49
+sparse all shadow    skyline, lit edge and Sun heading               52/52  bits 0.007  Brier 0.001  above 90%: 51 of 51
+sparse all shadow    as before without a bend                        52/52  bits 0.000  Brier 0.000  above 90%: 52 of 52
+sparse all shadow    skyline, lit edge and true headings             52/52  bits 0.005  Brier 0.000  above 90%: 52 of 52
+sparse all Sun below 2 true skyline, no Sun                            45/57  bits 0.890  Brier 0.243  above 90%: 38 of 38
+sparse all Sun below 2 true skyline, Sun heading of the last study     47/57  bits 0.925  Brier 0.262  above 90%: 37 of 38
+sparse all Sun below 2 skyline and lit edge, no Sun heading            53/57  bits 0.284  Brier 0.093  above 90%: 49 of 49
+sparse all Sun below 2 skyline, lit edge and Sun heading               55/57  bits 0.106  Brier 0.038  above 90%: 54 of 54
+sparse all Sun below 2 as before without a bend                        55/57  bits 0.342  Brier 0.069  above 90%: 55 of 57
+sparse all Sun below 2 skyline, lit edge and true headings             56/57  bits 0.060  Brier 0.019  above 90%: 54 of 54
+sparse six all       true skyline, no Sun                            92/132  bits 1.518  Brier 0.386  above 90%: 61 of 61
+sparse six all       true skyline, Sun heading of the last study     96/132  bits 1.324  Brier 0.381  above 90%: 62 of 63
+sparse six all       skyline and lit edge, no Sun heading           111/132  bits 1.268  Brier 0.230  above 90%: 107 of 112
+sparse six all       skyline, lit edge and Sun heading              121/132  bits 0.444  Brier 0.120  above 90%: 112 of 113
+sparse six all       as before without a bend                       122/132  bits 0.436  Brier 0.118  above 90%: 112 of 113
+sparse six all       skyline, lit edge and true headings            122/132  bits 0.269  Brier 0.093  above 90%: 113 of 113
+sparse six sunlight  true skyline, no Sun                            42/80  bits 2.342  Brier 0.588  above 90%: 19 of 19
+sparse six sunlight  true skyline, Sun heading of the last study     46/80  bits 2.027  Brier 0.582  above 90%: 20 of 21
+sparse six sunlight  skyline and lit edge, no Sun heading            63/80  bits 1.953  Brier 0.324  above 90%: 61 of 66
+sparse six sunlight  skyline, lit edge and Sun heading               70/80  bits 0.694  Brier 0.186  above 90%: 63 of 64
+sparse six sunlight  as before without a bend                        71/80  bits 0.679  Brier 0.183  above 90%: 63 of 64
+sparse six sunlight  skyline, lit edge and true headings             70/80  bits 0.429  Brier 0.149  above 90%: 62 of 62
+sparse six shadow    true skyline, no Sun                            50/52  bits 0.252  Brier 0.074  above 90%: 42 of 42
+sparse six shadow    true skyline, Sun heading of the last study     50/52  bits 0.243  Brier 0.071  above 90%: 42 of 42
+sparse six shadow    skyline and lit edge, no Sun heading            48/52  bits 0.214  Brier 0.086  above 90%: 46 of 46
+sparse six shadow    skyline, lit edge and Sun heading               51/52  bits 0.059  Brier 0.018  above 90%: 49 of 49
+sparse six shadow    as before without a bend                        51/52  bits 0.061  Brier 0.018  above 90%: 49 of 49
+sparse six shadow    skyline, lit edge and true headings             52/52  bits 0.024  Brier 0.006  above 90%: 51 of 51
+sparse six Sun below 2 true skyline, no Sun                            40/57  bits 1.198  Brier 0.328  above 90%: 30 of 30
+sparse six Sun below 2 true skyline, Sun heading of the last study     44/57  bits 1.092  Brier 0.313  above 90%: 30 of 31
+sparse six Sun below 2 skyline and lit edge, no Sun heading            50/57  bits 0.698  Brier 0.182  above 90%: 49 of 51
+sparse six Sun below 2 skyline, lit edge and Sun heading               55/57  bits 0.287  Brier 0.081  above 90%: 49 of 50
+sparse six Sun below 2 as before without a bend                        55/57  bits 0.283  Brier 0.079  above 90%: 49 of 50
+sparse six Sun below 2 skyline, lit edge and true headings             54/57  bits 0.194  Brier 0.073  above 90%: 49 of 49
+primary 1 ('sparse', 'six'): skyline, lit edge and Sun heading against true skyline, Sun heading of the last study  +18.9 points [+12.1, +25.8], regions [+12.1, +25.8]  +26 -1  bits -0.880 [-1.176, -0.597], regions [-1.257, -0.551]
+primary 2 ('as found', 'six'): skyline, lit edge and Sun heading against soft solver  +13.6 points [+6.8, +20.5], regions [+9.8, +18.2]  +21 -3  bits -0.710 [-1.051, -0.397], regions [-1.210, -0.329]
+          ('sparse', 'all'): skyline, lit edge and Sun heading against true skyline, Sun heading of the last study  +13.6 points [+7.6, +19.7], regions [+8.3, +18.9]  +19 -1  bits -0.838 [-1.126, -0.578], regions [-1.154, -0.517]
+          ('sparse', 'all'): skyline, lit edge and Sun heading against true skyline, no Sun  +16.7 points [+10.6, +22.7], regions [+7.6, +25.8]  +22 -0  bits -0.935 [-1.327, -0.606], regions [-1.335, -0.501]
+          ('sparse', 'all'): skyline, lit edge and Sun heading against skyline and lit edge, no Sun heading  +3.8 points [+0.8, +7.6], regions [+2.3, +4.5]  +5 -0  bits -0.243 [-0.449, -0.086], regions [-0.407, -0.091]
+          ('sparse', 'all'): skyline and lit edge, no Sun heading against true skyline, no Sun  +12.9 points [+6.8, +18.9], regions [+4.5, +21.2]  +19 -2  bits -0.693 [-0.994, -0.420], regions [-1.064, -0.339]
+          ('sparse', 'all'): skyline, lit edge and true headings against skyline, lit edge and Sun heading  +0.8 points [-1.5, +3.0], regions [-1.5, +3.0]  +2 -1  bits -0.020 [-0.088, +0.046], regions [-0.102, +0.073]
+          ('sparse', 'all'): skyline, lit edge and Sun heading against as before without a bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.166 [-0.394, +0.011], regions [-0.320, -0.019]
+          ('sparse', 'six'): skyline, lit edge and Sun heading against true skyline, no Sun  +22.0 points [+15.2, +28.8], regions [+10.6, +35.6]  +30 -1  bits -1.075 [-1.398, -0.774], regions [-1.616, -0.601]
+          ('sparse', 'six'): skyline, lit edge and Sun heading against skyline and lit edge, no Sun heading  +7.6 points [+3.8, +12.1], regions [+3.0, +12.1]  +10 -0  bits -0.824 [-1.269, -0.446], regions [-1.249, -0.418]
+          ('sparse', 'six'): skyline and lit edge, no Sun heading against true skyline, no Sun  +14.4 points [+7.6, +21.2], regions [+4.5, +25.8]  +23 -4  bits -0.250 [-0.769, +0.313], regions [-0.758, +0.258]
+          ('sparse', 'six'): skyline, lit edge and true headings against skyline, lit edge and Sun heading  +0.8 points [-1.5, +3.0], regions [+0.0, +2.3]  +2 -1  bits -0.174 [-0.310, -0.056], regions [-0.263, -0.085]
+          ('sparse', 'six'): skyline, lit edge and Sun heading against as before without a bend  -0.8 points [-2.3, +0.0], regions [-2.3, +0.0]  +0 -1  bits +0.008 [-0.013, +0.029], regions [-0.003, +0.019]
+          ('as found', 'all'): skyline, lit edge and Sun heading against true skyline, Sun heading of the last study  +11.4 points [+6.1, +17.4], regions [+5.3, +16.7]  +16 -1  bits -0.674 [-0.955, -0.431], regions [-0.930, -0.403]
+          ('as found', 'all'): skyline, lit edge and Sun heading against true skyline, no Sun  +15.2 points [+9.8, +21.2], regions [+6.8, +23.5]  +20 -0  bits -0.853 [-1.182, -0.556], regions [-1.235, -0.437]
+          ('as found', 'all'): skyline, lit edge and Sun heading against skyline and lit edge, no Sun heading  +4.5 points [+1.5, +8.3], regions [+2.3, +6.8]  +6 -0  bits -0.203 [-0.396, -0.064], regions [-0.393, -0.073]
+          ('as found', 'all'): skyline and lit edge, no Sun heading against true skyline, no Sun  +10.6 points [+5.3, +16.7], regions [+3.0, +17.4]  +16 -2  bits -0.651 [-0.975, -0.360], regions [-0.988, -0.323]
+          ('as found', 'all'): skyline, lit edge and true headings against skyline, lit edge and Sun heading  +0.0 points [-2.3, +2.3], regions [-2.3, +2.3]  +1 -1  bits -0.017 [-0.066, +0.018], regions [-0.083, +0.022]
+          ('as found', 'all'): skyline, lit edge and Sun heading against as before without a bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.032 [-0.191, +0.063], regions [-0.172, +0.062]
+          ('as found', 'six'): skyline, lit edge and Sun heading against true skyline, Sun heading of the last study  +16.7 points [+10.6, +23.5], regions [+12.9, +20.5]  +22 -0  bits -0.786 [-1.051, -0.540], regions [-0.962, -0.625]
+          ('as found', 'six'): skyline, lit edge and Sun heading against true skyline, no Sun  +22.7 points [+15.9, +30.3], regions [+15.2, +31.8]  +31 -1  bits -1.085 [-1.375, -0.812], regions [-1.429, -0.765]
+          ('as found', 'six'): skyline, lit edge and Sun heading against skyline and lit edge, no Sun heading  +3.0 points [+0.8, +6.1], regions [+1.5, +4.5]  +4 -0  bits -0.443 [-0.765, -0.185], regions [-0.799, -0.169]
+          ('as found', 'six'): skyline and lit edge, no Sun heading against true skyline, no Sun  +19.7 points [+12.9, +26.5], regions [+12.9, +28.0]  +27 -1  bits -0.642 [-1.032, -0.227], regions [-0.856, -0.489]
+          ('as found', 'six'): skyline, lit edge and true headings against skyline, lit edge and Sun heading  +0.0 points [-2.3, +2.3], regions [+0.0, +0.0]  +1 -1  bits -0.043 [-0.146, +0.043], regions [-0.106, +0.010]
+          ('as found', 'six'): skyline, lit edge and Sun heading against as before without a bend  +0.8 points [+0.0, +2.3], regions [+0.0, +2.3]  +1 -0  bits +0.002 [-0.005, +0.013], regions [-0.004, +0.012]
+bent as found all all       no Sun                                          57/66  bits 0.637  Brier 0.179  above 90%: 44 of 44
+bent as found all all       Sun heading of the last study                   59/66  bits 0.483  Brier 0.138  above 90%: 47 of 47
+bent as found all all       network of the last study with unknown bend     60/66  bits 0.396  Brier 0.108  above 90%: 49 of 49
+bent as found all all       new Sun heading with unknown bend               61/66  bits 0.373  Brier 0.102  above 90%: 50 of 50
+bent as found all all       new Sun heading, bend known                     61/66  bits 0.360  Brier 0.099  above 90%: 51 of 51
+bent as found six all       no Sun                                          53/66  bits 0.972  Brier 0.252  above 90%: 39 of 39
+bent as found six all       Sun heading of the last study                   57/66  bits 0.560  Brier 0.176  above 90%: 47 of 47
+bent as found six all       network of the last study with unknown bend     59/66  bits 0.480  Brier 0.134  above 90%: 50 of 50
+bent as found six all       new Sun heading with unknown bend               58/66  bits 0.507  Brier 0.146  above 90%: 50 of 50
+bent as found six all       new Sun heading, bend known                     58/66  bits 0.480  Brier 0.138  above 90%: 54 of 54
+bent sparse all all       no Sun                                          58/66  bits 0.683  Brier 0.176  above 90%: 46 of 46
+bent sparse all all       Sun heading of the last study                   63/66  bits 0.518  Brier 0.124  above 90%: 49 of 50
+bent sparse all all       network of the last study with unknown bend     62/66  bits 0.437  Brier 0.094  above 90%: 54 of 54
+bent sparse all all       new Sun heading with unknown bend               63/66  bits 0.448  Brier 0.093  above 90%: 54 of 54
+bent sparse all all       new Sun heading, bend known                     62/66  bits 0.426  Brier 0.098  above 90%: 55 of 56
+bent sparse six all       no Sun                                          55/66  bits 1.045  Brier 0.264  above 90%: 34 of 34
+bent sparse six all       Sun heading of the last study                   56/66  bits 0.616  Brier 0.179  above 90%: 48 of 48
+bent sparse six all       network of the last study with unknown bend     58/66  bits 0.558  Brier 0.155  above 90%: 51 of 51
+bent sparse six all       new Sun heading with unknown bend               57/66  bits 0.585  Brier 0.162  above 90%: 50 of 50
+bent sparse six all       new Sun heading, bend known                     58/66  bits 0.531  Brier 0.140  above 90%: 54 of 54
+as they are as found all all       no Sun                                          57/66  bits 0.637  Brier 0.179  above 90%: 44 of 44
+as they are as found all all       Sun heading of the last study                   60/66  bits 0.394  Brier 0.104  above 90%: 49 of 49
+as they are as found all all       network of the last study with unknown bend     59/66  bits 0.408  Brier 0.112  above 90%: 49 of 49
+as they are as found all all       new Sun heading with unknown bend               59/66  bits 0.401  Brier 0.109  above 90%: 49 of 49
+as they are as found all all       new Sun heading, bend known                     60/66  bits 0.379  Brier 0.100  above 90%: 52 of 52
+as they are as found six all       no Sun                                          53/66  bits 0.972  Brier 0.252  above 90%: 39 of 39
+as they are as found six all       Sun heading of the last study                   60/66  bits 0.459  Brier 0.130  above 90%: 52 of 52
+as they are as found six all       network of the last study with unknown bend     60/66  bits 0.448  Brier 0.124  above 90%: 51 of 51
+as they are as found six all       new Sun heading with unknown bend               60/66  bits 0.442  Brier 0.124  above 90%: 51 of 51
+as they are as found six all       new Sun heading, bend known                     60/66  bits 0.469  Brier 0.134  above 90%: 54 of 54
+as they are sparse all all       no Sun                                          58/66  bits 0.683  Brier 0.176  above 90%: 46 of 46
+as they are sparse all all       Sun heading of the last study                   62/66  bits 0.424  Brier 0.098  above 90%: 55 of 55
+as they are sparse all all       network of the last study with unknown bend     62/66  bits 0.412  Brier 0.095  above 90%: 54 of 54
+as they are sparse all all       new Sun heading with unknown bend               62/66  bits 0.422  Brier 0.096  above 90%: 55 of 55
+as they are sparse all all       new Sun heading, bend known                     62/66  bits 0.424  Brier 0.094  above 90%: 56 of 56
+as they are sparse six all       no Sun                                          55/66  bits 1.045  Brier 0.264  above 90%: 34 of 34
+as they are sparse six all       Sun heading of the last study                   61/66  bits 0.464  Brier 0.123  above 90%: 52 of 52
+as they are sparse six all       network of the last study with unknown bend     61/66  bits 0.488  Brier 0.131  above 90%: 51 of 51
+as they are sparse six all       new Sun heading with unknown bend               60/66  bits 0.497  Brier 0.135  above 90%: 52 of 52
+as they are sparse six all       new Sun heading, bend known                     60/66  bits 0.504  Brier 0.136  above 90%: 55 of 55
+primary 3 ('bent', 'sparse', 'all'): new Sun heading with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.070 [-0.127, -0.016], regions [-0.133, -0.019]
+          ('bent', 'sparse', 'all'): new Sun heading with unknown bend against no Sun  +7.6 points [+1.5, +13.6], regions [+1.5, +13.6]  +5 -0  bits -0.235 [-0.513, +0.071], regions [-0.466, -0.013]
+          ('bent', 'sparse', 'all'): network of the last study with unknown bend against Sun heading of the last study  -1.5 points [-4.5, +0.0], regions [-4.5, +0.0]  +0 -1  bits -0.081 [-0.136, -0.034], regions [-0.145, -0.024]
+          ('bent', 'sparse', 'all'): new Sun heading, bend known against new Sun heading with unknown bend  -1.5 points [-4.5, +0.0], regions [-4.5, +0.0]  +0 -1  bits -0.023 [-0.068, +0.019], regions [-0.077, +0.038]
+          ('bent', 'sparse', 'six'): new Sun heading with unknown bend against Sun heading of the last study  +1.5 points [-3.0, +6.1], regions [+0.0, +4.5]  +2 -1  bits -0.031 [-0.127, +0.063], regions [-0.124, +0.074]
+          ('bent', 'sparse', 'six'): new Sun heading with unknown bend against no Sun  +3.0 points [-3.0, +10.6], regions [-3.0, +9.1]  +4 -2  bits -0.461 [-0.718, -0.224], regions [-0.733, -0.184]
+          ('bent', 'sparse', 'six'): network of the last study with unknown bend against Sun heading of the last study  +3.0 points [+0.0, +7.6], regions [+0.0, +6.1]  +2 -0  bits -0.058 [-0.159, +0.052], regions [-0.122, -0.008]
+          ('bent', 'sparse', 'six'): new Sun heading, bend known against new Sun heading with unknown bend  +1.5 points [+0.0, +4.5], regions [+0.0, +4.5]  +1 -0  bits -0.054 [-0.162, +0.064], regions [-0.095, -0.016]
+          ('bent', 'as found', 'all'): new Sun heading with unknown bend against Sun heading of the last study  +3.0 points [+0.0, +7.6], regions [+0.0, +6.1]  +2 -0  bits -0.110 [-0.164, -0.061], regions [-0.190, -0.037]
+          ('bent', 'as found', 'all'): new Sun heading with unknown bend against no Sun  +6.1 points [+0.0, +13.6], regions [+1.5, +12.1]  +5 -1  bits -0.264 [-0.455, -0.091], regions [-0.422, -0.128]
+          ('bent', 'as found', 'all'): network of the last study with unknown bend against Sun heading of the last study  +1.5 points [+0.0, +4.5], regions [+0.0, +4.5]  +1 -0  bits -0.086 [-0.137, -0.042], regions [-0.152, -0.026]
+          ('bent', 'as found', 'all'): new Sun heading, bend known against new Sun heading with unknown bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.012 [-0.033, +0.014], regions [-0.030, +0.012]
+          ('bent', 'as found', 'six'): new Sun heading with unknown bend against Sun heading of the last study  +1.5 points [+0.0, +4.5], regions [+0.0, +4.5]  +1 -0  bits -0.053 [-0.155, +0.058], regions [-0.196, +0.051]
+          ('bent', 'as found', 'six'): new Sun heading with unknown bend against no Sun  +7.6 points [-1.5, +16.7], regions [+3.0, +12.1]  +7 -2  bits -0.465 [-0.718, -0.233], regions [-0.738, -0.207]
+          ('bent', 'as found', 'six'): network of the last study with unknown bend against Sun heading of the last study  +3.0 points [+0.0, +7.6], regions [+0.0, +6.1]  +2 -0  bits -0.080 [-0.195, +0.039], regions [-0.242, +0.060]
+          ('bent', 'as found', 'six'): new Sun heading, bend known against new Sun heading with unknown bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.027 [-0.071, +0.015], regions [-0.047, -0.005]
+          ('as they are', 'sparse', 'all'): new Sun heading with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.002 [-0.023, +0.019], regions [-0.027, +0.027]
+          ('as they are', 'sparse', 'all'): new Sun heading with unknown bend against no Sun  +6.1 points [+0.0, +13.6], regions [-1.5, +13.6]  +5 -1  bits -0.261 [-0.540, +0.011], regions [-0.506, -0.063]
+          ('as they are', 'sparse', 'all'): network of the last study with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.013 [-0.029, -0.000], regions [-0.025, -0.001]
+          ('as they are', 'sparse', 'all'): new Sun heading, bend known against new Sun heading with unknown bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits +0.002 [-0.022, +0.038], regions [-0.016, +0.030]
+          ('as they are', 'sparse', 'six'): new Sun heading with unknown bend against Sun heading of the last study  -1.5 points [-4.5, +0.0], regions [-4.5, +0.0]  +0 -1  bits +0.032 [+0.002, +0.066], regions [+0.001, +0.071]
+          ('as they are', 'sparse', 'six'): new Sun heading with unknown bend against no Sun  +7.6 points [+0.0, +15.2], regions [+3.0, +12.1]  +6 -1  bits -0.549 [-0.919, -0.206], regions [-0.900, -0.203]
+          ('as they are', 'sparse', 'six'): network of the last study with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits +0.024 [+0.008, +0.043], regions [-0.003, +0.053]
+          ('as they are', 'sparse', 'six'): new Sun heading, bend known against new Sun heading with unknown bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits +0.007 [-0.039, +0.057], regions [-0.035, +0.056]
+          ('as they are', 'as found', 'all'): new Sun heading with unknown bend against Sun heading of the last study  -1.5 points [-4.5, +0.0], regions [-4.5, +0.0]  +0 -1  bits +0.007 [-0.013, +0.030], regions [-0.020, +0.047]
+          ('as they are', 'as found', 'all'): new Sun heading with unknown bend against no Sun  +3.0 points [-3.0, +9.1], regions [+0.0, +6.1]  +3 -1  bits -0.236 [-0.426, -0.059], regions [-0.395, -0.094]
+          ('as they are', 'as found', 'all'): network of the last study with unknown bend against Sun heading of the last study  -1.5 points [-4.5, +0.0], regions [-4.5, +0.0]  +0 -1  bits +0.014 [-0.001, +0.037], regions [-0.004, +0.046]
+          ('as they are', 'as found', 'all'): new Sun heading, bend known against new Sun heading with unknown bend  +1.5 points [+0.0, +4.5], regions [+0.0, +4.5]  +1 -0  bits -0.021 [-0.046, -0.002], regions [-0.044, -0.006]
+          ('as they are', 'as found', 'six'): new Sun heading with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.016 [-0.053, +0.020], regions [-0.049, +0.014]
+          ('as they are', 'as found', 'six'): new Sun heading with unknown bend against no Sun  +10.6 points [+3.0, +19.7], regions [+6.1, +15.2]  +8 -1  bits -0.530 [-0.847, -0.251], regions [-0.869, -0.223]
+          ('as they are', 'as found', 'six'): network of the last study with unknown bend against Sun heading of the last study  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits -0.011 [-0.041, +0.011], regions [-0.040, +0.013]
+          ('as they are', 'as found', 'six'): new Sun heading, bend known against new Sun heading with unknown bend  +0.0 points [+0.0, +0.0], regions [+0.0, +0.0]  +0 -0  bits +0.027 [-0.008, +0.069], regions [-0.015, +0.074]
+Apollo 12 traverse, decoys                 all  no Sun 4/8 3.04 | Sun heading of the last study 3/8 2.96 | network of the last study with unknown bend 4/8 2.37 | new Sun heading with unknown bend 4/8 2.61
+Apollo 12 traverse, decoys                 six  no Sun 5/8 2.01 | Sun heading of the last study 2/8 3.46 | network of the last study with unknown bend 3/8 3.25 | new Sun heading with unknown bend 3/8 2.87
+Apollo 12 traverse, own stations           all  no Sun 6/8 1.39 | Sun heading of the last study 4/8 1.62 | network of the last study with unknown bend 6/8 1.06 | new Sun heading with unknown bend 4/8 1.22
+Apollo 12 traverse, own stations           six  no Sun 5/8 1.75 | Sun heading of the last study 2/8 2.33 | network of the last study with unknown bend 4/8 2.02 | new Sun heading with unknown bend 3/8 2.03
+Apollo 11 and 12                           all  no Sun 5/12 5.36 | Sun heading of the last study 6/12 2.33 | network of the last study with unknown bend 6/12 2.12 | new Sun heading with unknown bend 6/12 2.08
+Apollo 11 and 12                           six  no Sun 2/12 5.68 | Sun heading of the last study 5/12 4.11 | network of the last study with unknown bend 5/12 4.24 | new Sun heading with unknown bend 4/12 4.33
+Apollo 14                                  all  no Sun 9/9 0.00 | Sun heading of the last study 9/9 0.00 | network of the last study with unknown bend 9/9 0.00 | new Sun heading with unknown bend 9/9 0.00
+Apollo 14                                  six  no Sun 7/9 1.11 | Sun heading of the last study 8/9 0.68 | network of the last study with unknown bend 8/9 0.63 | new Sun heading with unknown bend 7/9 0.66
+Apollo 15 and 17, new in an earlier study  all  no Sun 6/8 1.55 | Sun heading of the last study 6/8 1.03 | network of the last study with unknown bend 6/8 1.16 | new Sun heading with unknown bend 7/8 0.80
+Apollo 15 and 17, new in an earlier study  six  no Sun 7/8 1.57 | Sun heading of the last study 7/8 1.32 | network of the last study with unknown bend 6/8 1.30 | new Sun heading with unknown bend 6/8 1.24
+Apollo 15 to 17, known                     all  no Sun 48/52 0.41 | Sun heading of the last study 49/52 0.25 | network of the last study with unknown bend 49/52 0.25 | new Sun heading with unknown bend 49/52 0.21
+Apollo 15 to 17, known                     six  no Sun 40/52 1.55 | Sun heading of the last study 40/52 1.17 | network of the last study with unknown bend 40/52 1.12 | new Sun heading with unknown bend 43/52 1.14
+all 89 panoramas                           all  no Sun 72/89 1.38 | Sun heading of the last study 73/89 0.82 | network of the last study with unknown bend 74/89 0.75 | new Sun heading with unknown bend 75/89 0.71
+all 89 panoramas                           six  no Sun 61/89 2.10 | Sun heading of the last study 62/89 1.73 | network of the last study with unknown bend 62/89 1.70 | new Sun heading with unknown bend 63/89 1.69
