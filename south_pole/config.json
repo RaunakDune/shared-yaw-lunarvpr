@@ -1,0 +1,32 @@
+{
+ "settings": {
+  "kd": 0.0,
+  "lim": 8.0
+ },
+ "sun": {},
+ "output": {
+  "polar geo all": 0.3865,
+  "polar geo six": 0.5387,
+  "polar geosun all": 0.3412,
+  "polar geosun six": 0.5539,
+  "polar lit all": 0.4258,
+  "polar lit six": 1.4391,
+  "polar full all": 0.4691,
+  "polar full six": 0.7828,
+  "polar nobend all": 1.5637,
+  "polar nobend six": 0.772,
+  "polar true all": 0.4142,
+  "polar true six": 0.6539,
+  "mare none all": 0.3812,
+  "mare none six": 0.7305,
+  "mare frozen all": 0.3055,
+  "mare frozen six": 0.6723,
+  "mare selfold all": 0.3097,
+  "mare selfold six": 0.7008,
+  "mare self all": 0.3274,
+  "mare self six": 0.6911,
+  "mare oracle all": 0.3557,
+  "mare oracle six": 0.8389,
+  "polar soft six": 0.4258
+ }
+}
