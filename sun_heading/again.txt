@@ -1,0 +1,48 @@
+Apollo 12 traverse, decoys         all  search, no Sun  5/8 2.93 | search, Sun as frozen 3/8 3.34 | search, Sun straight 4/8 2.18 | search, Sun wide 4/8 3.31 | search, Sun reversed as frozen 1/8 3.32 | search, Sun reversed straight 2/8 2.44 | search, Sun reversed wide 4/8 2.59 | listed, no Sun  4/8 2.07 | listed, Sun as frozen 4/8 1.79 | listed, Sun straight 5/8 1.99 | listed, Sun wide 4/8 1.87
+Apollo 12 traverse, decoys         six  search, no Sun  4/8 2.48 | search, Sun as frozen 2/8 3.84 | search, Sun straight 3/8 2.53 | search, Sun wide 3/8 3.47 | search, Sun reversed as frozen 3/8 2.73 | search, Sun reversed straight 4/8 1.92 | search, Sun reversed wide 4/8 1.94 | listed, no Sun  3/8 2.17 | listed, Sun as frozen 4/8 2.35 | listed, Sun straight 4/8 1.94 | listed, Sun wide 4/8 2.28
+Apollo 12 traverse, own stations   all  search, no Sun  6/8 1.33 | search, Sun as frozen 4/8 1.86 | search, Sun straight 8/8 0.67 | search, Sun wide 5/8 1.72 | search, Sun reversed as frozen 5/8 1.71 | search, Sun reversed straight 4/8 2.95 | search, Sun reversed wide 4/8 2.14 | listed, no Sun  6/8 1.05 | listed, Sun as frozen 4/8 1.12 | listed, Sun straight 6/8 0.80 | listed, Sun wide 4/8 1.17
+Apollo 12 traverse, own stations   six  search, no Sun  5/8 1.71 | search, Sun as frozen 2/8 2.73 | search, Sun straight 5/8 1.33 | search, Sun wide 3/8 2.36 | search, Sun reversed as frozen 4/8 1.94 | search, Sun reversed straight 4/8 2.46 | search, Sun reversed wide 4/8 2.30 | listed, no Sun  5/8 1.50 | listed, Sun as frozen 4/8 1.55 | listed, Sun straight 5/8 1.08 | listed, Sun wide 4/8 1.43
+Apollo 11                          all  search, no Sun  2/5 5.50 | search, Sun as frozen 1/5 3.87 | search, Sun straight 1/5 3.96 | search, Sun reversed as frozen 1/5 3.78 | search, Sun reversed straight 1/5 3.39 | listed, no Sun  0/5 5.84 | listed, Sun as frozen 0/5 4.07 | listed, Sun straight 0/5 3.95
+Apollo 11                          six  search, no Sun  1/5 7.59 | search, Sun as frozen 2/5 5.83 | search, Sun straight 1/5 6.71 | search, Sun reversed as frozen 0/5 6.09 | search, Sun reversed straight 0/5 6.94 | listed, no Sun  1/5 5.38 | listed, Sun as frozen 2/5 3.73 | listed, Sun straight 2/5 3.80
+Apollo 12, lunar module and ALSEP  all  search, no Sun  2/7 5.90 | search, Sun as frozen 5/7 1.62 | search, Sun straight 5/7 1.50 | search, Sun reversed as frozen 2/7 4.58 | search, Sun reversed straight 1/7 4.43 | listed, no Sun  3/7 4.19 | listed, Sun as frozen 5/7 1.60 | listed, Sun straight 5/7 1.46
+Apollo 12, lunar module and ALSEP  six  search, no Sun  1/7 4.31 | search, Sun as frozen 3/7 3.50 | search, Sun straight 3/7 3.65 | search, Sun reversed as frozen 0/7 4.27 | search, Sun reversed straight 1/7 4.06 | listed, no Sun  1/7 5.00 | listed, Sun as frozen 4/7 3.44 | listed, Sun straight 3/7 3.42
+Apollo 14, decoys                  all  search, no Sun  9/9 0.00 | search, Sun as frozen 9/9 0.00 | search, Sun straight 9/9 0.00 | search, Sun reversed as frozen 9/9 0.02 | search, Sun reversed straight 9/9 0.38 | listed, no Sun  9/9 0.01 | listed, Sun as frozen 9/9 0.01 | listed, Sun straight 9/9 0.00
+Apollo 14, decoys                  six  search, no Sun  7/9 1.11 | search, Sun as frozen 8/9 0.67 | search, Sun straight 7/9 0.71 | search, Sun reversed as frozen 6/9 1.43 | search, Sun reversed straight 6/9 1.73 | listed, no Sun  8/9 0.98 | listed, Sun as frozen 8/9 0.91 | listed, Sun straight 8/9 0.82
+Apollo 14, own stations            all  search, no Sun  9/9 0.06 | search, Sun as frozen 9/9 0.05 | search, Sun straight 9/9 0.04 | search, Sun reversed as frozen 9/9 0.20 | search, Sun reversed straight 9/9 0.60 | listed, no Sun  8/9 0.17 | listed, Sun as frozen 9/9 0.15 | listed, Sun straight 8/9 0.17
+Apollo 14, own stations            six  search, no Sun  6/9 1.63 | search, Sun as frozen 7/9 1.09 | search, Sun straight 7/9 1.19 | search, Sun reversed as frozen 5/9 1.75 | search, Sun reversed straight 5/9 1.92 | listed, no Sun  6/9 1.65 | listed, Sun as frozen 6/9 1.32 | listed, Sun straight 6/9 1.31
+Apollo 15 and 17, new              all  search, no Sun  6/8 1.61 | search, Sun as frozen 6/8 1.23 | search, Sun straight 5/8 1.02 | search, Sun reversed as frozen 5/8 1.76 | search, Sun reversed straight 4/8 2.36 | listed, no Sun  7/8 0.72 | listed, Sun as frozen 6/8 1.67 | listed, Sun straight 7/8 0.87
+Apollo 15 and 17, new              six  search, no Sun  5/8 1.60 | search, Sun as frozen 5/8 1.58 | search, Sun straight 7/8 1.13 | search, Sun reversed as frozen 4/8 1.94 | search, Sun reversed straight 4/8 2.10 | listed, no Sun  5/8 1.52 | listed, Sun as frozen 4/8 1.30 | listed, Sun straight 4/8 1.37
+Apollo 15 to 17, known             all  search, no Sun  48/52 0.43 | search, Sun as frozen 49/52 0.26 | search, Sun straight 49/52 0.24 | search, Sun reversed as frozen 43/52 0.80 | search, Sun reversed straight 40/52 0.98 | listed, no Sun  48/52 0.36 | listed, Sun as frozen 49/52 0.30 | listed, Sun straight 49/52 0.21
+Apollo 15 to 17, known             six  search, no Sun  38/52 1.53 | search, Sun as frozen 40/52 1.26 | search, Sun straight 43/52 1.20 | search, Sun reversed as frozen 33/52 1.59 | search, Sun reversed straight 32/52 1.86 | listed, no Sun  41/52 1.09 | listed, Sun as frozen 42/52 0.95 | listed, Sun straight 47/52 0.76
+100 none as frozen rank 1 groups 1 offset -8.0 16.0 confidence 0.99
+100 sun as frozen rank 1 groups 1 offset -8.0 16.0 confidence 1.00
+101 none as frozen rank 1 groups 1 offset -16.0 0.0 confidence 0.98
+101 sun as frozen rank 1 groups 1 offset -16.0 0.0 confidence 1.00
+102 none as frozen rank 1 groups 2 offset -8.0 -8.0 confidence 0.62
+102 sun as frozen rank 2 groups 2 offset 16.0 -56.0 confidence 0.39
+103 none as frozen rank 1 groups 2 offset -32.0 8.0 confidence 0.26
+103 sun as frozen rank 5 groups 2 offset 48.0 8.0 confidence 0.70
+104 none as frozen rank 1 groups 3 offset 8.0 -8.0 confidence 0.60
+104 sun as frozen rank 1 groups 3 offset -40.0 -24.0 confidence 0.70
+105 none as frozen rank 3 groups 1 offset 56.0 -8.0 confidence 0.18
+105 sun as frozen rank 6 groups 1 offset 56.0 -8.0 confidence 0.67
+106 none as frozen rank 2 groups 1 offset 40.0 -32.0 confidence 0.33
+106 sun as frozen rank 4 groups 1 offset 40.0 -32.0 confidence 0.25
+107 none as frozen rank 8 groups 3 offset -8.0 16.0 confidence 0.95
+107 sun as frozen rank 7 groups 3 offset -16.0 -56.0 confidence 0.98
+100 sun straight rank 1 groups 1 offset -8.0 16.0 confidence 1.00
+101 sun straight rank 1 groups 1 offset -16.0 0.0 confidence 1.00
+102 sun straight rank 1 groups 2 offset -8.0 -8.0 confidence 0.53
+103 sun straight rank 2 groups 2 offset -32.0 -32.0 confidence 0.33
+104 sun straight rank 1 groups 3 offset -16.0 -16.0 confidence 1.00
+105 sun straight rank 6 groups 1 offset 56.0 -8.0 confidence 0.56
+106 sun straight rank 5 groups 1 offset 40.0 -32.0 confidence 0.29
+107 sun straight rank 3 groups 3 offset 48.0 -8.0 confidence 0.93
+100 sun wide rank 1 groups 1 offset -8.0 16.0 confidence 1.00
+101 sun wide rank 1 groups 1 offset -16.0 0.0 confidence 1.00
+102 sun wide rank 1 groups 2 offset -8.0 -8.0 confidence 0.35
+103 sun wide rank 6 groups 2 offset -48.0 -16.0 confidence 0.52
+104 sun wide rank 1 groups 3 offset -16.0 -16.0 confidence 0.94
+105 sun wide rank 7 groups 1 offset 56.0 -8.0 confidence 0.67
+106 sun wide rank 5 groups 1 offset 48.0 -32.0 confidence 0.30
+107 sun wide rank 8 groups 3 offset 0.0 -24.0 confidence 0.98

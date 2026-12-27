@@ -1,0 +1,10 @@
+film,photographs,median_before,p90_before,B,median_after,p90_after
+Apollo 12 traverse,91,6.9,28.0,18,3.0,15.3
+"Apollo 15, known",247,16.4,53.4,22,8.1,41.0
+"Apollo 16, known",322,17.3,60.3,22,11.9,51.9
+"Apollo 17, known",520,13.8,42.2,20,8.3,30.6
+Apollo 11,42,5.9,16.1,14,3.5,12.2
+Apollo 12,120,7.6,17.3,14,2.6,9.0
+Apollo 14,165,12.7,39.4,18,6.4,28.0
+"Apollo 15 and 17, new",145,13.9,45.6,20,6.2,53.2
+"simulation, calibration regions",601,1.3,4.3,0,1.3,4.3

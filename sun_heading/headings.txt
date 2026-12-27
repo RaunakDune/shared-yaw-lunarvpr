@@ -1,0 +1,31 @@
+Apollo 12 against photogrammetry: 135 photographs, median 9.4, 90% below 18.8, beyond 30 degrees 3.0% | median signed error 0.8
+    toward the Sun 33 photographs, median 6.6, 90% below 17.0, beyond 30 degrees 3.0%
+    across 69 photographs, median 12.9, 90% below 20.6, beyond 30 degrees 2.9%
+    away from the Sun 33 photographs, median 4.8, 90% below 15.3, beyond 30 degrees 3.0%
+    true azimuth of the Sun -180 to -150 from the camera axis: 11 photographs, median error  -0.9, spread 2.5
+    true azimuth of the Sun -150 to -120 from the camera axis: 10 photographs, median error -13.6, spread 4.1
+    true azimuth of the Sun -120 to  -90 from the camera axis: 11 photographs, median error -16.0, spread 6.2
+    true azimuth of the Sun  -90 to  -60 from the camera axis: 11 photographs, median error  -7.7, spread 2.4
+    true azimuth of the Sun  -60 to  -30 from the camera axis: 11 photographs, median error  -9.9, spread 7.0
+    true azimuth of the Sun  -30 to    0 from the camera axis:  9 photographs, median error  -6.6, spread 2.4
+    true azimuth of the Sun    0 to   30 from the camera axis: 14 photographs, median error   3.8, spread 4.1
+    true azimuth of the Sun   30 to   60 from the camera axis: 12 photographs, median error   6.1, spread 7.0
+    true azimuth of the Sun   60 to   90 from the camera axis: 12 photographs, median error  12.4, spread 3.0
+    true azimuth of the Sun   90 to  120 from the camera axis: 11 photographs, median error  14.0, spread 1.6
+    true azimuth of the Sun  120 to  150 from the camera axis: 13 photographs, median error  14.0, spread 4.0
+    true azimuth of the Sun  150 to  180 from the camera axis: 10 photographs, median error   4.3, spread 2.2
+    new_10 21 photographs, median 9.4, 90% below 20.7, beyond 30 degrees 0.0%
+    new_11 25 photographs, median 5.5, 90% below 15.9, beyond 30 degrees 0.0%
+    new_5 16 photographs, median 8.9, 90% below 20.0, beyond 30 degrees 6.2%
+    new_6 18 photographs, median 7.2, 90% below 15.5, beyond 30 degrees 0.0%
+    new_7 19 photographs, median 10.8, 90% below 18.1, beyond 30 degrees 5.3%
+    new_8 16 photographs, median 10.2, 90% below 16.1, beyond 30 degrees 0.0%
+    new_9 20 photographs, median 13.3, 90% below 24.4, beyond 30 degrees 10.0%
+Against image rotations, Apollo 12 traverse: 91 photographs, median 6.9, 90% below 28.0, beyond 30 degrees 9.9%
+Against image rotations, Apollo 11: 42 photographs, median 5.9, 90% below 16.1, beyond 30 degrees 0.0%
+Against image rotations, Apollo 12: 120 photographs, median 7.6, 90% below 17.3, beyond 30 degrees 2.5%
+Against image rotations, Apollo 14: 165 photographs, median 12.7, 90% below 39.4, beyond 30 degrees 18.2%
+Against image rotations, Apollo 15 and 17, new: 145 photographs, median 13.9, 90% below 45.6, beyond 30 degrees 15.2%
+Against image rotations, Apollo 15 to 17, known: 1089 photographs, median 15.0, 90% below 51.0, beyond 30 degrees 23.1%
+Apollo 12 against photogrammetry with B = 0: median error 9.4, 90% below 18.8, beyond 30 degrees 3.0%
+Apollo 12 against photogrammetry with B = 14: median error 2.5, 90% below 11.1, beyond 30 degrees 3.0%

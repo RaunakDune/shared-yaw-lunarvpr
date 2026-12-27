@@ -1,0 +1,32 @@
+frozen files unchanged 34
+{'train': 6, 'network': 8, 'network check': 2, 'calibration': 4, 'test': 10} nearest test region to any earlier region 127 km
+output multipliers within 0.002 bits of the optimum 9
+simulated decisions recomputed 2750 ties 0 panoramas 110 every method on every panorama True
+sparse links, all views, sun against none: 100 and 93 of 110, corrected 7 broken 0, exact sign test p 0.016, +6.4 points (+2.7 to +10.9), -0.355 bits (-0.502 to -0.223)
+sparse links, all views, sun against listed_sun: 100 and 97 of 110, corrected 7 broken 4, exact sign test p 0.55, +2.7 points (-2.7 to +8.2), -0.460 bits (-0.944 to -0.099)
+sparse links, all views, join against none: 96 and 93 of 110, corrected 4 broken 1, exact sign test p 0.38, +2.7 points (-0.9 to +6.4), -0.157 bits (-0.239 to -0.083)
+sparse links, all views, sun against reversed: 100 and 62 of 110, corrected 38 broken 0, exact sign test p 7.3e-12, +34.5 points (+26.4 to +42.7), -1.849 bits (-2.320 to -1.404)
+sparse links, six views, sun against none: 100 and 87 of 110, corrected 13 broken 0, exact sign test p 0.00024, +11.8 points (+6.4 to +18.2), -0.679 bits (-0.921 to -0.459)
+full links, all views, sun against none: 102 and 94 of 110, corrected 9 broken 1, exact sign test p 0.021, +7.3 points (+1.8 to +12.7), -0.300 bits (-0.432 to -0.179)
+none above 90% confidence: 72 right of 72
+sun above 90% confidence: 87 right of 87
+none median position error 16 m
+sun median position error 12 m
+groups of views per panorama, 1, 2, ...: [16, 17, 19, 15, 18, 19, 3, 1, 1, 0, 1]
+Apollo decisions recomputed 1166 that differ 0
+traverse, decoys all {'none': '5 of 8', 'sun': '3 of 8', 'listed': '4 of 8', 'listed_sun': '4 of 8', 'join': '2 of 8', 'reversed': '1 of 8'}
+traverse, decoys six {'none': '4 of 8', 'sun': '2 of 8', 'listed': '3 of 8', 'listed_sun': '4 of 8', 'reversed': '3 of 8'}
+traverse, own stations all {'none': '6 of 8', 'sun': '4 of 8', 'listed': '6 of 8', 'listed_sun': '4 of 8', 'join': '6 of 8', 'reversed': '5 of 8'}
+traverse, own stations six {'none': '5 of 8', 'sun': '2 of 8', 'listed': '5 of 8', 'listed_sun': '4 of 8', 'reversed': '4 of 8'}
+Apollo 11 and 12 all {'none': '4 of 12', 'sun': '6 of 12', 'listed': '3 of 12', 'listed_sun': '5 of 12', 'join': '5 of 12', 'reversed': '3 of 12'}
+Apollo 11 and 12 six {'none': '2 of 12', 'sun': '5 of 12', 'listed': '2 of 12', 'listed_sun': '6 of 12', 'reversed': '0 of 12'}
+other new all {'none': '15 of 17', 'sun': '15 of 17', 'listed': '16 of 17', 'listed_sun': '15 of 17', 'join': '15 of 17', 'reversed': '14 of 17'}
+other new six {'none': '12 of 17', 'sun': '13 of 17', 'listed': '13 of 17', 'listed_sun': '12 of 17', 'reversed': '10 of 17'}
+known all {'none': '48 of 52', 'sun': '49 of 52', 'listed': '48 of 52', 'listed_sun': '49 of 52', 'join': '48 of 52', 'reversed': '43 of 52'}
+known six {'none': '38 of 52', 'sun': '40 of 52', 'listed': '41 of 52', 'listed_sun': '42 of 52', 'reversed': '33 of 52'}
+unscored traverse panoramas without the Sun: ranks [1, 1, 1, 1, 1, 3, 2, 8] chance of at least 5 of 8 by guessing among 11: 0.0003
+all film, all views: {'none': '72 of 89, 1.43 bits', 'sun': '73 of 89, 0.91 bits'}
+none above 90% confidence on film: 63 right of 66 on flat film 4 right of 7
+sun above 90% confidence on film: 66 right of 69 on flat film 7 right of 9
+position found at the true station against photogrammetry: [(3.8, 1), (6.9, 2), (6.5, 2), (4.5, 1), (15.0, 2), (45.6, 7), (45.9, 9)]
+position found at the true station against planimetric map: [(17.9, 1), (16.0, 1), (11.3, 1), (33.0, 1), (11.3, 1), (56.6, 3), (51.2, 2), (17.9, 8)]

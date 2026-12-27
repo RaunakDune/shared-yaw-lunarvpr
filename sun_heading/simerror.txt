@@ -1,0 +1,1 @@
+1700 photographs, median error 1.4, 90% below 3.9, beyond 30 degrees 0.00%

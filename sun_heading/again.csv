@@ -1,0 +1,141 @@
+film,views,method,sun_heading,n,correct,mean_rank,bits
+"Apollo 12 traverse, decoys",all,"position search, no Sun",,8,5,2.25,2.928
+"Apollo 12 traverse, decoys",all,"position search, Sun",as frozen,8,3,3.38,3.338
+"Apollo 12 traverse, decoys",all,"position search, Sun",straight,8,4,2.5,2.18
+"Apollo 12 traverse, decoys",all,"position search, Sun",wide,8,4,3.75,3.314
+"Apollo 12 traverse, decoys",all,"position search, Sun turned by 180 degrees",as frozen,8,1,3.25,3.32
+"Apollo 12 traverse, decoys",all,"position search, Sun turned by 180 degrees",straight,8,2,2.25,2.445
+"Apollo 12 traverse, decoys",all,"position search, Sun turned by 180 degrees",wide,8,4,2.62,2.587
+"Apollo 12 traverse, decoys",all,"listed position, no Sun",,8,4,1.88,2.068
+"Apollo 12 traverse, decoys",all,"listed position, Sun",as frozen,8,4,2.38,1.789
+"Apollo 12 traverse, decoys",all,"listed position, Sun",straight,8,5,2.38,1.989
+"Apollo 12 traverse, decoys",all,"listed position, Sun",wide,8,4,2.62,1.87
+"Apollo 12 traverse, decoys",six,"position search, no Sun",,8,4,2.88,2.477
+"Apollo 12 traverse, decoys",six,"position search, Sun",as frozen,8,2,3.12,3.838
+"Apollo 12 traverse, decoys",six,"position search, Sun",straight,8,3,2.5,2.531
+"Apollo 12 traverse, decoys",six,"position search, Sun",wide,8,3,3.38,3.471
+"Apollo 12 traverse, decoys",six,"position search, Sun turned by 180 degrees",as frozen,8,3,2.25,2.732
+"Apollo 12 traverse, decoys",six,"position search, Sun turned by 180 degrees",straight,8,4,1.5,1.915
+"Apollo 12 traverse, decoys",six,"position search, Sun turned by 180 degrees",wide,8,4,2.0,1.944
+"Apollo 12 traverse, decoys",six,"listed position, no Sun",,8,3,2.38,2.175
+"Apollo 12 traverse, decoys",six,"listed position, Sun",as frozen,8,4,2.75,2.35
+"Apollo 12 traverse, decoys",six,"listed position, Sun",straight,8,4,2.25,1.94
+"Apollo 12 traverse, decoys",six,"listed position, Sun",wide,8,4,3.0,2.281
+"Apollo 12 traverse, own stations",all,"position search, no Sun",,8,6,1.38,1.327
+"Apollo 12 traverse, own stations",all,"position search, Sun",as frozen,8,4,2.0,1.864
+"Apollo 12 traverse, own stations",all,"position search, Sun",straight,8,8,1.0,0.669
+"Apollo 12 traverse, own stations",all,"position search, Sun",wide,8,5,2.0,1.724
+"Apollo 12 traverse, own stations",all,"position search, Sun turned by 180 degrees",as frozen,8,5,1.62,1.71
+"Apollo 12 traverse, own stations",all,"position search, Sun turned by 180 degrees",straight,8,4,2.0,2.953
+"Apollo 12 traverse, own stations",all,"position search, Sun turned by 180 degrees",wide,8,4,2.12,2.137
+"Apollo 12 traverse, own stations",all,"listed position, no Sun",,8,6,1.38,1.05
+"Apollo 12 traverse, own stations",all,"listed position, Sun",as frozen,8,4,1.62,1.124
+"Apollo 12 traverse, own stations",all,"listed position, Sun",straight,8,6,1.38,0.802
+"Apollo 12 traverse, own stations",all,"listed position, Sun",wide,8,4,1.88,1.167
+"Apollo 12 traverse, own stations",six,"position search, no Sun",,8,5,2.12,1.705
+"Apollo 12 traverse, own stations",six,"position search, Sun",as frozen,8,2,2.75,2.733
+"Apollo 12 traverse, own stations",six,"position search, Sun",straight,8,5,2.12,1.333
+"Apollo 12 traverse, own stations",six,"position search, Sun",wide,8,3,2.38,2.357
+"Apollo 12 traverse, own stations",six,"position search, Sun turned by 180 degrees",as frozen,8,4,1.75,1.937
+"Apollo 12 traverse, own stations",six,"position search, Sun turned by 180 degrees",straight,8,4,1.88,2.462
+"Apollo 12 traverse, own stations",six,"position search, Sun turned by 180 degrees",wide,8,4,1.75,2.3
+"Apollo 12 traverse, own stations",six,"listed position, no Sun",,8,5,2.0,1.502
+"Apollo 12 traverse, own stations",six,"listed position, Sun",as frozen,8,4,1.88,1.553
+"Apollo 12 traverse, own stations",six,"listed position, Sun",straight,8,5,1.62,1.077
+"Apollo 12 traverse, own stations",six,"listed position, Sun",wide,8,4,2.0,1.426
+Apollo 11,all,"position search, no Sun",,5,2,6.0,5.504
+Apollo 11,all,"position search, Sun",as frozen,5,1,4.2,3.871
+Apollo 11,all,"position search, Sun",straight,5,1,4.4,3.962
+Apollo 11,all,"position search, Sun turned by 180 degrees",as frozen,5,1,3.8,3.784
+Apollo 11,all,"position search, Sun turned by 180 degrees",straight,5,1,4.0,3.389
+Apollo 11,all,"listed position, no Sun",,5,0,7.2,5.84
+Apollo 11,all,"listed position, Sun",as frozen,5,0,4.6,4.065
+Apollo 11,all,"listed position, Sun",straight,5,0,4.2,3.948
+Apollo 11,six,"position search, no Sun",,5,1,5.8,7.587
+Apollo 11,six,"position search, Sun",as frozen,5,2,3.6,5.833
+Apollo 11,six,"position search, Sun",straight,5,1,5.2,6.706
+Apollo 11,six,"position search, Sun turned by 180 degrees",as frozen,5,0,4.0,6.093
+Apollo 11,six,"position search, Sun turned by 180 degrees",straight,5,0,6.8,6.944
+Apollo 11,six,"listed position, no Sun",,5,1,5.4,5.384
+Apollo 11,six,"listed position, Sun",as frozen,5,2,3.4,3.73
+Apollo 11,six,"listed position, Sun",straight,5,2,3.4,3.796
+"Apollo 12, lunar module and ALSEP",all,"position search, no Sun",,7,2,3.43,5.901
+"Apollo 12, lunar module and ALSEP",all,"position search, Sun",as frozen,7,5,1.29,1.622
+"Apollo 12, lunar module and ALSEP",all,"position search, Sun",straight,7,5,1.57,1.496
+"Apollo 12, lunar module and ALSEP",all,"position search, Sun turned by 180 degrees",as frozen,7,2,3.14,4.585
+"Apollo 12, lunar module and ALSEP",all,"position search, Sun turned by 180 degrees",straight,7,1,3.43,4.428
+"Apollo 12, lunar module and ALSEP",all,"listed position, no Sun",,7,3,3.57,4.186
+"Apollo 12, lunar module and ALSEP",all,"listed position, Sun",as frozen,7,5,2.86,1.6
+"Apollo 12, lunar module and ALSEP",all,"listed position, Sun",straight,7,5,2.43,1.459
+"Apollo 12, lunar module and ALSEP",six,"position search, no Sun",,7,1,4.14,4.306
+"Apollo 12, lunar module and ALSEP",six,"position search, Sun",as frozen,7,3,3.14,3.496
+"Apollo 12, lunar module and ALSEP",six,"position search, Sun",straight,7,3,3.43,3.654
+"Apollo 12, lunar module and ALSEP",six,"position search, Sun turned by 180 degrees",as frozen,7,0,4.0,4.273
+"Apollo 12, lunar module and ALSEP",six,"position search, Sun turned by 180 degrees",straight,7,1,4.29,4.064
+"Apollo 12, lunar module and ALSEP",six,"listed position, no Sun",,7,1,5.86,4.995
+"Apollo 12, lunar module and ALSEP",six,"listed position, Sun",as frozen,7,4,4.86,3.444
+"Apollo 12, lunar module and ALSEP",six,"listed position, Sun",straight,7,3,4.86,3.417
+"Apollo 14, decoys",all,"position search, no Sun",,9,9,1.0,0.0
+"Apollo 14, decoys",all,"position search, Sun",as frozen,9,9,1.0,0.0
+"Apollo 14, decoys",all,"position search, Sun",straight,9,9,1.0,0.0
+"Apollo 14, decoys",all,"position search, Sun turned by 180 degrees",as frozen,9,9,1.0,0.019
+"Apollo 14, decoys",all,"position search, Sun turned by 180 degrees",straight,9,9,1.0,0.381
+"Apollo 14, decoys",all,"listed position, no Sun",,9,9,1.0,0.01
+"Apollo 14, decoys",all,"listed position, Sun",as frozen,9,9,1.0,0.007
+"Apollo 14, decoys",all,"listed position, Sun",straight,9,9,1.0,0.003
+"Apollo 14, decoys",six,"position search, no Sun",,9,7,2.44,1.106
+"Apollo 14, decoys",six,"position search, Sun",as frozen,9,8,1.56,0.674
+"Apollo 14, decoys",six,"position search, Sun",straight,9,7,2.0,0.713
+"Apollo 14, decoys",six,"position search, Sun turned by 180 degrees",as frozen,9,6,2.56,1.425
+"Apollo 14, decoys",six,"position search, Sun turned by 180 degrees",straight,9,6,2.11,1.73
+"Apollo 14, decoys",six,"listed position, no Sun",,9,8,2.11,0.983
+"Apollo 14, decoys",six,"listed position, Sun",as frozen,9,8,2.11,0.911
+"Apollo 14, decoys",six,"listed position, Sun",straight,9,8,1.78,0.824
+"Apollo 14, own stations",all,"position search, no Sun",,9,9,1.0,0.059
+"Apollo 14, own stations",all,"position search, Sun",as frozen,9,9,1.0,0.048
+"Apollo 14, own stations",all,"position search, Sun",straight,9,9,1.0,0.043
+"Apollo 14, own stations",all,"position search, Sun turned by 180 degrees",as frozen,9,9,1.0,0.205
+"Apollo 14, own stations",all,"position search, Sun turned by 180 degrees",straight,9,9,1.0,0.6
+"Apollo 14, own stations",all,"listed position, no Sun",,9,8,1.11,0.172
+"Apollo 14, own stations",all,"listed position, Sun",as frozen,9,9,1.0,0.154
+"Apollo 14, own stations",all,"listed position, Sun",straight,9,8,1.11,0.174
+"Apollo 14, own stations",six,"position search, no Sun",,9,6,2.67,1.628
+"Apollo 14, own stations",six,"position search, Sun",as frozen,9,7,2.0,1.09
+"Apollo 14, own stations",six,"position search, Sun",straight,9,7,2.11,1.193
+"Apollo 14, own stations",six,"position search, Sun turned by 180 degrees",as frozen,9,5,3.11,1.752
+"Apollo 14, own stations",six,"position search, Sun turned by 180 degrees",straight,9,5,2.78,1.92
+"Apollo 14, own stations",six,"listed position, no Sun",,9,6,2.44,1.646
+"Apollo 14, own stations",six,"listed position, Sun",as frozen,9,6,2.33,1.322
+"Apollo 14, own stations",six,"listed position, Sun",straight,9,6,2.33,1.31
+"Apollo 15 and 17, new",all,"position search, no Sun",,8,6,1.75,1.606
+"Apollo 15 and 17, new",all,"position search, Sun",as frozen,8,6,1.62,1.227
+"Apollo 15 and 17, new",all,"position search, Sun",straight,8,5,1.75,1.023
+"Apollo 15 and 17, new",all,"position search, Sun turned by 180 degrees",as frozen,8,5,1.75,1.758
+"Apollo 15 and 17, new",all,"position search, Sun turned by 180 degrees",straight,8,4,2.5,2.356
+"Apollo 15 and 17, new",all,"listed position, no Sun",,8,7,2.12,0.722
+"Apollo 15 and 17, new",all,"listed position, Sun",as frozen,8,6,1.75,1.667
+"Apollo 15 and 17, new",all,"listed position, Sun",straight,8,7,2.5,0.866
+"Apollo 15 and 17, new",six,"position search, no Sun",,8,5,1.5,1.599
+"Apollo 15 and 17, new",six,"position search, Sun",as frozen,8,5,1.62,1.585
+"Apollo 15 and 17, new",six,"position search, Sun",straight,8,7,1.38,1.133
+"Apollo 15 and 17, new",six,"position search, Sun turned by 180 degrees",as frozen,8,4,2.62,1.94
+"Apollo 15 and 17, new",six,"position search, Sun turned by 180 degrees",straight,8,4,2.5,2.105
+"Apollo 15 and 17, new",six,"listed position, no Sun",,8,5,2.62,1.518
+"Apollo 15 and 17, new",six,"listed position, Sun",as frozen,8,4,2.0,1.302
+"Apollo 15 and 17, new",six,"listed position, Sun",straight,8,4,2.75,1.373
+"Apollo 15 to 17, known",all,"position search, no Sun",,52,48,1.25,0.426
+"Apollo 15 to 17, known",all,"position search, Sun",as frozen,52,49,1.15,0.262
+"Apollo 15 to 17, known",all,"position search, Sun",straight,52,49,1.15,0.238
+"Apollo 15 to 17, known",all,"position search, Sun turned by 180 degrees",as frozen,52,43,1.4,0.796
+"Apollo 15 to 17, known",all,"position search, Sun turned by 180 degrees",straight,52,40,1.77,0.978
+"Apollo 15 to 17, known",all,"listed position, no Sun",,52,48,1.17,0.362
+"Apollo 15 to 17, known",all,"listed position, Sun",as frozen,52,49,1.15,0.305
+"Apollo 15 to 17, known",all,"listed position, Sun",straight,52,49,1.13,0.212
+"Apollo 15 to 17, known",six,"position search, no Sun",,52,38,1.85,1.531
+"Apollo 15 to 17, known",six,"position search, Sun",as frozen,52,40,1.67,1.262
+"Apollo 15 to 17, known",six,"position search, Sun",straight,52,43,1.71,1.203
+"Apollo 15 to 17, known",six,"position search, Sun turned by 180 degrees",as frozen,52,33,1.94,1.589
+"Apollo 15 to 17, known",six,"position search, Sun turned by 180 degrees",straight,52,32,1.92,1.857
+"Apollo 15 to 17, known",six,"listed position, no Sun",,52,41,1.69,1.092
+"Apollo 15 to 17, known",six,"listed position, Sun",as frozen,52,42,1.46,0.95
+"Apollo 15 to 17, known",six,"listed position, Sun",straight,52,47,1.46,0.758

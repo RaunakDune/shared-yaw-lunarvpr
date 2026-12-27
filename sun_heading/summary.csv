@@ -1,0 +1,26 @@
+links,views,method,n,correct,bits,brier,confidence,above_90,above_90_right,position_error
+sparse,all,"position search, no Sun",110,93,0.789,0.215,0.796,72,72,15.6
+sparse,all,"position search, Sun",110,100,0.434,0.121,0.887,87,87,11.8
+sparse,all,"listed position, no Sun",110,83,1.55,0.323,0.732,56,55,
+sparse,all,"listed position, Sun",110,97,0.894,0.195,0.816,69,69,
+sparse,all,"position search, Sun joins groups only",110,96,0.632,0.168,0.825,77,77,
+sparse,all,"position search, Sun turned by 180 degrees",110,62,2.284,0.568,0.678,46,44,23.1
+sparse,all,"position search, true headings",110,102,0.348,0.099,0.9,89,89,11.4
+sparse,six,"position search, no Sun",110,87,1.045,0.273,0.769,57,57,24.4
+sparse,six,"position search, Sun",110,100,0.366,0.104,0.923,90,90,16.8
+sparse,six,"listed position, no Sun",110,77,1.864,0.451,0.611,27,26,
+sparse,six,"listed position, Sun",110,96,0.898,0.215,0.794,60,59,
+sparse,six,"position search, Sun turned by 180 degrees",110,53,2.802,0.69,0.661,32,28,32.4
+sparse,six,"position search, true headings",110,101,0.363,0.099,0.944,96,96,15.1
+full,all,"position search, no Sun",110,94,0.68,0.195,0.807,75,75,15.6
+full,all,"position search, Sun",110,102,0.38,0.107,0.884,86,86,12.1
+full,all,"listed position, no Sun",110,89,1.235,0.272,0.761,65,64,
+full,all,"listed position, Sun",110,98,0.872,0.202,0.819,73,72,
+full,all,"position search, Sun turned by 180 degrees",110,50,2.804,0.687,0.606,39,35,30.7
+full,all,"position search, true headings",110,103,0.368,0.101,0.885,85,85,11.9
+full,six,"position search, no Sun",110,96,0.792,0.219,0.79,66,66,18.0
+full,six,"position search, Sun",110,99,0.292,0.099,0.902,88,88,17.3
+full,six,"listed position, no Sun",110,83,1.44,0.368,0.652,39,37,
+full,six,"listed position, Sun",110,96,0.727,0.191,0.8,63,62,
+full,six,"position search, Sun turned by 180 degrees",110,44,3.165,0.773,0.589,25,23,35.0
+full,six,"position search, true headings",110,102,0.279,0.093,0.923,93,93,16.6

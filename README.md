@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[A heading from the Sun's direction](sun_heading/README.md) joins views that image matches leave apart. On fresh simulated mare with sparse links it raised recognition from 93 to 100 of 110. On eight Apollo 12 panoramas that no study here had scored, the search without the Sun identified 5 and the search with it 3. On film the network bends its headings toward the Sun by up to about 14 degrees. Image rotations show this without a map, and correcting it lowers the median heading error at Apollo 12 from 9.4 to 2.5 degrees.
+
 [Craters and slopes near the camera](flat_sites/README.md) help to identify flat sites on simulated mare. With the camera position searched within 60 m, a new matcher identified 103 of 110 fresh panoramas, against 91 without ground nearer than 500 m and 95 at the listed coordinate. On the flat sites of Apollo 11 and 12 it identified 4 of 12, against 3 at the listed coordinate, so the gain has not been shown on film. On known Apollo 15 to 17 film it identified 48/52.
 
 [The main Apollo results with the measured focal length](measured_focal/README.md) replace a value that was about 6% too short. The terrain solver now identifies 594 of 1,184 Apollo 15 to 17 photographs against 505 before. On masked panoramas the skyline score rose from 42/52 to 46/52, while the pose graph and the robust bundle stayed at 48/52, so their advantage over the skyline is no longer supported. On 29 panoramas from Apollo 11 to 17 that no map-based study here had scored, the trajectory filter identified 15 and the soft solver 17.
