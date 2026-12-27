@@ -1,0 +1,54 @@
+{
+ "relief": {
+  "low": 90.0,
+  "far": 0.4
+ },
+ "grid": {
+  "ks": [
+   0.5,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "zs": [
+   -1.0,
+   0.0,
+   1.0,
+   2.0,
+   3.0
+  ]
+ },
+ "bend": {
+  "most": 57.0,
+  "flat": 0.5,
+  "decay": 15.0
+ },
+ "settings": {
+  "a": 0.1
+ },
+ "sun": {},
+ "output": {
+  "drive old all": 0.8104,
+  "drive oldnone all": 0.7739,
+  "drive none all": 1.1995,
+  "drive rise all": 1.2707,
+  "drive new all": 1.2275,
+  "drive true all": 0.9974,
+  "drive plain all": 0.9415,
+  "turn old all": 0.2253,
+  "turn old six": 0.5169,
+  "turn oldnone all": 0.2102,
+  "turn oldnone six": 0.4768,
+  "turn none all": 0.1962,
+  "turn none six": 0.5734,
+  "turn rise all": 0.2176,
+  "turn rise six": 0.5734,
+  "turn new all": 0.2102,
+  "turn new six": 0.5668,
+  "turn true all": 0.2443,
+  "turn true six": 0.5476,
+  "turn plain all": 0.1789,
+  "turn plain six": 0.5351,
+  "turn soft six": 0.2648
+ }
+}
