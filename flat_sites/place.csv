@@ -1,0 +1,13 @@
+mission,panorama,rank,east,north,true_east,true_north,distance,rank_at_true_place,true_bearing,bearing,bearing_error
+11,Pan 1,9,40.0,-24.0,-5.9,-0.5,51.6,6,,,
+11,Pan 2,9,-16.0,16.0,-15.1,-2.7,18.7,3,,,
+11,Pan 3,10,40.0,32.0,-1.7,12.5,46.0,7,,,
+11,Pan 4,1,32.0,16.0,16.8,-9.8,29.9,1,,,
+11,Pan 5,1,-8.0,24.0,55.3,-8.9,71.3,2,,,
+12,Pete's 12 O'clock LM Pan,1,-16.0,0.0,,,,,295,270,25
+12,Pete's 4 O'clock Pan,2,16.0,16.0,,,,,55,45,10
+12,Pete's 8 O'clock Pan,2,8.0,-16.0,,,,,175,153,22
+12,Pete's ALSEP Site Pan,1,0.0,-16.0,,,,,,,
+12,Al's 12 O'Clock LM Pan,2,-24.0,-8.0,,,,,295,252,43
+12,Al's 6 O'Clock LM Pan,7,-24.0,24.0,,,,,115,315,160
+12,Al's 4 O'clock LM Pan,9,-24.0,-24.0,,,,,55,225,170

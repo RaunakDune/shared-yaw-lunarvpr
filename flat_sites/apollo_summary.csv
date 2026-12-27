@@ -1,0 +1,55 @@
+film,views,method,n,correct,bits,brier,confidence
+Apollo 11 and 12,all,listed position only,12,3,4.187,0.999,0.631
+Apollo 11 and 12,all,"no near ground, position search",12,1,4.107,1.015,0.396
+Apollo 11 and 12,all,position search,12,4,4.668,0.965,0.618
+Apollo 11 and 12,six,listed position only,12,2,5.513,1.19,0.526
+Apollo 11 and 12,six,"no near ground, position search",12,1,5.486,1.1,0.452
+Apollo 11 and 12,six,position search,12,2,7.008,1.409,0.711
+"Apollo 14, decoys",all,listed position only,9,9,0.028,0.002,0.982
+"Apollo 14, decoys",all,"no near ground, position search",9,9,0.091,0.013,0.943
+"Apollo 14, decoys",all,position search,9,9,0.003,0.0,0.998
+"Apollo 14, decoys",six,listed position only,9,8,0.969,0.19,0.816
+"Apollo 14, decoys",six,"no near ground, position search",9,7,1.382,0.29,0.772
+"Apollo 14, decoys",six,position search,9,7,1.253,0.251,0.849
+"Apollo 14, own stations",all,listed position only,9,8,0.208,0.08,0.903
+"Apollo 14, own stations",all,"no near ground, position search",9,9,0.424,0.128,0.805
+"Apollo 14, own stations",all,position search,9,9,0.094,0.025,0.945
+"Apollo 14, own stations",six,listed position only,9,6,1.666,0.379,0.677
+"Apollo 14, own stations",six,"no near ground, position search",9,6,1.523,0.473,0.714
+"Apollo 14, own stations",six,position search,9,6,1.9,0.425,0.855
+"Apollo 15 and 17, new",all,listed position only,8,7,0.72,0.163,0.843
+"Apollo 15 and 17, new",all,"no near ground, position search",8,6,1.317,0.417,0.786
+"Apollo 15 and 17, new",all,position search,8,6,1.391,0.36,0.795
+"Apollo 15 and 17, new",six,listed position only,8,5,1.516,0.445,0.678
+"Apollo 15 and 17, new",six,"no near ground, position search",8,3,1.744,0.593,0.678
+"Apollo 15 and 17, new",six,position search,8,5,1.759,0.435,0.775
+All 29 new panoramas,all,listed position only,29,19,1.939,0.459,0.798
+All 29 new panoramas,all,"no near ground, position search",29,16,2.091,0.539,0.674
+All 29 new panoramas,all,position search,29,19,2.316,0.499,0.785
+All 29 new panoramas,six,listed position only,29,15,3.0,0.674,0.658
+All 29 new panoramas,six,"no near ground, position search",29,11,3.18,0.708,0.614
+All 29 new panoramas,six,position search,29,14,3.774,0.781,0.771
+"Apollo 15, known",all,listed position only,14,12,0.727,0.254,0.932
+"Apollo 15, known",all,"no near ground, position search",14,11,0.59,0.236,0.761
+"Apollo 15, known",all,position search,14,12,0.516,0.215,0.89
+"Apollo 15, known",six,listed position only,14,12,0.633,0.199,0.84
+"Apollo 15, known",six,"no near ground, position search",14,12,1.182,0.335,0.748
+"Apollo 15, known",six,position search,14,9,1.023,0.455,0.762
+"Apollo 16, known",all,listed position only,16,15,0.151,0.044,0.932
+"Apollo 16, known",all,"no near ground, position search",16,16,0.386,0.101,0.788
+"Apollo 16, known",all,position search,16,16,0.031,0.003,0.98
+"Apollo 16, known",six,listed position only,16,11,1.709,0.398,0.636
+"Apollo 16, known",six,"no near ground, position search",16,11,2.161,0.573,0.535
+"Apollo 16, known",six,position search,16,14,1.216,0.281,0.831
+"Apollo 17, known",all,listed position only,22,21,0.217,0.053,0.971
+"Apollo 17, known",all,"no near ground, position search",22,21,0.19,0.046,0.958
+"Apollo 17, known",all,position search,22,20,0.528,0.115,0.948
+"Apollo 17, known",six,listed position only,22,18,0.901,0.252,0.768
+"Apollo 17, known",six,"no near ground, position search",22,16,0.946,0.316,0.768
+"Apollo 17, known",six,position search,22,15,2.629,0.493,0.865
+All 52 known panoramas,all,listed position only,52,48,0.334,0.104,0.949
+All 52 known panoramas,all,"no near ground, position search",52,48,0.358,0.114,0.853
+All 52 known panoramas,all,position search,52,48,0.372,0.108,0.942
+All 52 known panoramas,six,listed position only,52,41,1.078,0.283,0.747
+All 52 known panoramas,six,"no near ground, position search",52,39,1.383,0.4,0.691
+All 52 known panoramas,six,position search,52,38,1.762,0.418,0.827

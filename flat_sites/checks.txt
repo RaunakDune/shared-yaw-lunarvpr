@@ -1,0 +1,5 @@
+skyline against double precision, 360 bearings: largest difference 0.0003 deg, same range at 1.000
+view terms against direct least squares, random: largest difference 0.507, terms from -239 to 28889
+view terms against direct least squares, the best 200: largest difference 0.065, terms from -353 to 111
+perfect skylines: 11 of 11 sites, largest position error 8 m, largest heading error 0.0 deg
+nearest pair of sites 1076 m, listed coordinates off by 14 to 46 m

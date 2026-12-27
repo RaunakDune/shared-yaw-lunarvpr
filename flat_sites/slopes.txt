@@ -1,0 +1,17 @@
+Median slope in degrees between points at a distance of 4, 10, 16, 30, 60, 120, 240 m. Output of mare.py: four draws of the simulated ground with their maps, then eight NAC terrain models of real maria.
+simulated 1, ground      1.79  1.53  1.39  1.18  0.97  0.77  0.58
+simulated 1, map         1.48  1.41  1.31  1.13  0.93  0.75  0.57
+simulated 2, ground      1.54  1.25  1.11  0.92  0.74  0.59  0.46
+simulated 2, map         1.21  1.13  1.05  0.89  0.73  0.58  0.45
+simulated 3, ground      1.63  1.42  1.30  1.13  0.94  0.77  0.60
+simulated 3, map         2.40  1.96  1.58  1.19  0.94  0.76  0.60
+simulated 4, ground      1.82  1.49  1.33  1.14  0.95  0.79  0.65
+simulated 4, map         1.31  1.27  1.21  1.08  0.93  0.79  0.65
+MRECRISIUM1              2.84  2.33  2.02  1.71  1.41  1.09  0.75
+OCNSPRCLRM1              1.18  1.16  1.13  1.03  0.85  0.62  0.44
+IMBRIUM1                 1.16  1.13  1.10  0.96  0.77  0.58  0.41
+FECNDITATS2              1.37  1.31  1.25  1.10  0.94  0.78  0.62
+GRUITHMARE1              1.44  1.40  1.32  1.14  0.88  0.59  0.37
+CHANGE3                  1.32  1.29  1.25  1.12  0.92  0.70  0.50
+BERESHEET1               1.39  1.33  1.24  1.05  0.84  0.64  0.48
+CHANGE501                2.02  1.91  1.77  1.40  1.00  0.64  0.39
