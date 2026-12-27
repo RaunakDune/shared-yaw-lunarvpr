@@ -1,0 +1,11 @@
+{"comment": "Apollo 12 panoramas that no study here has scored: at least six frames from one standpoint, away from the lunar module and the ALSEP. Positions are meters east and north of the lunar module, read from the camera marks of the planimetric maps by Brian McInall in the Apollo Lunar Surface Journal (10 m grid). For the ALSEP panorama the same reading differs by 3 m from the photogrammetry of Pustynski (2021).",
+"stations": {"Crescent": [-214.0, 178.7], "Head": [-207.9, -53.7], "Bench": [-229.2, -176.6], "Traverse": [-311.1, -246.2], "Sharp": [-356.1, -239.6], "Halo": [-12.8, -233.3]},
+"panoramas": [
+{"panorama": 100, "name": "Pete's First Pan at Middle Crescent Crater", "station": "Crescent", "magazine": "AS12-46", "first": 6836, "last": 6844},
+{"panorama": 101, "name": "Pete's Second Pan at Middle Crescent Crater", "station": "Crescent", "magazine": "AS12-46", "first": 6845, "last": 6852},
+{"panorama": 102, "name": "Pete's Head Crater Pan", "station": "Head", "magazine": "AS12-49", "first": 7201, "last": 7216},
+{"panorama": 103, "name": "Pete's Left-to-Right Bench Crater Partial Pan", "station": "Bench", "magazine": "AS12-49", "first": 7223, "last": 7228},
+{"panorama": 104, "name": "Pete's Sharp Traverse Pan", "station": "Traverse", "magazine": "AS12-49", "first": 7244, "last": 7262},
+{"panorama": 105, "name": "Pete's First Sharp Crater Partial Pan", "station": "Sharp", "magazine": "AS12-49", "first": 7263, "last": 7269},
+{"panorama": 106, "name": "Sharp Crater Pan 2", "station": "Sharp", "magazine": "AS12-49", "first": 7270, "last": 7275},
+{"panorama": 107, "name": "Al's Halo Crater Pan", "station": "Halo", "magazine": "AS12-49", "first": 7289, "last": 7311}]}

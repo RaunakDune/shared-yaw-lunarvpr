@@ -1,0 +1,4 @@
+setting,none_correct,n,none_bits,sun_correct,n,sun_bits,listed_sun_correct,n,listed_sun_bits
+w=.5,60,66,0.465,65,66,0.053,59,66,3.507
+w=1,60,66,0.465,65,66,0.05,62,66,3.083
+w=2,60,66,0.465,65,66,0.036,62,66,2.508

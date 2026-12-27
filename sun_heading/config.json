@@ -1,0 +1,19 @@
+{
+ "sun": {
+  "hot": 1.0,
+  "eps": 0.3,
+  "own": 0.7,
+  "w": 1.0
+ },
+ "output": {
+  "none all": 0.3772,
+  "none six": 0.671,
+  "sun all": 0.3772,
+  "sun six": 0.7975,
+  "listed all": 0.2246,
+  "listed six": 0.3561,
+  "listed_sun all": 0.189,
+  "listed_sun six": 0.3561,
+  "join all": 0.3561
+ }
+}
