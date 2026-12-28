@@ -1,0 +1,67 @@
+{
+ "view": [
+  40.13,
+  0.4843,
+  0.0827
+ ],
+ "single": [
+  42.51,
+  0.4679,
+  0.0875
+ ],
+ "inner": 0.5668,
+ "inner_single": 0.5011,
+ "output": {
+  "terrain six": {
+   "T": 0.54022
+  },
+  "descriptor six": {
+   "D": 43.8716,
+   "zero": 0.56877
+  },
+  "images six": {
+   "I": 1.11182
+  },
+  "separate six": {
+   "T": 0.4649,
+   "I": 1.05641
+  },
+  "joint six": {
+   "B": 0.51022
+  },
+  "terrain three": {
+   "T": 0.75102
+  },
+  "descriptor three": {
+   "D": 42.79341,
+   "zero": 0.56892
+  },
+  "images three": {
+   "I": 1.10345
+  },
+  "separate three": {
+   "T": 0.65695,
+   "I": 1.09115
+  },
+  "joint three": {
+   "B": 0.54282
+  },
+  "terrain single": {
+   "T": 0.51168
+  },
+  "descriptor single": {
+   "D": 43.8716,
+   "zero": 0.56877
+  },
+  "images single": {
+   "I": 1.23715
+  },
+  "separate single": {
+   "T": 0.50127,
+   "I": 1.11418
+  },
+  "joint single": {
+   "B": 0.50661
+  }
+ }
+}
