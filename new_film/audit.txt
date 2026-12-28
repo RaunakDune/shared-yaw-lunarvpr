@@ -1,0 +1,11 @@
+ok   every frame is on the list of unused film
+ok   no frame twice
+ok   right place once among the candidates
+     nearest wrong candidate 80 m from a station
+ok   station with all photographs, all matchers
+ok   single photographs and log loss agree, largest difference 0.0001
+ok   six photographs old: 0.205, other random choices 0.209
+ok   six photographs plain: 0.213, other random choices 0.215
+ok   six photographs new: 0.269, other random choices 0.276
+ok   known panoramas: 138 of 138 decisions as published, largest difference of a score 5.742
+all checks passed

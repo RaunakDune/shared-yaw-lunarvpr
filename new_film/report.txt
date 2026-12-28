@@ -1,0 +1,45 @@
+
+all missions: 47 sets at 41 stations, 859 photographs
+  one      old 0.170 plain 0.183 new 0.170  | new - old -0.000 [-0.038, +0.035] p 0.5064  | new - plain -0.013 [-0.050, +0.021] p 0.7584
+  six      old 0.205 plain 0.213 new 0.269  | new - old +0.064 [-0.030, +0.157] p 0.1012  | new - plain +0.056 [-0.003, +0.125] p 0.0457
+  all      old 0.191 (9) plain 0.234 (11) new 0.340 (16)  | new - old +0.149 [+0.000, +0.295] p 0.0463  | new - plain +0.106 [+0.000, +0.222] p 0.0614
+  bits     old 4.379 plain 4.271 new 3.839  | new - old -0.539 [-0.977, -0.109] p 0.0118  | new - plain -0.432 [-0.868, -0.037] p 0.0237
+  allbits  old 5.842 plain 5.522 new 4.676  | new - old -1.166 [-1.879, -0.448] p 0.0018  | new - plain -0.846 [-1.594, -0.162] p 0.0121
+
+Apollo 11, 12, 14: 13 sets at 12 stations, 197 photographs
+  one      old 0.202 plain 0.208 new 0.211  | new - old +0.009 [-0.086, +0.088] p 0.4306  | new - plain +0.003 [-0.089, +0.097] p 0.4766
+  six      old 0.267 plain 0.230 new 0.431  | new - old +0.164 [-0.114, +0.408] p 0.1398  | new - plain +0.201 [+0.046, +0.398] p 0.0235
+  all      old 0.231 (3) plain 0.231 (3) new 0.615 (8)  | new - old +0.385 [+0.000, +0.692] p 0.0632  | new - plain +0.385 [+0.143, +0.667] p 0.0313
+  bits     old 3.339 plain 3.259 new 2.553  | new - old -0.787 [-1.501, -0.042] p 0.0357  | new - plain -0.707 [-1.420, -0.049] p 0.0364
+  allbits  old 3.938 plain 3.665 new 2.227  | new - old -1.711 [-2.940, -0.563] p 0.0093  | new - plain -1.438 [-2.710, -0.371] p 0.0149
+
+Apollo 15 to 17: 34 sets at 29 stations, 662 photographs
+  one      old 0.158 plain 0.173 new 0.154  | new - old -0.004 [-0.043, +0.034] p 0.5735  | new - plain -0.019 [-0.058, +0.010] p 0.8539
+  six      old 0.182 plain 0.206 new 0.207  | new - old +0.026 [-0.051, +0.106] p 0.2916  | new - plain +0.001 [-0.051, +0.040] p 0.4943
+  all      old 0.176 (6) plain 0.235 (8) new 0.235 (8)  | new - old +0.059 [-0.081, +0.200] p 0.3444  | new - plain +0.000 [-0.088, +0.088] p 0.7504
+  bits     old 4.776 plain 4.658 new 4.331  | new - old -0.445 [-0.979, +0.086] p 0.0671  | new - plain -0.327 [-0.851, +0.158] p 0.1191
+  allbits  old 6.570 plain 6.232 new 5.612  | new - old -0.958 [-1.838, -0.100] p 0.0261  | new - plain -0.620 [-1.534, +0.213] p 0.0971
+
+After the test, photographs that show the sky (sky.py)
+368 of 867 photographs show the sky
+
+all missions: 35 sets at 31 stations, 346 photographs
+  one      old 0.311 plain 0.303 new 0.290  | new - old -0.021 [-0.076, +0.030] p 0.7799  | new - plain -0.013 [-0.066, +0.040] p 0.6808
+  six      old 0.486 plain 0.442 new 0.547  | new - old +0.060 [-0.088, +0.198] p 0.2127  | new - plain +0.104 [+0.009, +0.219] p 0.0339
+  all      old 0.486 (17) plain 0.457 (16) new 0.629 (22)  | new - old +0.143 [-0.057, +0.333] p 0.1357  | new - plain +0.171 [+0.028, +0.324] p 0.0347
+  bits     old 2.445 plain 2.538 new 2.074  | new - old -0.371 [-0.780, +0.030] p 0.0441  | new - plain -0.465 [-0.846, -0.107] p 0.0103
+  allbits  old 2.425 plain 2.452 new 1.849  | new - old -0.576 [-1.082, -0.092] p 0.0148  | new - plain -0.603 [-1.027, -0.194] p 0.0046
+
+Apollo 11, 12, 14: 11 sets at 10 stations, 124 photographs
+  one      old 0.218 plain 0.229 new 0.194  | new - old -0.024 [-0.127, +0.086] p 0.6432  | new - plain -0.036 [-0.147, +0.100] p 0.6952
+  six      old 0.328 plain 0.296 new 0.471  | new - old +0.143 [-0.182, +0.439] p 0.2137  | new - plain +0.175 [-0.029, +0.426] p 0.1104
+  all      old 0.273 (3) plain 0.273 (3) new 0.545 (6)  | new - old +0.273 [-0.200, +0.700] p 0.2288  | new - plain +0.273 [-0.100, +0.700] p 0.1894
+  bits     old 2.909 plain 2.698 new 2.422  | new - old -0.488 [-1.247, +0.320] p 0.1318  | new - plain -0.276 [-1.019, +0.340] p 0.2265
+  allbits  old 3.123 plain 2.764 new 2.219  | new - old -0.903 [-1.882, +0.067] p 0.0569  | new - plain -0.544 [-1.600, +0.317] p 0.1481
+
+Apollo 15 to 17: 24 sets at 21 stations, 222 photographs
+  one      old 0.354 plain 0.337 new 0.334  | new - old -0.020 [-0.080, +0.037] p 0.7404  | new - plain -0.003 [-0.057, +0.046] p 0.5924
+  six      old 0.559 plain 0.509 new 0.581  | new - old +0.022 [-0.127, +0.168] p 0.4284  | new - plain +0.072 [-0.020, +0.205] p 0.2184
+  all      old 0.583 (14) plain 0.542 (13) new 0.667 (16)  | new - old +0.083 [-0.091, +0.280] p 0.3762  | new - plain +0.125 [+0.000, +0.261] p 0.1256
+  bits     old 2.232 plain 2.465 new 1.914  | new - old -0.318 [-0.794, +0.086] p 0.1238  | new - plain -0.551 [-0.985, -0.152] p 0.0103
+  allbits  old 2.105 plain 2.309 new 1.679  | new - old -0.427 [-1.026, +0.053] p 0.0859  | new - plain -0.631 [-1.047, -0.230] p 0.0024
