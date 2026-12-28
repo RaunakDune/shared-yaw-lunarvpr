@@ -1,0 +1,13 @@
+ok   salad_ft2.pt is the frozen file
+ok   net2.pt is the frozen file
+ok   pair3.pt is the frozen file
+ok   test mare is at least 100 km from all earlier blocks (229 km)
+ok   no training or development in the polar test regions
+     nearest station of the last study at the pole 337 m
+ok   six photographs: 13 counts agree with test.csv
+ok      log loss agrees, largest difference 0.0004
+ok   three photographs: 13 counts agree with test.csv
+ok      log loss agrees, largest difference 0.0005
+ok   film: every set has its photographs from keep.json
+ok   film: images with all photographs 7
+all checks passed

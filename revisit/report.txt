@@ -1,0 +1,460 @@
+six | all | terrain | all | 132 | 92 | 69.7 | 62.1 | 76.5 | 1.32
+six | all | terrain | ground mare | 33 | 19 | 57.6 |  |  | 1.913
+six | all | terrain | ground rolling | 33 | 21 | 63.6 |  |  | 1.658
+six | all | terrain | ground polar | 66 | 52 | 78.8 |  |  | 0.855
+six | all | terrain | Sun same | 51 | 38 | 74.5 |  |  | 1.065
+six | all | terrain | Sun day | 42 | 25 | 59.5 |  |  | 1.565
+six | all | terrain | Sun any | 39 | 29 | 74.4 |  |  | 1.391
+six | all | terrain | 0 to 5 m | 37 | 25 | 67.6 |  |  | 1.405
+six | all | terrain | 5 to 10 m | 33 | 23 | 69.7 |  |  | 1.297
+six | all | terrain | 10 to 15 m | 26 | 18 | 69.2 |  |  | 1.527
+six | all | terrain | 15 to 20 m | 36 | 26 | 72.2 |  |  | 1.105
+six | all | descriptor | all | 132 | 124 | 93.9 | 90.2 | 97.7 | 0.44
+six | all | descriptor | ground mare | 33 | 30 | 90.9 |  |  | 0.844
+six | all | descriptor | ground rolling | 33 | 29 | 87.9 |  |  | 0.582
+six | all | descriptor | ground polar | 66 | 65 | 98.5 |  |  | 0.167
+six | all | descriptor | Sun same | 51 | 48 | 94.1 |  |  | 0.32
+six | all | descriptor | Sun day | 42 | 39 | 92.9 |  |  | 0.466
+six | all | descriptor | Sun any | 39 | 37 | 94.9 |  |  | 0.57
+six | all | descriptor | 0 to 5 m | 37 | 36 | 97.3 |  |  | 0.192
+six | all | descriptor | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.412
+six | all | descriptor | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.434
+six | all | descriptor | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.725
+six | half | descriptor | all | 132 | 58 | 43.9 | 35.6 | 52.3 | 2.036
+six | half | descriptor | ground mare | 33 | 13 | 39.4 |  |  | 2.534
+six | half | descriptor | ground rolling | 33 | 13 | 39.4 |  |  | 2.437
+six | half | descriptor | ground polar | 66 | 32 | 48.5 |  |  | 1.587
+six | half | descriptor | Sun same | 51 | 24 | 47.1 |  |  | 1.815
+six | half | descriptor | Sun day | 42 | 21 | 50.0 |  |  | 1.957
+six | half | descriptor | Sun any | 39 | 13 | 33.3 |  |  | 2.41
+six | half | descriptor | 0 to 5 m | 37 | 19 | 51.4 |  |  | 1.5
+six | half | descriptor | 5 to 10 m | 33 | 18 | 54.5 |  |  | 1.73
+six | half | descriptor | 10 to 15 m | 26 | 10 | 38.5 |  |  | 2.194
+six | half | descriptor | 15 to 20 m | 36 | 11 | 30.6 |  |  | 2.755
+six | gone | descriptor | all | 132 | 118 | 89.4 | 84.1 | 93.9 | 0.5
+six | gone | descriptor | ground mare | 33 | 28 | 84.8 |  |  | 0.75
+six | gone | descriptor | ground rolling | 33 | 29 | 87.9 |  |  | 0.598
+six | gone | descriptor | ground polar | 66 | 61 | 92.4 |  |  | 0.326
+six | gone | descriptor | Sun same | 51 | 46 | 90.2 |  |  | 0.461
+six | gone | descriptor | Sun day | 42 | 35 | 83.3 |  |  | 0.595
+six | gone | descriptor | Sun any | 39 | 37 | 94.9 |  |  | 0.448
+six | gone | descriptor | 0 to 5 m | 37 | 30 | 81.1 |  |  | 0.729
+six | gone | descriptor | 5 to 10 m | 33 | 31 | 93.9 |  |  | 0.522
+six | gone | descriptor | 10 to 15 m | 26 | 23 | 88.5 |  |  | 0.314
+six | gone | descriptor | 15 to 20 m | 36 | 34 | 94.4 |  |  | 0.378
+six | all | images | all | 132 | 122 | 92.4 | 87.9 | 96.2 | 0.423
+six | all | images | ground mare | 33 | 30 | 90.9 |  |  | 1.058
+six | all | images | ground rolling | 33 | 29 | 87.9 |  |  | 0.428
+six | all | images | ground polar | 66 | 63 | 95.5 |  |  | 0.103
+six | all | images | Sun same | 51 | 49 | 96.1 |  |  | 0.205
+six | all | images | Sun day | 42 | 38 | 90.5 |  |  | 0.615
+six | all | images | Sun any | 39 | 35 | 89.7 |  |  | 0.502
+six | all | images | 0 to 5 m | 37 | 35 | 94.6 |  |  | 0.116
+six | all | images | 5 to 10 m | 33 | 31 | 93.9 |  |  | 0.44
+six | all | images | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.341
+six | all | images | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.783
+six | half | images | all | 132 | 66 | 50.0 | 41.7 | 58.3 | 1.791
+six | half | images | ground mare | 33 | 14 | 42.4 |  |  | 2.59
+six | half | images | ground rolling | 33 | 15 | 45.5 |  |  | 1.887
+six | half | images | ground polar | 66 | 37 | 56.1 |  |  | 1.344
+six | half | images | Sun same | 51 | 27 | 52.9 |  |  | 1.597
+six | half | images | Sun day | 42 | 24 | 57.1 |  |  | 1.711
+six | half | images | Sun any | 39 | 15 | 38.5 |  |  | 2.132
+six | half | images | 0 to 5 m | 37 | 20 | 54.1 |  |  | 1.347
+six | half | images | 5 to 10 m | 33 | 19 | 57.6 |  |  | 1.595
+six | half | images | 10 to 15 m | 26 | 13 | 50.0 |  |  | 1.652
+six | half | images | 15 to 20 m | 36 | 14 | 38.9 |  |  | 2.529
+six | gone | images | all | 132 | 110 | 83.3 | 77.3 | 88.6 | 0.595
+six | gone | images | ground mare | 33 | 26 | 78.8 |  |  | 0.692
+six | gone | images | ground rolling | 33 | 28 | 84.8 |  |  | 0.624
+six | gone | images | ground polar | 66 | 56 | 84.8 |  |  | 0.532
+six | gone | images | Sun same | 51 | 44 | 86.3 |  |  | 0.573
+six | gone | images | Sun day | 42 | 34 | 81.0 |  |  | 0.629
+six | gone | images | Sun any | 39 | 32 | 82.1 |  |  | 0.586
+six | gone | images | 0 to 5 m | 37 | 31 | 83.8 |  |  | 0.761
+six | gone | images | 5 to 10 m | 33 | 26 | 78.8 |  |  | 0.618
+six | gone | images | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.231
+six | gone | images | 15 to 20 m | 36 | 29 | 80.6 |  |  | 0.666
+six | all | separate | all | 132 | 127 | 96.2 | 92.4 | 99.2 | 0.346
+six | all | separate | ground mare | 33 | 30 | 90.9 |  |  | 1.136
+six | all | separate | ground rolling | 33 | 32 | 97.0 |  |  | 0.193
+six | all | separate | ground polar | 66 | 65 | 98.5 |  |  | 0.027
+six | all | separate | Sun same | 51 | 50 | 98.0 |  |  | 0.084
+six | all | separate | Sun day | 42 | 40 | 95.2 |  |  | 0.639
+six | all | separate | Sun any | 39 | 37 | 94.9 |  |  | 0.372
+six | all | separate | 0 to 5 m | 37 | 37 | 100.0 |  |  | 0.011
+six | all | separate | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.417
+six | all | separate | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.212
+six | all | separate | 15 to 20 m | 36 | 34 | 94.4 |  |  | 0.72
+six | half | separate | all | 132 | 112 | 84.8 | 78.8 | 90.2 | 0.833
+six | half | separate | ground mare | 33 | 24 | 72.7 |  |  | 1.896
+six | half | separate | ground rolling | 33 | 26 | 78.8 |  |  | 0.94
+six | half | separate | ground polar | 66 | 62 | 93.9 |  |  | 0.248
+six | half | separate | Sun same | 51 | 43 | 84.3 |  |  | 0.499
+six | half | separate | Sun day | 42 | 35 | 83.3 |  |  | 1.14
+six | half | separate | Sun any | 39 | 34 | 87.2 |  |  | 0.938
+six | half | separate | 0 to 5 m | 37 | 32 | 86.5 |  |  | 0.519
+six | half | separate | 5 to 10 m | 33 | 27 | 81.8 |  |  | 0.99
+six | half | separate | 10 to 15 m | 26 | 23 | 88.5 |  |  | 0.581
+six | half | separate | 15 to 20 m | 36 | 30 | 83.3 |  |  | 1.193
+six | gone | separate | all | 132 | 121 | 91.7 | 87.1 | 95.5 | 0.371
+six | gone | separate | ground mare | 33 | 28 | 84.8 |  |  | 0.727
+six | gone | separate | ground rolling | 33 | 29 | 87.9 |  |  | 0.579
+six | gone | separate | ground polar | 66 | 64 | 97.0 |  |  | 0.089
+six | gone | separate | Sun same | 51 | 49 | 96.1 |  |  | 0.115
+six | gone | separate | Sun day | 42 | 37 | 88.1 |  |  | 0.661
+six | gone | separate | Sun any | 39 | 35 | 89.7 |  |  | 0.394
+six | gone | separate | 0 to 5 m | 37 | 33 | 89.2 |  |  | 0.412
+six | gone | separate | 5 to 10 m | 33 | 31 | 93.9 |  |  | 0.362
+six | gone | separate | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.259
+six | gone | separate | 15 to 20 m | 36 | 33 | 91.7 |  |  | 0.419
+six | all | joint | all | 132 | 126 | 95.5 | 91.7 | 98.5 | 0.307
+six | all | joint | ground mare | 33 | 30 | 90.9 |  |  | 0.91
+six | all | joint | ground rolling | 33 | 31 | 93.9 |  |  | 0.184
+six | all | joint | ground polar | 66 | 65 | 98.5 |  |  | 0.067
+six | all | joint | Sun same | 51 | 50 | 98.0 |  |  | 0.074
+six | all | joint | Sun day | 42 | 39 | 92.9 |  |  | 0.507
+six | all | joint | Sun any | 39 | 37 | 94.9 |  |  | 0.395
+six | all | joint | 0 to 5 m | 37 | 37 | 100.0 |  |  | 0.026
+six | all | joint | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.36
+six | all | joint | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.175
+six | all | joint | 15 to 20 m | 36 | 33 | 91.7 |  |  | 0.642
+six | half | joint | all | 132 | 115 | 87.1 | 81.8 | 92.4 | 0.728
+six | half | joint | ground mare | 33 | 25 | 75.8 |  |  | 1.579
+six | half | joint | ground rolling | 33 | 28 | 84.8 |  |  | 0.863
+six | half | joint | ground polar | 66 | 62 | 93.9 |  |  | 0.235
+six | half | joint | Sun same | 51 | 44 | 86.3 |  |  | 0.475
+six | half | joint | Sun day | 42 | 37 | 88.1 |  |  | 0.93
+six | half | joint | Sun any | 39 | 34 | 87.2 |  |  | 0.842
+six | half | joint | 0 to 5 m | 37 | 32 | 86.5 |  |  | 0.52
+six | half | joint | 5 to 10 m | 33 | 28 | 84.8 |  |  | 0.849
+six | half | joint | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.519
+six | half | joint | 15 to 20 m | 36 | 31 | 86.1 |  |  | 0.984
+six | gone | joint | all | 132 | 118 | 89.4 | 84.1 | 93.9 | 0.513
+six | gone | joint | ground mare | 33 | 25 | 75.8 |  |  | 1.057
+six | gone | joint | ground rolling | 33 | 29 | 87.9 |  |  | 0.682
+six | gone | joint | ground polar | 66 | 64 | 97.0 |  |  | 0.156
+six | gone | joint | Sun same | 51 | 49 | 96.1 |  |  | 0.247
+six | gone | joint | Sun day | 42 | 36 | 85.7 |  |  | 0.851
+six | gone | joint | Sun any | 39 | 33 | 84.6 |  |  | 0.496
+six | gone | joint | 0 to 5 m | 37 | 31 | 83.8 |  |  | 0.678
+six | gone | joint | 5 to 10 m | 33 | 30 | 90.9 |  |  | 0.45
+six | gone | joint | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.403
+six | gone | joint | 15 to 20 m | 36 | 33 | 91.7 |  |  | 0.479
+six | all | published | all | 132 | 83 | 62.9 | 54.5 | 70.5 | 
+six | all | published | ground mare | 33 | 23 | 69.7 |  |  | 
+six | all | published | ground rolling | 33 | 20 | 60.6 |  |  | 
+six | all | published | ground polar | 66 | 40 | 60.6 |  |  | 
+six | all | published | Sun same | 51 | 40 | 78.4 |  |  | 
+six | all | published | Sun day | 42 | 29 | 69.0 |  |  | 
+six | all | published | Sun any | 39 | 14 | 35.9 |  |  | 
+six | all | published | 0 to 5 m | 37 | 24 | 64.9 |  |  | 
+six | all | published | 5 to 10 m | 33 | 21 | 63.6 |  |  | 
+six | all | published | 10 to 15 m | 26 | 16 | 61.5 |  |  | 
+six | all | published | 15 to 20 m | 36 | 22 | 61.1 |  |  | 
+
+six | all | separate | terrain | 26.5 | 19.7 | 34.1 | 36 | 1 | -0.975 | -1.327 | -0.577
+six | all | separate | images | 3.8 | 0.0 | 7.6 | 6 | 1 | -0.078 | -0.168 | 0.016
+six | all | joint | separate | -0.8 | -2.3 | 0.0 | 0 | 1 | -0.039 | -0.145 | 0.04
+six | all | joint | terrain | 25.8 | 18.9 | 33.3 | 35 | 1 | -1.014 | -1.316 | -0.692
+six | all | joint | images | 3.0 | 0.0 | 6.8 | 5 | 1 | -0.117 | -0.215 | -0.024
+six | all | images | descriptor | -1.5 | -5.3 | 2.3 | 2 | 4 | -0.017 | -0.11 | 0.104
+six | all | images | published | 29.5 | 21.2 | 37.9 | 41 | 2 |  |  | 
+six | all | images | terrain | 22.7 | 15.2 | 31.1 | 35 | 5 | -0.897 | -1.247 | -0.519
+six | half | separate | terrain | 15.2 | 9.1 | 21.2 | 21 | 1 | -0.487 | -0.817 | -0.093
+six | half | separate | images | 34.8 | 26.5 | 43.2 | 48 | 2 | -0.958 | -1.185 | -0.741
+six | half | joint | separate | 2.3 | 0.0 | 5.3 | 3 | 0 | -0.104 | -0.215 | -0.025
+six | half | joint | terrain | 17.4 | 11.4 | 23.5 | 23 | 0 | -0.592 | -0.865 | -0.288
+six | half | joint | images | 37.1 | 28.8 | 45.5 | 50 | 1 | -1.063 | -1.298 | -0.841
+six | half | images | descriptor | 6.1 | 2.3 | 9.8 | 8 | 0 | -0.245 | -0.406 | -0.081
+six | half | images | terrain | -19.7 | -30.3 | -9.1 | 20 | 46 | 0.471 | 0.046 | 0.923
+six | gone | separate | terrain | 22.0 | 15.2 | 29.5 | 30 | 1 | -0.949 | -1.172 | -0.729
+six | gone | separate | images | 8.3 | 3.8 | 12.9 | 12 | 1 | -0.224 | -0.357 | -0.088
+six | gone | joint | separate | -2.3 | -5.3 | 0.0 | 0 | 3 | 0.141 | 0.079 | 0.216
+six | gone | joint | terrain | 19.7 | 12.9 | 26.5 | 27 | 1 | -0.808 | -1.025 | -0.594
+six | gone | joint | images | 6.1 | 1.5 | 11.4 | 11 | 3 | -0.082 | -0.242 | 0.081
+six | gone | images | descriptor | -6.1 | -12.1 | 0.0 | 5 | 13 | 0.095 | -0.051 | 0.238
+six | gone | images | terrain | 13.6 | 5.3 | 22.0 | 28 | 10 | -0.725 | -0.975 | -0.479
+
+six | terrain | all | 132 | 20.5 | 2 | 10 | 26 | 17.9 | 25.3
+six | terrain | ground mare | 33 | 30.6 | 0 | 1 | 6 |  | 
+six | terrain | ground rolling | 33 | 12.6 | 1 | 6 | 12 |  | 
+six | terrain | ground polar | 66 | 23.6 | 1 | 3 | 8 |  | 
+six | terrain | Sun same | 51 | 17.7 | 0 | 2 | 12 |  | 
+six | terrain | Sun day | 42 | 22.8 | 0 | 3 | 7 |  | 
+six | terrain | Sun any | 39 | 25.4 | 2 | 5 | 7 |  | 
+six | terrain | 0 to 5 m | 37 | 19.0 | 0 | 3 | 9 |  | 
+six | terrain | 5 to 10 m | 33 | 25.3 | 1 | 1 | 4 |  | 
+six | terrain | 10 to 15 m | 26 | 23.1 | 0 | 1 | 5 |  | 
+six | terrain | 15 to 20 m | 36 | 19.2 | 1 | 5 | 8 |  | 
+six | old camera | all | 132 | 9.3 | 19 | 37 | 70 | 7.2 | 10.8
+six | old camera | ground mare | 33 | 9.5 | 4 | 9 | 18 |  | 
+six | old camera | ground rolling | 33 | 11.1 | 5 | 7 | 14 |  | 
+six | old camera | ground polar | 66 | 7.7 | 10 | 21 | 38 |  | 
+six | old camera | Sun same | 51 | 9.9 | 4 | 13 | 26 |  | 
+six | old camera | Sun day | 42 | 9.0 | 6 | 13 | 21 |  | 
+six | old camera | Sun any | 39 | 8.5 | 9 | 11 | 23 |  | 
+six | old camera | 0 to 5 m | 37 | 1.9 | 19 | 37 | 37 |  | 
+six | old camera | 5 to 10 m | 33 | 7.0 | 0 | 0 | 33 |  | 
+six | old camera | 10 to 15 m | 26 | 12.3 | 0 | 0 | 0 |  | 
+six | old camera | 15 to 20 m | 36 | 17.5 | 0 | 0 | 0 |  | 
+six | joint | all | 132 | 20.4 | 3 | 9 | 23 | 16.9 | 24.2
+six | joint | ground mare | 33 | 30.6 | 0 | 1 | 5 |  | 
+six | joint | ground rolling | 33 | 12.3 | 1 | 6 | 12 |  | 
+six | joint | ground polar | 66 | 22.2 | 2 | 2 | 6 |  | 
+six | joint | Sun same | 51 | 16.8 | 0 | 2 | 10 |  | 
+six | joint | Sun day | 42 | 20.6 | 0 | 3 | 7 |  | 
+six | joint | Sun any | 39 | 25.5 | 3 | 4 | 6 |  | 
+six | joint | 0 to 5 m | 37 | 18.0 | 1 | 3 | 8 |  | 
+six | joint | 5 to 10 m | 33 | 26.8 | 1 | 1 | 4 |  | 
+six | joint | 10 to 15 m | 26 | 19.8 | 0 | 1 | 3 |  | 
+six | joint | 15 to 20 m | 36 | 17.9 | 1 | 4 | 8 |  | 
+
+three | all | terrain | all | 132 | 81 | 61.4 | 53.8 | 68.9 | 1.763
+three | all | terrain | ground mare | 33 | 16 | 48.5 |  |  | 2.48
+three | all | terrain | ground rolling | 33 | 18 | 54.5 |  |  | 2.083
+three | all | terrain | ground polar | 66 | 47 | 71.2 |  |  | 1.243
+three | all | terrain | Sun same | 51 | 33 | 64.7 |  |  | 1.627
+three | all | terrain | Sun day | 42 | 21 | 50.0 |  |  | 2.131
+three | all | terrain | Sun any | 39 | 27 | 69.2 |  |  | 1.544
+three | all | terrain | 0 to 5 m | 37 | 23 | 62.2 |  |  | 1.578
+three | all | terrain | 5 to 10 m | 33 | 20 | 60.6 |  |  | 1.883
+three | all | terrain | 10 to 15 m | 26 | 15 | 57.7 |  |  | 2.156
+three | all | terrain | 15 to 20 m | 36 | 23 | 63.9 |  |  | 1.558
+three | all | descriptor | all | 132 | 122 | 92.4 | 87.9 | 96.2 | 0.483
+three | all | descriptor | ground mare | 33 | 29 | 87.9 |  |  | 0.985
+three | all | descriptor | ground rolling | 33 | 28 | 84.8 |  |  | 0.597
+three | all | descriptor | ground polar | 66 | 65 | 98.5 |  |  | 0.176
+three | all | descriptor | Sun same | 51 | 47 | 92.2 |  |  | 0.308
+three | all | descriptor | Sun day | 42 | 39 | 92.9 |  |  | 0.501
+three | all | descriptor | Sun any | 39 | 36 | 92.3 |  |  | 0.694
+three | all | descriptor | 0 to 5 m | 37 | 36 | 97.3 |  |  | 0.243
+three | all | descriptor | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.397
+three | all | descriptor | 10 to 15 m | 26 | 22 | 84.6 |  |  | 0.663
+three | all | descriptor | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.681
+three | half | descriptor | all | 132 | 58 | 43.9 | 35.6 | 52.3 | 2.035
+three | half | descriptor | ground mare | 33 | 12 | 36.4 |  |  | 2.537
+three | half | descriptor | ground rolling | 33 | 13 | 39.4 |  |  | 2.227
+three | half | descriptor | ground polar | 66 | 33 | 50.0 |  |  | 1.687
+three | half | descriptor | Sun same | 51 | 25 | 49.0 |  |  | 1.76
+three | half | descriptor | Sun day | 42 | 21 | 50.0 |  |  | 1.843
+three | half | descriptor | Sun any | 39 | 12 | 30.8 |  |  | 2.6
+three | half | descriptor | 0 to 5 m | 37 | 20 | 54.1 |  |  | 1.431
+three | half | descriptor | 5 to 10 m | 33 | 17 | 51.5 |  |  | 1.768
+three | half | descriptor | 10 to 15 m | 26 | 9 | 34.6 |  |  | 2.307
+three | half | descriptor | 15 to 20 m | 36 | 12 | 33.3 |  |  | 2.703
+three | gone | descriptor | all | 132 | 109 | 82.6 | 76.5 | 88.6 | 0.639
+three | gone | descriptor | ground mare | 33 | 24 | 72.7 |  |  | 0.814
+three | gone | descriptor | ground rolling | 33 | 28 | 84.8 |  |  | 0.733
+three | gone | descriptor | ground polar | 66 | 57 | 86.4 |  |  | 0.506
+three | gone | descriptor | Sun same | 51 | 41 | 80.4 |  |  | 0.656
+three | gone | descriptor | Sun day | 42 | 34 | 81.0 |  |  | 0.725
+three | gone | descriptor | Sun any | 39 | 34 | 87.2 |  |  | 0.526
+three | gone | descriptor | 0 to 5 m | 37 | 28 | 75.7 |  |  | 0.999
+three | gone | descriptor | 5 to 10 m | 33 | 26 | 78.8 |  |  | 0.766
+three | gone | descriptor | 10 to 15 m | 26 | 23 | 88.5 |  |  | 0.367
+three | gone | descriptor | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.35
+three | all | images | all | 132 | 123 | 93.2 | 89.4 | 97.0 | 0.455
+three | all | images | ground mare | 33 | 29 | 87.9 |  |  | 0.965
+three | all | images | ground rolling | 33 | 29 | 87.9 |  |  | 0.604
+three | all | images | ground polar | 66 | 65 | 98.5 |  |  | 0.126
+three | all | images | Sun same | 51 | 48 | 94.1 |  |  | 0.267
+three | all | images | Sun day | 42 | 38 | 90.5 |  |  | 0.579
+three | all | images | Sun any | 39 | 37 | 94.9 |  |  | 0.568
+three | all | images | 0 to 5 m | 37 | 36 | 97.3 |  |  | 0.187
+three | all | images | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.404
+three | all | images | 10 to 15 m | 26 | 22 | 84.6 |  |  | 0.512
+three | all | images | 15 to 20 m | 36 | 33 | 91.7 |  |  | 0.737
+three | half | images | all | 132 | 65 | 49.2 | 40.9 | 57.6 | 1.764
+three | half | images | ground mare | 33 | 13 | 39.4 |  |  | 2.499
+three | half | images | ground rolling | 33 | 18 | 54.5 |  |  | 1.758
+three | half | images | ground polar | 66 | 34 | 51.5 |  |  | 1.399
+three | half | images | Sun same | 51 | 27 | 52.9 |  |  | 1.56
+three | half | images | Sun day | 42 | 24 | 57.1 |  |  | 1.57
+three | half | images | Sun any | 39 | 14 | 35.9 |  |  | 2.239
+three | half | images | 0 to 5 m | 37 | 21 | 56.8 |  |  | 1.258
+three | half | images | 5 to 10 m | 33 | 19 | 57.6 |  |  | 1.618
+three | half | images | 10 to 15 m | 26 | 11 | 42.3 |  |  | 1.807
+three | half | images | 15 to 20 m | 36 | 14 | 38.9 |  |  | 2.386
+three | gone | images | all | 132 | 102 | 77.3 | 70.5 | 84.1 | 0.826
+three | gone | images | ground mare | 33 | 22 | 66.7 |  |  | 0.99
+three | gone | images | ground rolling | 33 | 25 | 75.8 |  |  | 0.873
+three | gone | images | ground polar | 66 | 55 | 83.3 |  |  | 0.721
+three | gone | images | Sun same | 51 | 39 | 76.5 |  |  | 0.902
+three | gone | images | Sun day | 42 | 33 | 78.6 |  |  | 0.799
+three | gone | images | Sun any | 39 | 30 | 76.9 |  |  | 0.757
+three | gone | images | 0 to 5 m | 37 | 28 | 75.7 |  |  | 1.121
+three | gone | images | 5 to 10 m | 33 | 21 | 63.6 |  |  | 1.045
+three | gone | images | 10 to 15 m | 26 | 21 | 80.8 |  |  | 0.492
+three | gone | images | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.565
+three | all | separate | all | 132 | 126 | 95.5 | 91.7 | 98.5 | 0.359
+three | all | separate | ground mare | 33 | 30 | 90.9 |  |  | 0.955
+three | all | separate | ground rolling | 33 | 31 | 93.9 |  |  | 0.365
+three | all | separate | ground polar | 66 | 65 | 98.5 |  |  | 0.058
+three | all | separate | Sun same | 51 | 50 | 98.0 |  |  | 0.102
+three | all | separate | Sun day | 42 | 39 | 92.9 |  |  | 0.611
+three | all | separate | Sun any | 39 | 37 | 94.9 |  |  | 0.423
+three | all | separate | 0 to 5 m | 37 | 36 | 97.3 |  |  | 0.098
+three | all | separate | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.382
+three | all | separate | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.245
+three | all | separate | 15 to 20 m | 36 | 34 | 94.4 |  |  | 0.688
+three | half | separate | all | 132 | 106 | 80.3 | 74.2 | 86.4 | 1.065
+three | half | separate | ground mare | 33 | 20 | 60.6 |  |  | 2.223
+three | half | separate | ground rolling | 33 | 25 | 75.8 |  |  | 1.164
+three | half | separate | ground polar | 66 | 61 | 92.4 |  |  | 0.437
+three | half | separate | Sun same | 51 | 41 | 80.4 |  |  | 0.897
+three | half | separate | Sun day | 42 | 33 | 78.6 |  |  | 1.247
+three | half | separate | Sun any | 39 | 32 | 82.1 |  |  | 1.09
+three | half | separate | 0 to 5 m | 37 | 31 | 83.8 |  |  | 0.688
+three | half | separate | 5 to 10 m | 33 | 25 | 75.8 |  |  | 1.295
+three | half | separate | 10 to 15 m | 26 | 21 | 80.8 |  |  | 0.974
+three | half | separate | 15 to 20 m | 36 | 29 | 80.6 |  |  | 1.31
+three | gone | separate | all | 132 | 118 | 89.4 | 84.8 | 93.9 | 0.477
+three | gone | separate | ground mare | 33 | 27 | 81.8 |  |  | 0.789
+three | gone | separate | ground rolling | 33 | 27 | 81.8 |  |  | 0.794
+three | gone | separate | ground polar | 66 | 64 | 97.0 |  |  | 0.162
+three | gone | separate | Sun same | 51 | 49 | 96.1 |  |  | 0.301
+three | gone | separate | Sun day | 42 | 35 | 83.3 |  |  | 0.753
+three | gone | separate | Sun any | 39 | 34 | 87.2 |  |  | 0.408
+three | gone | separate | 0 to 5 m | 37 | 33 | 89.2 |  |  | 0.659
+three | gone | separate | 5 to 10 m | 33 | 28 | 84.8 |  |  | 0.532
+three | gone | separate | 10 to 15 m | 26 | 23 | 88.5 |  |  | 0.311
+three | gone | separate | 15 to 20 m | 36 | 34 | 94.4 |  |  | 0.359
+three | all | joint | all | 132 | 125 | 94.7 | 90.9 | 97.7 | 0.382
+three | all | joint | ground mare | 33 | 30 | 90.9 |  |  | 0.83
+three | all | joint | ground rolling | 33 | 31 | 93.9 |  |  | 0.469
+three | all | joint | ground polar | 66 | 64 | 97.0 |  |  | 0.114
+three | all | joint | Sun same | 51 | 50 | 98.0 |  |  | 0.174
+three | all | joint | Sun day | 42 | 39 | 92.9 |  |  | 0.543
+three | all | joint | Sun any | 39 | 36 | 92.3 |  |  | 0.48
+three | all | joint | 0 to 5 m | 37 | 36 | 97.3 |  |  | 0.133
+three | all | joint | 5 to 10 m | 33 | 32 | 97.0 |  |  | 0.339
+three | all | joint | 10 to 15 m | 26 | 24 | 92.3 |  |  | 0.39
+three | all | joint | 15 to 20 m | 36 | 33 | 91.7 |  |  | 0.671
+three | half | joint | all | 132 | 109 | 82.6 | 76.5 | 88.6 | 1.013
+three | half | joint | ground mare | 33 | 20 | 60.6 |  |  | 1.975
+three | half | joint | ground rolling | 33 | 27 | 81.8 |  |  | 1.136
+three | half | joint | ground polar | 66 | 62 | 93.9 |  |  | 0.471
+three | half | joint | Sun same | 51 | 43 | 84.3 |  |  | 0.872
+three | half | joint | Sun day | 42 | 33 | 78.6 |  |  | 1.136
+three | half | joint | Sun any | 39 | 33 | 84.6 |  |  | 1.066
+three | half | joint | 0 to 5 m | 37 | 31 | 83.8 |  |  | 0.748
+three | half | joint | 5 to 10 m | 33 | 26 | 78.8 |  |  | 1.189
+three | half | joint | 10 to 15 m | 26 | 22 | 84.6 |  |  | 0.89
+three | half | joint | 15 to 20 m | 36 | 30 | 83.3 |  |  | 1.213
+three | gone | joint | all | 132 | 107 | 81.1 | 75.0 | 87.1 | 0.847
+three | gone | joint | ground mare | 33 | 21 | 63.6 |  |  | 1.435
+three | gone | joint | ground rolling | 33 | 26 | 78.8 |  |  | 1.067
+three | gone | joint | ground polar | 66 | 60 | 90.9 |  |  | 0.443
+three | gone | joint | Sun same | 51 | 43 | 84.3 |  |  | 0.659
+three | gone | joint | Sun day | 42 | 32 | 76.2 |  |  | 1.187
+three | gone | joint | Sun any | 39 | 32 | 82.1 |  |  | 0.727
+three | gone | joint | 0 to 5 m | 37 | 27 | 73.0 |  |  | 1.143
+three | gone | joint | 5 to 10 m | 33 | 26 | 78.8 |  |  | 0.987
+three | gone | joint | 10 to 15 m | 26 | 22 | 84.6 |  |  | 0.594
+three | gone | joint | 15 to 20 m | 36 | 32 | 88.9 |  |  | 0.597
+three | all | published | all | 132 | 78 | 59.1 | 50.8 | 67.4 | 
+three | all | published | ground mare | 33 | 20 | 60.6 |  |  | 
+three | all | published | ground rolling | 33 | 19 | 57.6 |  |  | 
+three | all | published | ground polar | 66 | 39 | 59.1 |  |  | 
+three | all | published | Sun same | 51 | 38 | 74.5 |  |  | 
+three | all | published | Sun day | 42 | 26 | 61.9 |  |  | 
+three | all | published | Sun any | 39 | 14 | 35.9 |  |  | 
+three | all | published | 0 to 5 m | 37 | 25 | 67.6 |  |  | 
+three | all | published | 5 to 10 m | 33 | 21 | 63.6 |  |  | 
+three | all | published | 10 to 15 m | 26 | 12 | 46.2 |  |  | 
+three | all | published | 15 to 20 m | 36 | 20 | 55.6 |  |  | 
+
+three | all | separate | terrain | 34.1 | 26.5 | 42.4 | 46 | 1 | -1.404 | -1.746 | -1.034
+three | all | separate | images | 2.3 | 0.0 | 4.5 | 3 | 0 | -0.096 | -0.176 | -0.02
+three | all | joint | separate | -0.8 | -2.3 | 0.0 | 0 | 1 | 0.023 | -0.064 | 0.099
+three | all | joint | terrain | 33.3 | 25.8 | 41.7 | 46 | 2 | -1.381 | -1.696 | -1.055
+three | all | joint | images | 1.5 | -0.8 | 4.5 | 3 | 1 | -0.073 | -0.145 | -0.006
+three | all | images | descriptor | 0.8 | -1.5 | 3.0 | 2 | 1 | -0.028 | -0.111 | 0.065
+three | all | images | published | 34.1 | 25.8 | 42.4 | 47 | 2 |  |  | 
+three | all | images | terrain | 31.8 | 23.5 | 40.2 | 46 | 4 | -1.307 | -1.654 | -0.941
+three | half | separate | terrain | 18.9 | 12.1 | 25.8 | 27 | 2 | -0.697 | -0.999 | -0.354
+three | half | separate | images | 31.1 | 23.5 | 38.6 | 42 | 1 | -0.699 | -0.894 | -0.511
+three | half | joint | separate | 2.3 | 0.0 | 5.3 | 3 | 0 | -0.052 | -0.16 | 0.038
+three | half | joint | terrain | 21.2 | 14.4 | 28.8 | 30 | 2 | -0.75 | -1.018 | -0.467
+three | half | joint | images | 33.3 | 25.8 | 40.9 | 44 | 0 | -0.751 | -0.95 | -0.561
+three | half | images | descriptor | 5.3 | 2.3 | 9.1 | 7 | 0 | -0.271 | -0.405 | -0.143
+three | half | images | terrain | -12.1 | -23.5 | -0.8 | 24 | 40 | 0.001 | -0.397 | 0.426
+three | gone | separate | terrain | 28.0 | 19.7 | 36.4 | 40 | 3 | -1.286 | -1.539 | -1.041
+three | gone | separate | images | 12.1 | 7.6 | 17.4 | 16 | 0 | -0.35 | -0.484 | -0.221
+three | gone | joint | separate | -8.3 | -13.6 | -3.8 | 1 | 12 | 0.37 | 0.264 | 0.485
+three | gone | joint | terrain | 19.7 | 11.4 | 28.0 | 32 | 6 | -0.916 | -1.179 | -0.657
+three | gone | joint | images | 3.8 | -3.0 | 9.8 | 14 | 9 | 0.02 | -0.136 | 0.185
+three | gone | images | descriptor | -5.3 | -10.6 | 0.0 | 4 | 11 | 0.187 | 0.077 | 0.299
+three | gone | images | terrain | 15.9 | 6.1 | 25.8 | 36 | 15 | -0.936 | -1.245 | -0.635
+
+three | terrain | all | 132 | 28.3 | 1 | 5 | 15 | 24.7 | 31.6
+three | terrain | ground mare | 33 | 27.3 | 0 | 2 | 3 |  | 
+three | terrain | ground rolling | 33 | 25.1 | 0 | 1 | 4 |  | 
+three | terrain | ground polar | 66 | 30.6 | 1 | 2 | 8 |  | 
+three | terrain | Sun same | 51 | 23.6 | 0 | 3 | 6 |  | 
+three | terrain | Sun day | 42 | 30.4 | 0 | 0 | 5 |  | 
+three | terrain | Sun any | 39 | 30.3 | 1 | 2 | 4 |  | 
+three | terrain | 0 to 5 m | 37 | 28.7 | 0 | 0 | 4 |  | 
+three | terrain | 5 to 10 m | 33 | 28.3 | 0 | 2 | 4 |  | 
+three | terrain | 10 to 15 m | 26 | 24.1 | 0 | 1 | 3 |  | 
+three | terrain | 15 to 20 m | 36 | 29.2 | 1 | 2 | 4 |  | 
+three | old camera | all | 132 | 9.3 | 19 | 37 | 70 | 7.2 | 10.8
+three | old camera | ground mare | 33 | 9.5 | 4 | 9 | 18 |  | 
+three | old camera | ground rolling | 33 | 11.1 | 5 | 7 | 14 |  | 
+three | old camera | ground polar | 66 | 7.7 | 10 | 21 | 38 |  | 
+three | old camera | Sun same | 51 | 9.9 | 4 | 13 | 26 |  | 
+three | old camera | Sun day | 42 | 9.0 | 6 | 13 | 21 |  | 
+three | old camera | Sun any | 39 | 8.5 | 9 | 11 | 23 |  | 
+three | old camera | 0 to 5 m | 37 | 1.9 | 19 | 37 | 37 |  | 
+three | old camera | 5 to 10 m | 33 | 7.0 | 0 | 0 | 33 |  | 
+three | old camera | 10 to 15 m | 26 | 12.3 | 0 | 0 | 0 |  | 
+three | old camera | 15 to 20 m | 36 | 17.5 | 0 | 0 | 0 |  | 
+three | joint | all | 132 | 28.3 | 2 | 9 | 19 | 24.4 | 32.0
+three | joint | ground mare | 33 | 31.7 | 2 | 2 | 4 |  | 
+three | joint | ground rolling | 33 | 20.2 | 0 | 3 | 8 |  | 
+three | joint | ground polar | 66 | 29.5 | 0 | 4 | 7 |  | 
+three | joint | Sun same | 51 | 24.1 | 2 | 5 | 9 |  | 
+three | joint | Sun day | 42 | 30.8 | 0 | 0 | 4 |  | 
+three | joint | Sun any | 39 | 30.0 | 0 | 4 | 6 |  | 
+three | joint | 0 to 5 m | 37 | 28.7 | 1 | 1 | 6 |  | 
+three | joint | 5 to 10 m | 33 | 30.0 | 0 | 2 | 5 |  | 
+three | joint | 10 to 15 m | 26 | 32.7 | 0 | 1 | 3 |  | 
+three | joint | 15 to 20 m | 36 | 26.2 | 1 | 5 | 5 |  | 
+
+
+all sets: 46 sets at 40 stations, chance 0.089
+   six terrain 0.220 [0.136, 0.308] images 0.171 [0.083, 0.278] separate 0.232 [0.141, 0.336] joint 0.217 [0.129, 0.318]
+      separate less terrain +0.013 [-0.071, +0.095] images +0.061 [-0.018, +0.139] joint +0.016 [-0.018, +0.052]
+      joint less terrain -0.003 [-0.082, +0.073] images +0.045 [-0.030, +0.120] separate -0.016 [-0.052, +0.018]
+   all terrain 0.239 [0.125, 0.362] (11) images 0.152 [0.060, 0.271] (7) separate 0.152 [0.061, 0.262] (7) joint 0.196 [0.089, 0.318] (9)
+      separate less terrain -0.087 [-0.205, +0.023] images +0.000 [-0.109, +0.104] joint -0.043 [-0.113, +0.000]
+      joint less terrain -0.043 [-0.163, +0.077] images +0.043 [-0.064, +0.149] separate +0.043 [+0.000, +0.113]
+
+station has a panorama: 44 sets at 38 stations, chance 0.089
+   six terrain 0.228 [0.142, 0.318] images 0.179 [0.085, 0.290] separate 0.243 [0.149, 0.351] joint 0.226 [0.136, 0.333]
+      separate less terrain +0.015 [-0.072, +0.101] images +0.064 [-0.019, +0.144] joint +0.016 [-0.018, +0.054]
+      joint less terrain -0.001 [-0.085, +0.078] images +0.047 [-0.031, +0.124] separate -0.016 [-0.054, +0.018]
+   all terrain 0.250 [0.133, 0.378] (11) images 0.159 [0.062, 0.282] (7) separate 0.159 [0.064, 0.277] (7) joint 0.205 [0.091, 0.333] (9)
+      separate less terrain -0.091 [-0.214, +0.025] images +0.000 [-0.116, +0.109] joint -0.045 [-0.119, +0.000]
+      joint less terrain -0.045 [-0.170, +0.077] images +0.045 [-0.068, +0.156] separate +0.045 [+0.000, +0.119]
+
+station has none: 2 sets at 2 stations, chance 0.095
+   six terrain 0.048 [0.000, 0.095] images 0.000 [0.000, 0.000] separate 0.005 [0.000, 0.010] joint 0.003 [0.000, 0.005]
+      separate less terrain -0.043 [-0.085, +0.000] images +0.005 [+0.000, +0.010] joint +0.003 [+0.000, +0.005]
+      joint less terrain -0.045 [-0.090, +0.000] images +0.003 [+0.000, +0.005] separate -0.003 [-0.005, +0.000]
+   all terrain 0.000 [0.000, 0.000] (0) images 0.000 [0.000, 0.000] (0) separate 0.000 [0.000, 0.000] (0) joint 0.000 [0.000, 0.000] (0)
+      separate less terrain +0.000 [+0.000, +0.000] images +0.000 [+0.000, +0.000] joint +0.000 [+0.000, +0.000]
+      joint less terrain +0.000 [+0.000, +0.000] images +0.000 [+0.000, +0.000] separate +0.000 [+0.000, +0.000]
+done report
+
+After the test: Apollo panoramas (pans.py, pan_pub.py)
+15 19 panoramas
+16 16 panoramas
+17 25 panoramas
+all: 60 panoramas at 35 stations | terrain 50 descriptor 21 images 19 separate 37 | separate less terrain -21.7 points (-42.4 to -3.0)
+another panorama at the station: 43 panoramas at 18 stations | terrain 35 descriptor 21 images 19 separate 31 | separate less terrain -9.3 points (-34.9 to 13.3)
+Sun of the farthest one changed by more than 3 degrees: 16 panoramas at 5 stations | terrain 12 descriptor 9 images 4 separate 12 | separate less terrain 0.0 points (-57.1 to 35.7)
+no other panorama at the station: 17 panoramas at 17 stations | terrain 15 descriptor 0 images 0 separate 6 | separate less terrain -52.9 points (-76.5 to -29.4)
+43 panoramas with another one at their station, first of 12.0 stations on average: {'published': 19, 'tuned': 26} chance 3.6
+Sun changed: 16 {'published': 8, 'tuned': 9}

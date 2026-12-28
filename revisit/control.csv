@@ -1,0 +1,27 @@
+new_camera,method,old_photographs,places,correct,bits
+same height,terrain,all,132,92,1.32
+same height,descriptor,all,132,124,0.44
+same height,descriptor,half,132,58,2.036
+same height,descriptor,gone,132,118,0.5
+same height,images,all,132,122,0.423
+same height,images,half,132,66,1.791
+same height,images,gone,132,110,0.595
+same height,separate,all,132,127,0.346
+same height,separate,half,132,112,0.833
+same height,separate,gone,132,121,0.371
+same height,joint,all,132,126,0.307
+same height,joint,half,132,115,0.728
+same height,joint,gone,132,118,0.513
+own height,terrain,all,132,93,1.275
+own height,descriptor,all,132,118,0.697
+own height,descriptor,half,132,52,2.363
+own height,descriptor,gone,132,114,0.482
+own height,images,all,132,121,0.537
+own height,images,half,132,61,2.077
+own height,images,gone,132,112,0.555
+own height,separate,all,132,124,0.403
+own height,separate,half,132,109,0.973
+own height,separate,gone,132,120,0.32
+own height,joint,all,132,126,0.356
+own height,joint,half,132,110,0.847
+own height,joint,gone,132,117,0.46
