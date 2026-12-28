@@ -48,6 +48,23 @@ for m in ('none','rise','new'):
 d=np.load(D/'surveyor_scores.npz');S=rows(HERE/'surveyor.csv')
 for r in S:
     w,m=r['lander'][-1],'old' if r['method'].startswith('matcher') else 'new';q=[d[k] for k in d.files if k.startswith(f'{w}|{m}|') and not k.endswith('|0')];a=1+sum(int((z[1:]>=z[0]).sum()) for z in q);z=d[f'{w}|{m}|0'];assert (a,1+int((z[1:]>=z[0]).sum()))==(int(r['rank']),int(r['rank_of_11']));print(r['lander'],m,'rank %s of 11, %d of %d'%(r['rank_of_11'],a,1+sum(len(z)-1 for z in q)))
+OC=json.loads((ROOT/'south_pole/config.json').read_text())['output'];AB={'old, no Sun':(ROOT/'south_pole/data/replay.npz','none','mare none'),'old, Sun':(ROOT/'south_pole/data/replay.npz','self','mare self'),'new, no Sun':(D/'real_apollo.npz','none','turn none'),'new, Sun':(D/'real_apollo.npz','new','turn new'),'without missing relief, Sun':(D/'plain_real_apollo.npz','new','turn plain')};GR=(('all',lambda s,m,p:p in ('region','mission','known')),('Apollo 11, 12 and 14',lambda s,m,p:p=='region'),('Apollo 15 and 17, eight newer',lambda s,m,p:p=='mission'),('Apollo 15 to 17, 52 known',lambda s,m,p:p=='known'));A_=[]
+for w in ('all','six'):
+    got={}
+    for a,(f,m,c) in AB.items():
+        e=np.load(f);k=np.flatnonzero((e['method']==m)&(e['views']==w));got[a]={(str(e['set'][i]),int(e['mission'][i]),str(e['part'][i]),int(e['panorama'][i])):one(e['score'][i][np.isfinite(e['score'][i])],int(e['station'][i]),(OC if a.startswith('old') else O)[f'{c} {w}']) for i in k}
+        for g,q in GR:x=np.array([u[:2] for t,u in got[a].items() if q(*t[:3])]);A_.append(dict(photographs=g,views=w,method=a,n=len(x),correct=int(x[:,0].sum()),bits=round(float(x[:,1].mean()),3)))
+    for a,b in (('new, Sun','old, Sun'),('new, Sun','without missing relief, Sun'),('without missing relief, Sun','old, Sun')):
+        K=sorted(t for t in got[a] if GR[0][1](*t[:3]));assert set(got[a])==set(got[b]) and len(K)==89;h=np.array([got[a][t][0]-got[b][t][0] for t in K]);x=np.array([got[a][t][1]-got[b][t][1] for t in K]);I=rng.integers(89,size=(20000,89));print('Apollo',w,'views:',a,'against',b,'%+d, corrected %d broken %d, %+.1f points (%+.1f to %+.1f), %+.3f bits (%+.3f to %+.3f)'%(h.sum(),(h>0).sum(),(h<0).sum(),100*h.mean(),*100*np.percentile(h[I].mean(1),[2.5,97.5]),x.mean(),*np.percentile(x[I].mean(1),[2.5,97.5])))
+for r in A_:print('   ',r['photographs'],'|',r['views'],'views |',r['method'],'%d of %d, %.2f bits'%(r['correct'],r['n'],r['bits']))
+with open(HERE/'apollo.csv','w',newline='') as f:w=csv.DictWriter(f,fieldnames=list(A_[0]));w.writeheader();w.writerows(A_)
+c=np.load(D/'real_ce3.npz');e=np.load(D/'plain_real_ce3.npz');W=[]
+for l in ('full','sparse'):
+    for w in ('all','six'):
+        for d_,m,t in ((c,'none','new, no Sun'),(c,'new','new, Sun'),(e,'new','without missing relief, Sun')):
+            k=(d_['links']==l)&(d_['views']==w)&(d_['method']==m);z=[d_['score'][k&(d_['panorama']==i)&(d_['places']=='ten')][0][:11] for i in range(8)];q=[1+sum(int((s[1:21]>=s[0]).sum()) for s in d_['score'][k&(d_['panorama']==i)&(d_['places']!='ten')]) for i in range(8)];print("Chang'e 3",'all links' if l=='full' else 'sparse links',w,'views |',t,'first of eleven',sum(int(s[0]>s[1:].max()) for s in z),'ranks of 201',*q)
+            if d_ is c:r=next(r for r in rows(HERE/'real.csv') if (r['mission'],r['links'],r['views'],r['method'])==("Chang'e 3",'as measured' if l=='full' else l,w,N[m]));assert r['ranks_of_201']==' '.join(map(str,q)) and int(r['correct'])==sum(int(s[0]>s[1:].max()) for s in z)
+d=np.load(D/'plain_real_ch3.npz');t=lambda s:(lambda z:z[np.isfinite(z)])(d['score'][(d['n']==d['n'].max())&(d['places']==s)][0]);print('Chandrayaan-3 without missing relief rank %d of 11, %d of 201'%(1+int((t(0)[1:]>=t(0)[0]).sum()),1+sum(int((t(s)[1:]>=t(s)[0]).sum()) for s in range(1,11))))
 # 5 controls
 for c,what in (('swap','another map, no right candidate: how often the place with the same number wins'),('flip','candidates in reverse order')):
     f=D/f'dev_control_{c}_drive.npz'

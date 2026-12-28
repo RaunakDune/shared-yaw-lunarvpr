@@ -1,0 +1,249 @@
+bent drive none all all      matcher of the last study                     86/132  bits 1.533  Brier 0.435  above 90%: 44 of 45
+bent drive none all all      missing relief, bend up to 30 degrees         90/132  bits 1.365  Brier 0.390  above 90%: 63 of 63
+bent drive none all all      missing relief, bend up to 57 degrees         92/132  bits 1.327  Brier 0.382  above 90%: 63 of 63
+bent drive none all hollow   matcher of the last study                     34/73  bits 2.205  Brier 0.627  above 90%: 10 of 11
+bent drive none all hollow   missing relief, bend up to 30 degrees         39/73  bits 1.899  Brier 0.561  above 90%: 24 of 24
+bent drive none all hollow   missing relief, bend up to 57 degrees         40/73  bits 1.876  Brier 0.554  above 90%: 24 of 24
+bent drive none all open     matcher of the last study                     52/59  bits 0.700  Brier 0.197  above 90%: 34 of 34
+bent drive none all open     missing relief, bend up to 30 degrees         51/59  bits 0.704  Brier 0.177  above 90%: 39 of 39
+bent drive none all open     missing relief, bend up to 57 degrees         52/59  bits 0.648  Brier 0.170  above 90%: 39 of 39
+bent drive none all mare     matcher of the last study                     17/33  bits 1.980  Brier 0.547  above 90%: 9 of 10
+bent drive none all mare     missing relief, bend up to 30 degrees         19/33  bits 1.655  Brier 0.479  above 90%: 14 of 14
+bent drive none all mare     missing relief, bend up to 57 degrees         20/33  bits 1.644  Brier 0.473  above 90%: 14 of 14
+bent drive none all rolling  matcher of the last study                     21/33  bits 1.867  Brier 0.534  above 90%: 4 of 4
+bent drive none all rolling  missing relief, bend up to 30 degrees         20/33  bits 1.827  Brier 0.534  above 90%: 8 of 8
+bent drive none all rolling  missing relief, bend up to 57 degrees         21/33  bits 1.732  Brier 0.512  above 90%: 8 of 8
+bent drive none all polar    matcher of the last study                     48/66  bits 1.142  Brier 0.330  above 90%: 31 of 31
+bent drive none all polar    missing relief, bend up to 30 degrees         51/66  bits 0.988  Brier 0.273  above 90%: 41 of 41
+bent drive none all polar    missing relief, bend up to 57 degrees         51/66  bits 0.966  Brier 0.272  above 90%: 41 of 41
+drive none all all      matcher of the last study                     97/132  bits 1.354  Brier 0.392  above 90%: 47 of 48
+drive none all all      matcher of the last study, no Sun heading     80/132  bits 1.793  Brier 0.497  above 90%: 31 of 32
+drive none all all      new matcher without missing relief            91/132  bits 1.367  Brier 0.395  above 90%: 48 of 48
+drive none all all      missing relief, no Sun heading                85/132  bits 1.655  Brier 0.447  above 90%: 36 of 36
+drive none all all      missing relief, bend up to 30 degrees         97/132  bits 1.233  Brier 0.350  above 90%: 65 of 66
+drive none all all      missing relief, bend up to 57 degrees         96/132  bits 1.261  Brier 0.356  above 90%: 65 of 65
+drive none all all      missing relief, true headings                104/132  bits 0.978  Brier 0.276  above 90%: 72 of 73
+drive none all hollow   matcher of the last study                     42/73  bits 1.991  Brier 0.576  above 90%: 9 of 10
+drive none all hollow   matcher of the last study, no Sun heading     31/73  bits 2.446  Brier 0.686  above 90%: 6 of 7
+drive none all hollow   new matcher without missing relief            39/73  bits 1.977  Brier 0.579  above 90%: 10 of 10
+drive none all hollow   missing relief, no Sun heading                35/73  bits 2.266  Brier 0.613  above 90%: 9 of 9
+drive none all hollow   missing relief, bend up to 30 degrees         43/73  bits 1.834  Brier 0.531  above 90%: 23 of 24
+drive none all hollow   missing relief, bend up to 57 degrees         43/73  bits 1.863  Brier 0.532  above 90%: 23 of 23
+drive none all hollow   missing relief, true headings                 49/73  bits 1.480  Brier 0.427  above 90%: 24 of 25
+drive none all open     matcher of the last study                     55/59  bits 0.565  Brier 0.164  above 90%: 38 of 38
+drive none all open     matcher of the last study, no Sun heading     49/59  bits 0.984  Brier 0.263  above 90%: 25 of 25
+drive none all open     new matcher without missing relief            52/59  bits 0.612  Brier 0.167  above 90%: 38 of 38
+drive none all open     missing relief, no Sun heading                50/59  bits 0.898  Brier 0.241  above 90%: 27 of 27
+drive none all open     missing relief, bend up to 30 degrees         54/59  bits 0.488  Brier 0.127  above 90%: 42 of 42
+drive none all open     missing relief, bend up to 57 degrees         53/59  bits 0.515  Brier 0.139  above 90%: 42 of 42
+drive none all open     missing relief, true headings                 55/59  bits 0.356  Brier 0.089  above 90%: 48 of 48
+drive none all mare     matcher of the last study                     21/33  bits 1.691  Brier 0.472  above 90%: 12 of 13
+drive none all mare     matcher of the last study, no Sun heading     16/33  bits 2.269  Brier 0.609  above 90%: 4 of 5
+drive none all mare     new matcher without missing relief            18/33  bits 1.728  Brier 0.496  above 90%: 11 of 11
+drive none all mare     missing relief, no Sun heading                17/33  bits 2.131  Brier 0.557  above 90%: 5 of 5
+drive none all mare     missing relief, bend up to 30 degrees         22/33  bits 1.540  Brier 0.431  above 90%: 14 of 14
+drive none all mare     missing relief, bend up to 57 degrees         20/33  bits 1.621  Brier 0.449  above 90%: 14 of 14
+drive none all mare     missing relief, true headings                 25/33  bits 1.107  Brier 0.305  above 90%: 18 of 18
+drive none all rolling  matcher of the last study                     25/33  bits 1.655  Brier 0.479  above 90%: 4 of 4
+drive none all rolling  matcher of the last study, no Sun heading     15/33  bits 2.406  Brier 0.677  above 90%: 3 of 3
+drive none all rolling  new matcher without missing relief            22/33  bits 1.809  Brier 0.510  above 90%: 5 of 5
+drive none all rolling  missing relief, no Sun heading                18/33  bits 2.249  Brier 0.628  above 90%: 4 of 4
+drive none all rolling  missing relief, bend up to 30 degrees         23/33  bits 1.596  Brier 0.463  above 90%: 9 of 9
+drive none all rolling  missing relief, bend up to 57 degrees         24/33  bits 1.675  Brier 0.473  above 90%: 9 of 9
+drive none all rolling  missing relief, true headings                 23/33  bits 1.385  Brier 0.386  above 90%: 12 of 12
+drive none all polar    matcher of the last study                     51/66  bits 1.034  Brier 0.307  above 90%: 31 of 31
+drive none all polar    matcher of the last study, no Sun heading     49/66  bits 1.248  Brier 0.351  above 90%: 24 of 24
+drive none all polar    new matcher without missing relief            51/66  bits 0.965  Brier 0.286  above 90%: 32 of 32
+drive none all polar    missing relief, no Sun heading                50/66  bits 1.119  Brier 0.301  above 90%: 27 of 27
+drive none all polar    missing relief, bend up to 30 degrees         52/66  bits 0.897  Brier 0.253  above 90%: 42 of 43
+drive none all polar    missing relief, bend up to 57 degrees         52/66  bits 0.873  Brier 0.252  above 90%: 42 of 42
+drive none all polar    missing relief, true headings                 56/66  bits 0.709  Brier 0.207  above 90%: 42 of 43
+stand sparse six all      matcher of the last study                     62/66  bits 0.333  Brier 0.083  above 90%: 60 of 60
+stand sparse six all      missing relief, bend up to 57 degrees         64/66  bits 0.186  Brier 0.055  above 90%: 55 of 55
+stand sparse all all      matcher of the last study                     63/66  bits 0.123  Brier 0.041  above 90%: 60 of 60
+stand sparse all all      missing relief, bend up to 57 degrees         65/66  bits 0.260  Brier 0.078  above 90%: 50 of 50
+turn as found six all      matcher of the last study                     85/132  bits 1.561  Brier 0.422  above 90%: 50 of 50
+turn as found six all      missing relief, bend up to 57 degrees         87/132  bits 1.435  Brier 0.399  above 90%: 50 of 50
+turn as found six all      soft solver                                   63/132  bits 2.477  Brier 0.671  above 90%: 19 of 19
+turn as found six hollow   matcher of the last study                     29/73  bits 2.522  Brier 0.680  above 90%: 6 of 6
+turn as found six hollow   missing relief, bend up to 57 degrees         34/73  bits 2.235  Brier 0.626  above 90%: 7 of 7
+turn as found six hollow   soft solver                                   21/73  bits 3.111  Brier 0.821  above 90%: 2 of 2
+turn as found six open     matcher of the last study                     56/59  bits 0.372  Brier 0.103  above 90%: 44 of 44
+turn as found six open     missing relief, bend up to 57 degrees         53/59  bits 0.445  Brier 0.118  above 90%: 43 of 43
+turn as found six open     soft solver                                   42/59  bits 1.692  Brier 0.486  above 90%: 17 of 17
+turn as found six mare     matcher of the last study                     20/33  bits 1.995  Brier 0.495  above 90%: 12 of 12
+turn as found six mare     missing relief, bend up to 57 degrees         18/33  bits 1.699  Brier 0.467  above 90%: 13 of 13
+turn as found six mare     soft solver                                   10/33  bits 3.348  Brier 0.877  above 90%: 0 of 0
+turn as found six rolling  matcher of the last study                     17/33  bits 1.966  Brier 0.534  above 90%: 8 of 8
+turn as found six rolling  missing relief, bend up to 57 degrees         17/33  bits 2.055  Brier 0.551  above 90%: 7 of 7
+turn as found six rolling  soft solver                                   10/33  bits 3.327  Brier 0.866  above 90%: 0 of 0
+turn as found six polar    matcher of the last study                     48/66  bits 1.142  Brier 0.330  above 90%: 30 of 30
+turn as found six polar    missing relief, bend up to 57 degrees         52/66  bits 0.993  Brier 0.289  above 90%: 30 of 30
+turn as found six polar    soft solver                                   43/66  bits 1.615  Brier 0.471  above 90%: 19 of 19
+turn sparse six all      matcher of the last study                     83/132  bits 1.682  Brier 0.442  above 90%: 46 of 47
+turn sparse six all      matcher of the last study, no Sun heading     74/132  bits 1.977  Brier 0.521  above 90%: 30 of 31
+turn sparse six all      new matcher without missing relief            82/132  bits 1.695  Brier 0.455  above 90%: 43 of 44
+turn sparse six all      missing relief, no Sun heading                75/132  bits 1.848  Brier 0.515  above 90%: 32 of 32
+turn sparse six all      missing relief, bend up to 30 degrees         91/132  bits 1.475  Brier 0.416  above 90%: 44 of 44
+turn sparse six all      missing relief, bend up to 57 degrees         91/132  bits 1.461  Brier 0.408  above 90%: 44 of 44
+turn sparse six all      missing relief, true headings                 92/132  bits 1.355  Brier 0.367  above 90%: 55 of 55
+turn sparse six hollow   matcher of the last study                     31/73  bits 2.674  Brier 0.688  above 90%: 4 of 5
+turn sparse six hollow   matcher of the last study, no Sun heading     26/73  bits 2.847  Brier 0.749  above 90%: 2 of 3
+turn sparse six hollow   new matcher without missing relief            29/73  bits 2.708  Brier 0.721  above 90%: 4 of 5
+turn sparse six hollow   missing relief, no Sun heading                26/73  bits 2.679  Brier 0.741  above 90%: 1 of 1
+turn sparse six hollow   missing relief, bend up to 30 degrees         35/73  bits 2.345  Brier 0.661  above 90%: 4 of 4
+turn sparse six hollow   missing relief, bend up to 57 degrees         35/73  bits 2.332  Brier 0.655  above 90%: 4 of 4
+turn sparse six hollow   missing relief, true headings                 35/73  bits 2.237  Brier 0.602  above 90%: 7 of 7
+turn sparse six open     matcher of the last study                     52/59  bits 0.455  Brier 0.138  above 90%: 42 of 42
+turn sparse six open     matcher of the last study, no Sun heading     48/59  bits 0.899  Brier 0.240  above 90%: 28 of 28
+turn sparse six open     new matcher without missing relief            53/59  bits 0.441  Brier 0.126  above 90%: 39 of 39
+turn sparse six open     missing relief, no Sun heading                49/59  bits 0.820  Brier 0.235  above 90%: 31 of 31
+turn sparse six open     missing relief, bend up to 30 degrees         56/59  bits 0.400  Brier 0.111  above 90%: 40 of 40
+turn sparse six open     missing relief, bend up to 57 degrees         56/59  bits 0.384  Brier 0.104  above 90%: 40 of 40
+turn sparse six open     missing relief, true headings                 57/59  bits 0.264  Brier 0.076  above 90%: 48 of 48
+turn sparse six mare     matcher of the last study                     18/33  bits 2.245  Brier 0.564  above 90%: 13 of 14
+turn sparse six mare     matcher of the last study, no Sun heading     16/33  bits 2.434  Brier 0.622  above 90%: 5 of 6
+turn sparse six mare     new matcher without missing relief            16/33  bits 2.190  Brier 0.552  above 90%: 13 of 14
+turn sparse six mare     missing relief, no Sun heading                17/33  bits 2.283  Brier 0.612  above 90%: 5 of 5
+turn sparse six mare     missing relief, bend up to 30 degrees         19/33  bits 1.748  Brier 0.476  above 90%: 13 of 13
+turn sparse six mare     missing relief, bend up to 57 degrees         20/33  bits 1.743  Brier 0.473  above 90%: 13 of 13
+turn sparse six mare     missing relief, true headings                 19/33  bits 1.691  Brier 0.444  above 90%: 14 of 14
+turn sparse six rolling  matcher of the last study                     14/33  bits 2.306  Brier 0.603  above 90%: 6 of 6
+turn sparse six rolling  matcher of the last study, no Sun heading     12/33  bits 2.735  Brier 0.705  above 90%: 3 of 3
+turn sparse six rolling  new matcher without missing relief            16/33  bits 2.207  Brier 0.574  above 90%: 5 of 5
+turn sparse six rolling  missing relief, no Sun heading                14/33  bits 2.531  Brier 0.674  above 90%: 3 of 3
+turn sparse six rolling  missing relief, bend up to 30 degrees         18/33  bits 2.059  Brier 0.547  above 90%: 5 of 5
+turn sparse six rolling  missing relief, bend up to 57 degrees         17/33  bits 2.089  Brier 0.554  above 90%: 5 of 5
+turn sparse six rolling  missing relief, true headings                 20/33  bits 1.863  Brier 0.470  above 90%: 9 of 9
+turn sparse six polar    matcher of the last study                     51/66  bits 1.089  Brier 0.301  above 90%: 27 of 27
+turn sparse six polar    matcher of the last study, no Sun heading     46/66  bits 1.369  Brier 0.379  above 90%: 22 of 22
+turn sparse six polar    new matcher without missing relief            50/66  bits 1.191  Brier 0.347  above 90%: 25 of 25
+turn sparse six polar    missing relief, no Sun heading                44/66  bits 1.289  Brier 0.387  above 90%: 24 of 24
+turn sparse six polar    missing relief, bend up to 30 degrees         54/66  bits 1.048  Brier 0.320  above 90%: 26 of 26
+turn sparse six polar    missing relief, bend up to 57 degrees         54/66  bits 1.006  Brier 0.304  above 90%: 26 of 26
+turn sparse six polar    missing relief, true headings                 53/66  bits 0.933  Brier 0.278  above 90%: 32 of 32
+turn sparse all all      matcher of the last study                     90/132  bits 1.534  Brier 0.414  above 90%: 53 of 54
+turn sparse all all      matcher of the last study, no Sun heading     81/132  bits 1.830  Brier 0.495  above 90%: 42 of 44
+turn sparse all all      new matcher without missing relief            89/132  bits 1.562  Brier 0.428  above 90%: 47 of 47
+turn sparse all all      missing relief, no Sun heading                85/132  bits 1.730  Brier 0.485  above 90%: 38 of 38
+turn sparse all all      missing relief, bend up to 30 degrees         92/132  bits 1.420  Brier 0.399  above 90%: 51 of 51
+turn sparse all all      missing relief, bend up to 57 degrees         94/132  bits 1.428  Brier 0.401  above 90%: 50 of 50
+turn sparse all all      missing relief, true headings                 98/132  bits 1.274  Brier 0.351  above 90%: 58 of 58
+turn sparse all hollow   matcher of the last study                     35/73  bits 2.462  Brier 0.663  above 90%: 11 of 12
+turn sparse all hollow   matcher of the last study, no Sun heading     29/73  bits 2.718  Brier 0.730  above 90%: 7 of 9
+turn sparse all hollow   new matcher without missing relief            33/73  bits 2.411  Brier 0.658  above 90%: 10 of 10
+turn sparse all hollow   missing relief, no Sun heading                35/73  bits 2.467  Brier 0.692  above 90%: 5 of 5
+turn sparse all hollow   missing relief, bend up to 30 degrees         36/73  bits 2.206  Brier 0.622  above 90%: 12 of 12
+turn sparse all hollow   missing relief, bend up to 57 degrees         38/73  bits 2.215  Brier 0.624  above 90%: 11 of 11
+turn sparse all hollow   missing relief, true headings                 41/73  bits 2.049  Brier 0.564  above 90%: 14 of 14
+turn sparse all open     matcher of the last study                     55/59  bits 0.387  Brier 0.107  above 90%: 42 of 42
+turn sparse all open     matcher of the last study, no Sun heading     52/59  bits 0.731  Brier 0.203  above 90%: 35 of 35
+turn sparse all open     new matcher without missing relief            56/59  bits 0.512  Brier 0.144  above 90%: 37 of 37
+turn sparse all open     missing relief, no Sun heading                50/59  bits 0.819  Brier 0.229  above 90%: 33 of 33
+turn sparse all open     missing relief, bend up to 30 degrees         56/59  bits 0.448  Brier 0.124  above 90%: 39 of 39
+turn sparse all open     missing relief, bend up to 57 degrees         56/59  bits 0.454  Brier 0.126  above 90%: 39 of 39
+turn sparse all open     missing relief, true headings                 57/59  bits 0.314  Brier 0.087  above 90%: 44 of 44
+turn sparse all mare     matcher of the last study                     17/33  bits 2.135  Brier 0.531  above 90%: 12 of 13
+turn sparse all mare     matcher of the last study, no Sun heading     16/33  bits 2.330  Brier 0.602  above 90%: 8 of 10
+turn sparse all mare     new matcher without missing relief            17/33  bits 2.003  Brier 0.520  above 90%: 8 of 8
+turn sparse all mare     missing relief, no Sun heading                18/33  bits 2.062  Brier 0.558  above 90%: 5 of 5
+turn sparse all mare     missing relief, bend up to 30 degrees         19/33  bits 1.696  Brier 0.480  above 90%: 10 of 10
+turn sparse all mare     missing relief, bend up to 57 degrees         19/33  bits 1.735  Brier 0.486  above 90%: 10 of 10
+turn sparse all mare     missing relief, true headings                 21/33  bits 1.603  Brier 0.438  above 90%: 12 of 12
+turn sparse all rolling  matcher of the last study                     19/33  bits 2.037  Brier 0.528  above 90%: 10 of 10
+turn sparse all rolling  matcher of the last study, no Sun heading     14/33  bits 2.508  Brier 0.644  above 90%: 7 of 7
+turn sparse all rolling  new matcher without missing relief            20/33  bits 2.076  Brier 0.555  above 90%: 9 of 9
+turn sparse all rolling  missing relief, no Sun heading                19/33  bits 2.301  Brier 0.622  above 90%: 6 of 6
+turn sparse all rolling  missing relief, bend up to 30 degrees         21/33  bits 1.900  Brier 0.496  above 90%: 9 of 9
+turn sparse all rolling  missing relief, bend up to 57 degrees         21/33  bits 1.913  Brier 0.502  above 90%: 8 of 8
+turn sparse all rolling  missing relief, true headings                 22/33  bits 1.692  Brier 0.464  above 90%: 11 of 11
+turn sparse all polar    matcher of the last study                     54/66  bits 0.983  Brier 0.300  above 90%: 31 of 31
+turn sparse all polar    matcher of the last study, no Sun heading     51/66  bits 1.241  Brier 0.366  above 90%: 27 of 27
+turn sparse all polar    new matcher without missing relief            52/66  bits 1.084  Brier 0.319  above 90%: 30 of 30
+turn sparse all polar    missing relief, no Sun heading                48/66  bits 1.279  Brier 0.380  above 90%: 27 of 27
+turn sparse all polar    missing relief, bend up to 30 degrees         52/66  bits 1.043  Brier 0.310  above 90%: 32 of 32
+turn sparse all polar    missing relief, bend up to 57 degrees         54/66  bits 1.031  Brier 0.308  above 90%: 32 of 32
+turn sparse all polar    missing relief, true headings                 55/66  bits 0.900  Brier 0.251  above 90%: 35 of 35
+primary 1 ('drive', 'none', 'all'): missing relief, bend up to 57 degrees against matcher of the last study  -0.8 points [-5.3, +3.8], regions [-4.5, +3.8]  +5 -6  bits -0.093 [-0.232, +0.045], regions [-0.239, +0.046]
+primary 2 ('turn', 'sparse', 'six'): missing relief, bend up to 57 degrees against matcher of the last study  +6.1 points [+0.8, +12.1], regions [+2.3, +9.8]  +12 -4  bits -0.221 [-0.384, -0.062], regions [-0.409, -0.033]
+primary 3 ('turn', 'as found', 'six'): missing relief, bend up to 57 degrees against soft solver  +18.2 points [+10.6, +25.8], regions [+10.6, +26.5]  +29 -5  bits -1.042 [-1.283, -0.793], regions [-1.413, -0.686]
+no loss   ('stand', 'sparse', 'six'): missing relief, bend up to 57 degrees against matcher of the last study  +3.0 points [-3.0, +9.1], regions [-3.0, +7.6]  +3 -1  bits -0.148 [-0.397, +0.056], regions [-0.317, +0.016]
+          ('bent drive', 'none', 'all'): missing relief, bend up to 57 degrees against matcher of the last study  +4.5 points [-0.8, +10.6], regions [+0.0, +9.1]  +11 -5  bits -0.206 [-0.354, -0.061], regions [-0.376, -0.054]
+          ('bent drive', 'none', 'all'): missing relief, bend up to 57 degrees against missing relief, bend up to 30 degrees  +1.5 points [-1.5, +4.5], regions [-3.0, +6.8]  +4 -2  bits -0.038 [-0.081, +0.003], regions [-0.088, +0.019]
+          ('bent drive', 'none', 'all'): missing relief, bend up to 30 degrees against matcher of the last study  +3.0 points [-3.0, +9.1], regions [-3.8, +9.8]  +11 -7  bits -0.168 [-0.330, -0.005], regions [-0.347, -0.008]
+          ('drive', 'none', 'all'): missing relief, bend up to 57 degrees against new matcher without missing relief  +3.8 points [-0.8, +8.3], regions [-0.8, +9.1]  +8 -3  bits -0.106 [-0.252, +0.035], regions [-0.260, +0.054]
+          ('drive', 'none', 'all'): missing relief, bend up to 57 degrees against missing relief, bend up to 30 degrees  -0.8 points [-3.0, +1.5], regions [-3.0, +1.5]  +1 -2  bits +0.028 [-0.014, +0.066], regions [-0.023, +0.074]
+          ('drive', 'none', 'all'): missing relief, bend up to 30 degrees against matcher of the last study  +0.0 points [-5.3, +5.3], regions [-3.8, +4.5]  +7 -7  bits -0.121 [-0.269, +0.026], regions [-0.249, +0.009]
+          ('drive', 'none', 'all'): missing relief, no Sun heading against matcher of the last study, no Sun heading  +3.8 points [-2.3, +9.8], regions [-2.3, +10.6]  +12 -7  bits -0.138 [-0.304, +0.027], regions [-0.235, -0.036]
+          ('drive', 'none', 'all'): missing relief, true headings against missing relief, bend up to 57 degrees  +6.1 points [+0.0, +12.1], regions [+0.0, +12.1]  +13 -5  bits -0.283 [-0.443, -0.126], regions [-0.457, -0.111]
+          ('drive', 'none', 'all'): missing relief, bend up to 57 degrees against missing relief, no Sun heading  +8.3 points [+3.8, +13.6], regions [+3.0, +13.6]  +12 -1  bits -0.394 [-0.507, -0.284], regions [-0.543, -0.250]
+          ('stand', 'sparse', 'all'): missing relief, bend up to 57 degrees against matcher of the last study  +3.0 points [-1.5, +9.1], regions [-3.0, +7.6]  +3 -1  bits +0.138 [+0.042, +0.241], regions [+0.074, +0.211]
+          ('turn', 'as found', 'six'): missing relief, bend up to 57 degrees against matcher of the last study  +1.5 points [-3.0, +6.1], regions [-3.0, +6.1]  +6 -4  bits -0.126 [-0.284, +0.024], regions [-0.277, +0.018]
+          ('turn', 'sparse', 'six'): missing relief, bend up to 57 degrees against new matcher without missing relief  +6.8 points [+2.3, +11.4], regions [+3.0, +9.8]  +10 -1  bits -0.234 [-0.352, -0.121], regions [-0.379, -0.096]
+          ('turn', 'sparse', 'six'): missing relief, bend up to 57 degrees against missing relief, bend up to 30 degrees  +0.0 points [-3.0, +3.0], regions [-2.3, +2.3]  +2 -2  bits -0.014 [-0.052, +0.020], regions [-0.056, +0.029]
+          ('turn', 'sparse', 'six'): missing relief, bend up to 30 degrees against matcher of the last study  +6.1 points [+0.0, +12.1], regions [+1.5, +11.4]  +13 -5  bits -0.207 [-0.375, -0.044], regions [-0.392, -0.022]
+          ('turn', 'sparse', 'six'): missing relief, no Sun heading against matcher of the last study, no Sun heading  +0.8 points [-6.1, +7.6], regions [-6.1, +7.6]  +12 -11  bits -0.129 [-0.288, +0.023], regions [-0.313, +0.045]
+          ('turn', 'sparse', 'six'): missing relief, true headings against missing relief, bend up to 57 degrees  +0.8 points [-3.0, +4.5], regions [-2.3, +3.8]  +4 -3  bits -0.106 [-0.212, +0.003], regions [-0.221, -0.000]
+          ('turn', 'sparse', 'six'): missing relief, bend up to 57 degrees against missing relief, no Sun heading  +12.1 points [+5.3, +18.9], regions [+6.1, +17.4]  +21 -5  bits -0.387 [-0.539, -0.235], regions [-0.501, -0.273]
+          ('turn', 'sparse', 'all'): missing relief, bend up to 57 degrees against matcher of the last study  +3.0 points [-2.3, +8.3], regions [-3.0, +9.1]  +10 -6  bits -0.107 [-0.250, +0.029], regions [-0.268, +0.057]
+          ('turn', 'sparse', 'all'): missing relief, bend up to 57 degrees against new matcher without missing relief  +3.8 points [-2.3, +9.8], regions [-2.3, +9.8]  +11 -6  bits -0.134 [-0.226, -0.049], regions [-0.237, -0.039]
+          ('turn', 'sparse', 'all'): missing relief, bend up to 57 degrees against missing relief, bend up to 30 degrees  +1.5 points [+0.0, +3.8], regions [+0.0, +3.8]  +2 -0  bits +0.007 [-0.012, +0.026], regions [-0.017, +0.032]
+          ('turn', 'sparse', 'all'): missing relief, bend up to 30 degrees against matcher of the last study  +1.5 points [-3.8, +6.8], regions [-4.5, +6.8]  +8 -6  bits -0.114 [-0.260, +0.023], regions [-0.286, +0.060]
+          ('turn', 'sparse', 'all'): missing relief, no Sun heading against matcher of the last study, no Sun heading  +3.0 points [-2.3, +9.1], regions [-6.1, +11.4]  +11 -7  bits -0.100 [-0.260, +0.053], regions [-0.219, +0.028]
+          ('turn', 'sparse', 'all'): missing relief, true headings against missing relief, bend up to 57 degrees  +3.0 points [-2.3, +8.3], regions [-2.3, +8.3]  +9 -5  bits -0.154 [-0.249, -0.059], regions [-0.212, -0.093]
+          ('turn', 'sparse', 'all'): missing relief, bend up to 57 degrees against missing relief, no Sun heading  +6.8 points [+0.8, +12.9], regions [+2.3, +10.6]  +14 -5  bits -0.303 [-0.427, -0.176], regions [-0.376, -0.230]
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'all', 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 8, 'bits': 1.272, 'ranks_of_201': '1 2 2 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'all', 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 8, 'bits': 0.718, 'ranks_of_201': '1 2 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'all', 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 8, 'bits': 0.751, 'ranks_of_201': '1 2 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'six', 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 7, 'bits': 1.351, 'ranks_of_201': '17 2 1 2 2 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'six', 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 0.868, 'ranks_of_201': '9 1 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'as measured', 'views': 'six', 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 0.89, 'ranks_of_201': '9 1 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'all', 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 6, 'bits': 1.672, 'ranks_of_201': '1 2 7 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'all', 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 1.221, 'ranks_of_201': '19 2 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'all', 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 1.247, 'ranks_of_201': '19 2 1 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'six', 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 6, 'bits': 1.848, 'ranks_of_201': '42 2 19 2 2 1 5 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'six', 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 1.112, 'ranks_of_201': '15 1 2 1 1 1 1 1'}
+{'mission': "Chang'e 3", 'links': 'sparse', 'views': 'six', 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 8, 'bits': 1.132, 'ranks_of_201': '17 1 2 1 1 1 1 1'}
+{'mission': 'Chandrayaan-3', 'links': 'none', 'views': 'all', 'method': 'missing relief, no Sun heading', 'n': 19, 'correct': 0, 'bits': 3.732, 'confidence': 0.236, 'rank_of_11': 6, 'rank_of_201': 61, 'single_ranks_of_11': '8 2 4 8 8 6 8 8 6 9 9 3 5 1 3 8 6 8 5', 'first_with_1': 0.053, 'first_with_3': 0.115, 'first_with_6': 0.025, 'first_with_12': 0.005}
+{'mission': 'Chandrayaan-3', 'links': 'none', 'views': 'all', 'method': 'missing relief, bend up to 30 degrees', 'n': 19, 'correct': 1, 'bits': 2.261, 'confidence': 0.209, 'rank_of_11': 1, 'rank_of_201': 10, 'single_ranks_of_11': '10 9 8 1 9 6 2 8 9 9 7 9 2 1 3 9 4 8 8', 'first_with_1': 0.105, 'first_with_3': 0.2, 'first_with_6': 0.195, 'first_with_12': 0.305}
+{'mission': 'Chandrayaan-3', 'links': 'none', 'views': 'all', 'method': 'missing relief, bend up to 57 degrees', 'n': 19, 'correct': 1, 'bits': 2.244, 'confidence': 0.211, 'rank_of_11': 1, 'rank_of_201': 9, 'single_ranks_of_11': '10 9 5 2 9 8 6 11 10 10 6 7 2 1 3 7 6 9 8', 'first_with_1': 0.053, 'first_with_3': 0.165, 'first_with_6': 0.125, 'first_with_12': 0.245}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 7, 'bits': 0.871}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 0.415}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 0.417}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 6, 'bits': 1.109}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 0.426}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 0.402}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('own'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 7, 'bits': 0.546}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('own'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 0.353}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'all', 'part': np.str_('own'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 0.364}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('own'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 6, 'bits': 1.233}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('own'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 7, 'bits': 0.812}
+{'mission': 'Apollo 12, traverse 2', 'links': 'as found', 'views': 'six', 'part': np.str_('own'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 7, 'bits': 0.839}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, no Sun heading', 'n': 21, 'correct': 13, 'bits': 1.597}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, bend up to 30 degrees', 'n': 21, 'correct': 19, 'bits': 0.648}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('region'), 'method': 'missing relief, bend up to 57 degrees', 'n': 21, 'correct': 19, 'bits': 0.69}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, no Sun heading', 'n': 21, 'correct': 13, 'bits': 1.888}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, bend up to 30 degrees', 'n': 21, 'correct': 18, 'bits': 0.886}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('region'), 'method': 'missing relief, bend up to 57 degrees', 'n': 21, 'correct': 19, 'bits': 0.844}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('traverse'), 'method': 'missing relief, no Sun heading', 'n': 9, 'correct': 9, 'bits': 0.108}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('traverse'), 'method': 'missing relief, bend up to 30 degrees', 'n': 9, 'correct': 9, 'bits': 0.071}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('traverse'), 'method': 'missing relief, bend up to 57 degrees', 'n': 9, 'correct': 9, 'bits': 0.076}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('traverse'), 'method': 'missing relief, no Sun heading', 'n': 9, 'correct': 8, 'bits': 0.883}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('traverse'), 'method': 'missing relief, bend up to 30 degrees', 'n': 9, 'correct': 8, 'bits': 0.55}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('traverse'), 'method': 'missing relief, bend up to 57 degrees', 'n': 9, 'correct': 8, 'bits': 0.551}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('mission'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 6, 'bits': 0.925}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('mission'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 6, 'bits': 1.075}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'all', 'part': np.str_('mission'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 6, 'bits': 1.129}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('mission'), 'method': 'missing relief, no Sun heading', 'n': 8, 'correct': 5, 'bits': 1.331}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('mission'), 'method': 'missing relief, bend up to 30 degrees', 'n': 8, 'correct': 5, 'bits': 1.429}
+{'mission': 'Apollo 11, 12 and 14', 'links': 'as found', 'views': 'six', 'part': np.str_('mission'), 'method': 'missing relief, bend up to 57 degrees', 'n': 8, 'correct': 5, 'bits': 1.479}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'all', 'part': np.str_('known'), 'method': 'missing relief, no Sun heading', 'n': 52, 'correct': 50, 'bits': 0.234}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'all', 'part': np.str_('known'), 'method': 'missing relief, bend up to 30 degrees', 'n': 52, 'correct': 49, 'bits': 0.2}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'all', 'part': np.str_('known'), 'method': 'missing relief, bend up to 57 degrees', 'n': 52, 'correct': 49, 'bits': 0.205}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'six', 'part': np.str_('known'), 'method': 'missing relief, no Sun heading', 'n': 52, 'correct': 41, 'bits': 1.024}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'six', 'part': np.str_('known'), 'method': 'missing relief, bend up to 30 degrees', 'n': 52, 'correct': 45, 'bits': 0.678}
+{'mission': 'Apollo 15 to 17', 'links': 'as found', 'views': 'six', 'part': np.str_('known'), 'method': 'missing relief, bend up to 57 degrees', 'n': 52, 'correct': 45, 'bits': 0.697}
+{'lander': 'Surveyor 3', 'method': 'matcher of the last study, no Sun heading', 'rank_of_11': 5, 'bits': 3.429, 'probability': 0.093, 'rank': 49, 'places': 61}
+{'lander': 'Surveyor 3', 'method': 'missing relief, no Sun heading', 'rank_of_11': 2, 'bits': 3.269, 'probability': 0.104, 'rank': 27, 'places': 61}
+{'lander': 'Surveyor 7', 'method': 'matcher of the last study, no Sun heading', 'rank_of_11': 3, 'bits': 3.302, 'probability': 0.101, 'rank': 41, 'places': 201}
+{'lander': 'Surveyor 7', 'method': 'missing relief, no Sun heading', 'rank_of_11': 4, 'bits': 3.226, 'probability': 0.107, 'rank': 80, 'places': 201}

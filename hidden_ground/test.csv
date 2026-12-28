@@ -1,0 +1,167 @@
+test,links,views,part,method,n,correct,bits,brier,confidence,above_90,above_90_right
+bent drive,none,all,all,matcher of the last study,132,86,1.533,0.435,0.626,45,44
+bent drive,none,all,all,"missing relief, bend up to 30 degrees",132,90,1.365,0.39,0.703,63,63
+bent drive,none,all,all,"missing relief, bend up to 57 degrees",132,92,1.327,0.382,0.696,63,63
+bent drive,none,all,hollow,matcher of the last study,73,34,2.205,0.627,0.494,11,10
+bent drive,none,all,hollow,"missing relief, bend up to 30 degrees",73,39,1.899,0.561,0.582,24,24
+bent drive,none,all,hollow,"missing relief, bend up to 57 degrees",73,40,1.876,0.554,0.576,24,24
+bent drive,none,all,open,matcher of the last study,59,52,0.7,0.197,0.789,34,34
+bent drive,none,all,open,"missing relief, bend up to 30 degrees",59,51,0.704,0.177,0.853,39,39
+bent drive,none,all,open,"missing relief, bend up to 57 degrees",59,52,0.648,0.17,0.845,39,39
+bent drive,none,all,mare,matcher of the last study,33,17,1.98,0.547,0.603,10,9
+bent drive,none,all,mare,"missing relief, bend up to 30 degrees",33,19,1.655,0.479,0.613,14,14
+bent drive,none,all,mare,"missing relief, bend up to 57 degrees",33,20,1.644,0.473,0.608,14,14
+bent drive,none,all,rolling,matcher of the last study,33,21,1.867,0.534,0.449,4,4
+bent drive,none,all,rolling,"missing relief, bend up to 30 degrees",33,20,1.827,0.534,0.559,8,8
+bent drive,none,all,rolling,"missing relief, bend up to 57 degrees",33,21,1.732,0.512,0.548,8,8
+bent drive,none,all,polar,matcher of the last study,66,48,1.142,0.33,0.725,31,31
+bent drive,none,all,polar,"missing relief, bend up to 30 degrees",66,51,0.988,0.273,0.82,41,41
+bent drive,none,all,polar,"missing relief, bend up to 57 degrees",66,51,0.966,0.272,0.814,41,41
+drive,none,all,all,matcher of the last study,132,97,1.354,0.392,0.652,48,47
+drive,none,all,all,"matcher of the last study, no Sun heading",132,80,1.793,0.497,0.548,32,31
+drive,none,all,all,new matcher without missing relief,132,91,1.367,0.395,0.659,48,48
+drive,none,all,all,"missing relief, no Sun heading",132,85,1.655,0.447,0.609,36,36
+drive,none,all,all,"missing relief, bend up to 30 degrees",132,97,1.233,0.35,0.727,66,65
+drive,none,all,all,"missing relief, bend up to 57 degrees",132,96,1.261,0.356,0.715,65,65
+drive,none,all,all,"missing relief, true headings",132,104,0.978,0.276,0.772,73,72
+drive,none,all,hollow,matcher of the last study,73,42,1.991,0.576,0.516,10,9
+drive,none,all,hollow,"matcher of the last study, no Sun heading",73,31,2.446,0.686,0.408,7,6
+drive,none,all,hollow,new matcher without missing relief,73,39,1.977,0.579,0.529,10,10
+drive,none,all,hollow,"missing relief, no Sun heading",73,35,2.266,0.613,0.491,9,9
+drive,none,all,hollow,"missing relief, bend up to 30 degrees",73,43,1.834,0.531,0.608,24,23
+drive,none,all,hollow,"missing relief, bend up to 57 degrees",73,43,1.863,0.532,0.594,23,23
+drive,none,all,hollow,"missing relief, true headings",73,49,1.48,0.427,0.645,25,24
+drive,none,all,open,matcher of the last study,59,55,0.565,0.164,0.821,38,38
+drive,none,all,open,"matcher of the last study, no Sun heading",59,49,0.984,0.263,0.722,25,25
+drive,none,all,open,new matcher without missing relief,59,52,0.612,0.167,0.82,38,38
+drive,none,all,open,"missing relief, no Sun heading",59,50,0.898,0.241,0.755,27,27
+drive,none,all,open,"missing relief, bend up to 30 degrees",59,54,0.488,0.127,0.874,42,42
+drive,none,all,open,"missing relief, bend up to 57 degrees",59,53,0.515,0.139,0.864,42,42
+drive,none,all,open,"missing relief, true headings",59,55,0.356,0.089,0.929,48,48
+drive,none,all,mare,matcher of the last study,33,21,1.691,0.472,0.634,13,12
+drive,none,all,mare,"matcher of the last study, no Sun heading",33,16,2.269,0.609,0.502,5,4
+drive,none,all,mare,new matcher without missing relief,33,18,1.728,0.496,0.614,11,11
+drive,none,all,mare,"missing relief, no Sun heading",33,17,2.131,0.557,0.517,5,5
+drive,none,all,mare,"missing relief, bend up to 30 degrees",33,22,1.54,0.431,0.64,14,14
+drive,none,all,mare,"missing relief, bend up to 57 degrees",33,20,1.621,0.449,0.622,14,14
+drive,none,all,mare,"missing relief, true headings",33,25,1.107,0.305,0.769,18,18
+drive,none,all,rolling,matcher of the last study,33,25,1.655,0.479,0.488,4,4
+drive,none,all,rolling,"matcher of the last study, no Sun heading",33,15,2.406,0.677,0.363,3,3
+drive,none,all,rolling,new matcher without missing relief,33,22,1.809,0.51,0.485,5,5
+drive,none,all,rolling,"missing relief, no Sun heading",33,18,2.249,0.628,0.457,4,4
+drive,none,all,rolling,"missing relief, bend up to 30 degrees",33,23,1.596,0.463,0.576,9,9
+drive,none,all,rolling,"missing relief, bend up to 57 degrees",33,24,1.675,0.473,0.561,9,9
+drive,none,all,rolling,"missing relief, true headings",33,23,1.385,0.386,0.649,12,12
+drive,none,all,polar,matcher of the last study,66,51,1.034,0.307,0.743,31,31
+drive,none,all,polar,"matcher of the last study, no Sun heading",66,49,1.248,0.351,0.664,24,24
+drive,none,all,polar,new matcher without missing relief,66,51,0.965,0.286,0.769,32,32
+drive,none,all,polar,"missing relief, no Sun heading",66,50,1.119,0.301,0.731,27,27
+drive,none,all,polar,"missing relief, bend up to 30 degrees",66,52,0.897,0.253,0.847,43,42
+drive,none,all,polar,"missing relief, bend up to 57 degrees",66,52,0.873,0.252,0.838,42,42
+drive,none,all,polar,"missing relief, true headings",66,56,0.709,0.207,0.835,43,42
+stand,sparse,six,all,matcher of the last study,66,62,0.333,0.083,0.965,60,60
+stand,sparse,six,all,"missing relief, bend up to 57 degrees",66,64,0.186,0.055,0.926,55,55
+stand,sparse,all,all,matcher of the last study,66,63,0.123,0.041,0.958,60,60
+stand,sparse,all,all,"missing relief, bend up to 57 degrees",66,65,0.26,0.078,0.886,50,50
+turn,as found,six,all,matcher of the last study,132,85,1.561,0.422,0.64,50,50
+turn,as found,six,all,"missing relief, bend up to 57 degrees",132,87,1.435,0.399,0.644,50,50
+turn,as found,six,all,soft solver,132,63,2.477,0.671,0.414,19,19
+turn,as found,six,hollow,matcher of the last study,73,29,2.522,0.68,0.457,6,6
+turn,as found,six,hollow,"missing relief, bend up to 57 degrees",73,34,2.235,0.626,0.473,7,7
+turn,as found,six,hollow,soft solver,73,21,3.111,0.821,0.35,2,2
+turn,as found,six,open,matcher of the last study,59,56,0.372,0.103,0.868,44,44
+turn,as found,six,open,"missing relief, bend up to 57 degrees",59,53,0.445,0.118,0.855,43,43
+turn,as found,six,open,soft solver,59,42,1.692,0.486,0.493,17,17
+turn,as found,six,mare,matcher of the last study,33,20,1.995,0.495,0.623,12,12
+turn,as found,six,mare,"missing relief, bend up to 57 degrees",33,18,1.699,0.467,0.623,13,13
+turn,as found,six,mare,soft solver,33,10,3.348,0.877,0.289,0,0
+turn,as found,six,rolling,matcher of the last study,33,17,1.966,0.534,0.531,8,8
+turn,as found,six,rolling,"missing relief, bend up to 57 degrees",33,17,2.055,0.551,0.514,7,7
+turn,as found,six,rolling,soft solver,33,10,3.327,0.866,0.291,0,0
+turn,as found,six,polar,matcher of the last study,66,48,1.142,0.33,0.703,30,30
+turn,as found,six,polar,"missing relief, bend up to 57 degrees",66,52,0.993,0.289,0.719,30,30
+turn,as found,six,polar,soft solver,66,43,1.615,0.471,0.538,19,19
+turn,sparse,six,all,matcher of the last study,132,83,1.682,0.442,0.632,47,46
+turn,sparse,six,all,"matcher of the last study, no Sun heading",132,74,1.977,0.521,0.526,31,30
+turn,sparse,six,all,new matcher without missing relief,132,82,1.695,0.455,0.63,44,43
+turn,sparse,six,all,"missing relief, no Sun heading",132,75,1.848,0.515,0.528,32,32
+turn,sparse,six,all,"missing relief, bend up to 30 degrees",132,91,1.475,0.416,0.622,44,44
+turn,sparse,six,all,"missing relief, bend up to 57 degrees",132,91,1.461,0.408,0.616,44,44
+turn,sparse,six,all,"missing relief, true headings",132,92,1.355,0.367,0.671,55,55
+turn,sparse,six,hollow,matcher of the last study,73,31,2.674,0.688,0.466,5,4
+turn,sparse,six,hollow,"matcher of the last study, no Sun heading",73,26,2.847,0.749,0.358,3,2
+turn,sparse,six,hollow,new matcher without missing relief,73,29,2.708,0.721,0.464,5,4
+turn,sparse,six,hollow,"missing relief, no Sun heading",73,26,2.679,0.741,0.355,1,1
+turn,sparse,six,hollow,"missing relief, bend up to 30 degrees",73,35,2.345,0.661,0.439,4,4
+turn,sparse,six,hollow,"missing relief, bend up to 57 degrees",73,35,2.332,0.655,0.431,4,4
+turn,sparse,six,hollow,"missing relief, true headings",73,35,2.237,0.602,0.493,7,7
+turn,sparse,six,open,matcher of the last study,59,52,0.455,0.138,0.837,42,42
+turn,sparse,six,open,"matcher of the last study, no Sun heading",59,48,0.899,0.24,0.734,28,28
+turn,sparse,six,open,new matcher without missing relief,59,53,0.441,0.126,0.835,39,39
+turn,sparse,six,open,"missing relief, no Sun heading",59,49,0.82,0.235,0.741,31,31
+turn,sparse,six,open,"missing relief, bend up to 30 degrees",59,56,0.4,0.111,0.849,40,40
+turn,sparse,six,open,"missing relief, bend up to 57 degrees",59,56,0.384,0.104,0.845,40,40
+turn,sparse,six,open,"missing relief, true headings",59,57,0.264,0.076,0.892,48,48
+turn,sparse,six,mare,matcher of the last study,33,18,2.245,0.564,0.611,14,13
+turn,sparse,six,mare,"matcher of the last study, no Sun heading",33,16,2.434,0.622,0.485,6,5
+turn,sparse,six,mare,new matcher without missing relief,33,16,2.19,0.552,0.589,14,13
+turn,sparse,six,mare,"missing relief, no Sun heading",33,17,2.283,0.612,0.462,5,5
+turn,sparse,six,mare,"missing relief, bend up to 30 degrees",33,19,1.748,0.476,0.586,13,13
+turn,sparse,six,mare,"missing relief, bend up to 57 degrees",33,20,1.743,0.473,0.58,13,13
+turn,sparse,six,mare,"missing relief, true headings",33,19,1.691,0.444,0.638,14,14
+turn,sparse,six,rolling,matcher of the last study,33,14,2.306,0.603,0.475,6,6
+turn,sparse,six,rolling,"matcher of the last study, no Sun heading",33,12,2.735,0.705,0.372,3,3
+turn,sparse,six,rolling,new matcher without missing relief,33,16,2.207,0.574,0.501,5,5
+turn,sparse,six,rolling,"missing relief, no Sun heading",33,14,2.531,0.674,0.358,3,3
+turn,sparse,six,rolling,"missing relief, bend up to 30 degrees",33,18,2.059,0.547,0.501,5,5
+turn,sparse,six,rolling,"missing relief, bend up to 57 degrees",33,17,2.089,0.554,0.49,5,5
+turn,sparse,six,rolling,"missing relief, true headings",33,20,1.863,0.47,0.559,9,9
+turn,sparse,six,polar,matcher of the last study,66,51,1.089,0.301,0.72,27,27
+turn,sparse,six,polar,"matcher of the last study, no Sun heading",66,46,1.369,0.379,0.623,22,22
+turn,sparse,six,polar,new matcher without missing relief,66,50,1.191,0.347,0.715,25,25
+turn,sparse,six,polar,"missing relief, no Sun heading",66,44,1.289,0.387,0.646,24,24
+turn,sparse,six,polar,"missing relief, bend up to 30 degrees",66,54,1.048,0.32,0.701,26,26
+turn,sparse,six,polar,"missing relief, bend up to 57 degrees",66,54,1.006,0.304,0.698,26,26
+turn,sparse,six,polar,"missing relief, true headings",66,53,0.933,0.278,0.744,32,32
+turn,sparse,all,all,matcher of the last study,132,90,1.534,0.414,0.644,54,53
+turn,sparse,all,all,"matcher of the last study, no Sun heading",132,81,1.83,0.495,0.546,44,42
+turn,sparse,all,all,new matcher without missing relief,132,89,1.562,0.428,0.588,47,47
+turn,sparse,all,all,"missing relief, no Sun heading",132,85,1.73,0.485,0.527,38,38
+turn,sparse,all,all,"missing relief, bend up to 30 degrees",132,92,1.42,0.399,0.622,51,51
+turn,sparse,all,all,"missing relief, bend up to 57 degrees",132,94,1.428,0.401,0.615,50,50
+turn,sparse,all,all,"missing relief, true headings",132,98,1.274,0.351,0.687,58,58
+turn,sparse,all,hollow,matcher of the last study,73,35,2.462,0.663,0.475,12,11
+turn,sparse,all,hollow,"matcher of the last study, no Sun heading",73,29,2.718,0.73,0.375,9,7
+turn,sparse,all,hollow,new matcher without missing relief,73,33,2.411,0.658,0.42,10,10
+turn,sparse,all,hollow,"missing relief, no Sun heading",73,35,2.467,0.692,0.365,5,5
+turn,sparse,all,hollow,"missing relief, bend up to 30 degrees",73,36,2.206,0.622,0.455,12,12
+turn,sparse,all,hollow,"missing relief, bend up to 57 degrees",73,38,2.215,0.624,0.446,11,11
+turn,sparse,all,hollow,"missing relief, true headings",73,41,2.049,0.564,0.527,14,14
+turn,sparse,all,open,matcher of the last study,59,55,0.387,0.107,0.854,42,42
+turn,sparse,all,open,"matcher of the last study, no Sun heading",59,52,0.731,0.203,0.756,35,35
+turn,sparse,all,open,new matcher without missing relief,59,56,0.512,0.144,0.797,37,37
+turn,sparse,all,open,"missing relief, no Sun heading",59,50,0.819,0.229,0.727,33,33
+turn,sparse,all,open,"missing relief, bend up to 30 degrees",59,56,0.448,0.124,0.828,39,39
+turn,sparse,all,open,"missing relief, bend up to 57 degrees",59,56,0.454,0.126,0.824,39,39
+turn,sparse,all,open,"missing relief, true headings",59,57,0.314,0.087,0.885,44,44
+turn,sparse,all,mare,matcher of the last study,33,17,2.135,0.531,0.607,13,12
+turn,sparse,all,mare,"matcher of the last study, no Sun heading",33,16,2.33,0.602,0.515,10,8
+turn,sparse,all,mare,new matcher without missing relief,33,17,2.003,0.52,0.542,8,8
+turn,sparse,all,mare,"missing relief, no Sun heading",33,18,2.062,0.558,0.456,5,5
+turn,sparse,all,mare,"missing relief, bend up to 30 degrees",33,19,1.696,0.48,0.579,10,10
+turn,sparse,all,mare,"missing relief, bend up to 57 degrees",33,19,1.735,0.486,0.573,10,10
+turn,sparse,all,mare,"missing relief, true headings",33,21,1.603,0.438,0.633,12,12
+turn,sparse,all,rolling,matcher of the last study,33,19,2.037,0.528,0.526,10,10
+turn,sparse,all,rolling,"matcher of the last study, no Sun heading",33,14,2.508,0.644,0.42,7,7
+turn,sparse,all,rolling,new matcher without missing relief,33,20,2.076,0.555,0.484,9,9
+turn,sparse,all,rolling,"missing relief, no Sun heading",33,19,2.301,0.622,0.404,6,6
+turn,sparse,all,rolling,"missing relief, bend up to 30 degrees",33,21,1.9,0.496,0.497,9,9
+turn,sparse,all,rolling,"missing relief, bend up to 57 degrees",33,21,1.913,0.502,0.489,8,8
+turn,sparse,all,rolling,"missing relief, true headings",33,22,1.692,0.464,0.58,11,11
+turn,sparse,all,polar,matcher of the last study,66,54,0.983,0.3,0.722,31,31
+turn,sparse,all,polar,"matcher of the last study, no Sun heading",66,51,1.241,0.366,0.624,27,27
+turn,sparse,all,polar,new matcher without missing relief,66,52,1.084,0.319,0.664,30,30
+turn,sparse,all,polar,"missing relief, no Sun heading",66,48,1.279,0.38,0.623,27,27
+turn,sparse,all,polar,"missing relief, bend up to 30 degrees",66,52,1.043,0.31,0.705,32,32
+turn,sparse,all,polar,"missing relief, bend up to 57 degrees",66,54,1.031,0.308,0.699,32,32
+turn,sparse,all,polar,"missing relief, true headings",66,55,0.9,0.251,0.767,35,35

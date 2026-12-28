@@ -1,0 +1,87 @@
+frozen files unchanged 46
+nearest flat test place to any earlier place 139 km
+polar test regions [1, 2, 4, 7, 10, 11] others [0, 3, 5, 6, 8, 12] nearest test station to one of another split 27.1 km
+output multipliers within 0.003 bits of the optimum
+decisions recomputed 3828 ties 0
+drive none all new against old 96 and 97 of 132, corrected 5 broken 6, exact sign test p 1, -0.8 points (-5.3 to +3.8), -0.093 bits (-0.228 to +0.045)
+turn sparse six new against old 91 and 83 of 132, corrected 12 broken 4, exact sign test p 0.077, +6.1 points (+0.8 to +12.1), -0.221 bits (-0.387 to -0.065)
+turn as found six new against soft 87 and 63 of 132, corrected 29 broken 5, exact sign test p 3.9e-05, +18.2 points (+10.6 to +25.8), -1.042 bits (-1.283 to -0.793)
+stand sparse six new against old 64 and 62 of 66, corrected 3 broken 1, exact sign test p 0.62, +3.0 points (-1.5 to +9.1), -0.148 bits (-0.401 to +0.052)
+drive none all new against plain 96 and 91 of 132, corrected 8 broken 3, exact sign test p 0.23, +3.8 points (-0.8 to +8.3), -0.106 bits (-0.255 to +0.035)
+turn sparse six new against plain 91 and 82 of 132, corrected 10 broken 1, exact sign test p 0.012, +6.8 points (+2.3 to +11.4), -0.234 bits (-0.354 to -0.120)
+bent drive none all new against old 92 and 86 of 132, corrected 11 broken 5, exact sign test p 0.21, +4.5 points (-0.8 to +10.6), -0.206 bits (-0.357 to -0.061)
+bent drive none all new against rise 92 and 90 of 132, corrected 4 broken 2, exact sign test p 0.69, +1.5 points (-1.5 to +4.5), -0.038 bits (-0.081 to +0.003)
+drives matcher of the last study above 90% confidence: 47 right of 48
+drives missing relief, bend up to 57 degrees above 90% confidence: 65 right of 65
+Chandrayaan-3 none rank 6 of 11, 61 of 201
+Chandrayaan-3 rise rank 1 of 11, 10 of 201
+Chandrayaan-3 new rank 1 of 11, 9 of 201
+Surveyor 3 old rank 5 of 11, 49 of 61
+Surveyor 3 new rank 2 of 11, 27 of 61
+Surveyor 7 old rank 3 of 11, 41 of 201
+Surveyor 7 new rank 4 of 11, 80 of 201
+Apollo all views: new, Sun against old, Sun +6, corrected 9 broken 3, +6.7 points (+0.0 to +14.6), -0.289 bits (-0.575 to -0.044)
+Apollo all views: new, Sun against without missing relief, Sun +4, corrected 6 broken 2, +4.5 points (-1.1 to +11.2), -0.246 bits (-0.399 to -0.106)
+Apollo all views: without missing relief, Sun against old, Sun +2, corrected 3 broken 1, +2.2 points (-2.2 to +6.7), -0.043 bits (-0.236 to +0.119)
+Apollo six views: new, Sun against old, Sun +13, corrected 18 broken 5, +14.6 points (+4.5 to +24.7), -0.912 bits (-1.385 to -0.482)
+Apollo six views: new, Sun against without missing relief, Sun +13, corrected 14 broken 1, +14.6 points (+6.7 to +22.5), -0.548 bits (-0.822 to -0.298)
+Apollo six views: without missing relief, Sun against old, Sun +0, corrected 6 broken 6, +0.0 points (-7.9 to +7.9), -0.364 bits (-0.723 to -0.066)
+    all | all views | old, no Sun 72 of 89, 1.38 bits
+    Apollo 11, 12 and 14 | all views | old, no Sun 18 of 29, 3.06 bits
+    Apollo 15 and 17, eight newer | all views | old, no Sun 6 of 8, 1.55 bits
+    Apollo 15 to 17, 52 known | all views | old, no Sun 48 of 52, 0.41 bits
+    all | all views | old, Sun 75 of 89, 0.71 bits
+    Apollo 11, 12 and 14 | all views | old, Sun 19 of 29, 1.58 bits
+    Apollo 15 and 17, eight newer | all views | old, Sun 7 of 8, 0.80 bits
+    Apollo 15 to 17, 52 known | all views | old, Sun 49 of 52, 0.21 bits
+    all | all views | new, no Sun 76 of 89, 0.68 bits
+    Apollo 11, 12 and 14 | all views | new, no Sun 20 of 29, 1.40 bits
+    Apollo 15 and 17, eight newer | all views | new, no Sun 6 of 8, 0.93 bits
+    Apollo 15 to 17, 52 known | all views | new, no Sun 50 of 52, 0.23 bits
+    all | all views | new, Sun 81 of 89, 0.42 bits
+    Apollo 11, 12 and 14 | all views | new, Sun 26 of 29, 0.61 bits
+    Apollo 15 and 17, eight newer | all views | new, Sun 6 of 8, 1.13 bits
+    Apollo 15 to 17, 52 known | all views | new, Sun 49 of 52, 0.20 bits
+    all | all views | without missing relief, Sun 77 of 89, 0.67 bits
+    Apollo 11, 12 and 14 | all views | without missing relief, Sun 21 of 29, 1.30 bits
+    Apollo 15 and 17, eight newer | all views | without missing relief, Sun 6 of 8, 0.92 bits
+    Apollo 15 to 17, 52 known | all views | without missing relief, Sun 50 of 52, 0.28 bits
+    all | six views | old, no Sun 61 of 89, 2.10 bits
+    Apollo 11, 12 and 14 | six views | old, no Sun 14 of 29, 3.25 bits
+    Apollo 15 and 17, eight newer | six views | old, no Sun 7 of 8, 1.57 bits
+    Apollo 15 to 17, 52 known | six views | old, no Sun 40 of 52, 1.55 bits
+    all | six views | old, Sun 63 of 89, 1.69 bits
+    Apollo 11, 12 and 14 | six views | old, Sun 14 of 29, 2.79 bits
+    Apollo 15 and 17, eight newer | six views | old, Sun 6 of 8, 1.24 bits
+    Apollo 15 to 17, 52 known | six views | old, Sun 43 of 52, 1.14 bits
+    all | six views | new, no Sun 65 of 89, 1.26 bits
+    Apollo 11, 12 and 14 | six views | new, no Sun 19 of 29, 1.67 bits
+    Apollo 15 and 17, eight newer | six views | new, no Sun 5 of 8, 1.33 bits
+    Apollo 15 to 17, 52 known | six views | new, no Sun 41 of 52, 1.02 bits
+    all | six views | new, Sun 76 of 89, 0.78 bits
+    Apollo 11, 12 and 14 | six views | new, Sun 26 of 29, 0.72 bits
+    Apollo 15 and 17, eight newer | six views | new, Sun 5 of 8, 1.48 bits
+    Apollo 15 to 17, 52 known | six views | new, Sun 45 of 52, 0.70 bits
+    all | six views | without missing relief, Sun 63 of 89, 1.32 bits
+    Apollo 11, 12 and 14 | six views | without missing relief, Sun 14 of 29, 2.19 bits
+    Apollo 15 and 17, eight newer | six views | without missing relief, Sun 5 of 8, 1.44 bits
+    Apollo 15 to 17, 52 known | six views | without missing relief, Sun 44 of 52, 0.82 bits
+Chang'e 3 all links all views | new, no Sun first of eleven 8 ranks of 201 1 2 2 1 1 1 1 1
+Chang'e 3 all links all views | new, Sun first of eleven 8 ranks of 201 1 2 1 1 1 1 1 1
+Chang'e 3 all links all views | without missing relief, Sun first of eleven 7 ranks of 201 1 1 5 1 1 1 1 1
+Chang'e 3 all links six views | new, no Sun first of eleven 7 ranks of 201 17 2 1 2 2 1 1 1
+Chang'e 3 all links six views | new, Sun first of eleven 7 ranks of 201 9 1 1 1 1 1 1 1
+Chang'e 3 all links six views | without missing relief, Sun first of eleven 7 ranks of 201 14 1 1 1 1 1 1 1
+Chang'e 3 sparse links all views | new, no Sun first of eleven 6 ranks of 201 1 2 7 1 1 1 1 1
+Chang'e 3 sparse links all views | new, Sun first of eleven 7 ranks of 201 19 2 1 1 1 1 1 1
+Chang'e 3 sparse links all views | without missing relief, Sun first of eleven 6 ranks of 201 29 1 2 1 1 1 1 1
+Chang'e 3 sparse links six views | new, no Sun first of eleven 6 ranks of 201 42 2 19 2 2 1 5 1
+Chang'e 3 sparse links six views | new, Sun first of eleven 8 ranks of 201 17 1 2 1 1 1 1 1
+Chang'e 3 sparse links six views | without missing relief, Sun first of eleven 7 ranks of 201 43 1 2 1 1 1 4 1
+Chandrayaan-3 without missing relief rank 4 of 11, 7 of 201
+another map, no right candidate: how often the place with the same number wins old 5 of 33
+another map, no right candidate: how often the place with the same number wins new 7 of 33
+candidates in reverse order old 26 of 33
+   largest difference from the test scores 0 same choices 33 of 33
+candidates in reverse order new 25 of 33
+   largest difference from the test scores 0.784 same choices 33 of 33
