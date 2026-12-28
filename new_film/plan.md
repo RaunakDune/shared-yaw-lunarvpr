@@ -44,3 +44,7 @@ Before the new film is scored, [film.py](film.py) ran on 37 known panoramas from
 4. Apollo 11, 12 and 14 apart from Apollo 15 to 17. The gain on known film came mostly from the first three.
 
 The gain counts as confirmed if both intervals of the primary outcome lie above zero. If only one does, the text will say which. Every result is reported whatever its sign. Nothing is changed after the first score.
+
+## Change after the freeze
+
+The first run stopped at a photograph in which the older matcher finds no skyline within its own limits. The program now gives that matcher no evidence for such a photograph, as in the simulated tests. No score had been read. The run was repeated from the start.

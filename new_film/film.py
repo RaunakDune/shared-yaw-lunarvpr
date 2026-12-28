@@ -22,8 +22,9 @@ class Ground:
                 g=np.array(c)[None]+P;h,d=s.U.skyline(g,eye=1.55,rad=A_.RA);a=AZ.to(dev).float();x=torch.as_tensor(g[:,:1],dtype=torch.float32,device=dev)+d*torch.sin(a);y=torch.as_tensor(g[:,1:],dtype=torch.float32,device=dev)+d*torch.cos(a);r=(s.U.n-1)/2;k=A_.bilinear(s.K,r-y/s.U.st,r+x/s.U.st)*((x.abs()<s.U.half)&(y.abs()<s.U.half));s.E[c]=(h,torch.where(k>.5,d,d*QO['s1']/A_.COARSE))
         h,d=(torch.cat([s.E[c][i] for c in map(tuple,C.tolist())]) for i in (0,1));return B,[(h,1/(QO['s0']**2+torch.rad2deg(QO['s1']/d)**2),torch.full_like(h,.5))]
 def old(E,o,z,v,g,R,az,n):
-    y,m,vis,ax=stitch(o['edge'],o.get('f',600.),R,g,QO);G=first(E,y[v],m[v],m[v],g[v],QO)
-    if not G:return None
+    y,m,vis,ax=stitch(o['edge'],o.get('f',600.),R,g,QO)
+    if not m[v].any():return torch.zeros(n,device=dev)          # no skyline by the limits of this matcher: no evidence
+    G=first(E,y[v],m[v],m[v],g[v],QO)
     b,w=H.pol.bends(H.pol.S);return H.pm.second(G,E,n,QO,sunlight(torch.as_tensor(z[v],dtype=torch.float32,device=dev),ax[v],g[v],az,H.pol.S,b),w)[0]
 def weights():return bends(dict(H.pol.S,**SN,**H.SX))[1]
 def total(T,which):
