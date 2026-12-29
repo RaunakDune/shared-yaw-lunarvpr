@@ -1,0 +1,973 @@
+new,photographs,old_photographs,group,method,cases,correct,percent,low,high,bits
+documents,one,all,all,terrain,132,26.2,19.8,17.4,22.3,3.105
+documents,one,all,all,"terrain, sky rule",132,22.2,16.8,14.5,19.1,3.044
+documents,one,all,all,earlier images,132,46.6,35.3,31.8,38.9,6.744
+documents,one,all,all,earlier pipeline,132,49.6,37.6,34.1,41.0,5.907
+documents,one,all,all,new images,132,61.8,46.8,43.0,50.7,2.246
+documents,one,all,all,Galatea2,132,64.9,49.1,45.6,52.8,2.122
+documents,one,all,ground mare,terrain,33,6.1,18.3,,,3.122
+documents,one,all,ground mare,"terrain, sky rule",33,4.8,14.6,,,3.14
+documents,one,all,ground mare,earlier images,33,11.8,35.8,,,6.189
+documents,one,all,ground mare,earlier pipeline,33,12.9,39.2,,,5.471
+documents,one,all,ground mare,new images,33,16.0,48.6,,,2.054
+documents,one,all,ground mare,Galatea2,33,17.1,51.8,,,1.918
+documents,one,all,ground rolling,terrain,33,5.8,17.4,,,3.117
+documents,one,all,ground rolling,"terrain, sky rule",33,5.4,16.4,,,3.064
+documents,one,all,ground rolling,earlier images,33,10.9,33.1,,,7.48
+documents,one,all,ground rolling,earlier pipeline,33,11.2,33.9,,,6.727
+documents,one,all,ground rolling,new images,33,14.4,43.8,,,2.3
+documents,one,all,ground rolling,Galatea2,33,14.9,45.1,,,2.235
+documents,one,all,ground polar,terrain,66,14.4,21.8,,,3.091
+documents,one,all,ground polar,"terrain, sky rule",66,12.0,18.1,,,2.986
+documents,one,all,ground polar,earlier images,66,23.9,36.2,,,6.654
+documents,one,all,ground polar,earlier pipeline,66,25.5,38.6,,,5.714
+documents,one,all,ground polar,new images,66,31.3,47.4,,,2.315
+documents,one,all,ground polar,Galatea2,66,32.9,49.8,,,2.167
+documents,one,all,Sun same,terrain,44,10.4,23.8,,,3.037
+documents,one,all,Sun same,"terrain, sky rule",44,9.1,20.7,,,2.967
+documents,one,all,Sun same,earlier images,44,18.3,41.7,,,6.059
+documents,one,all,Sun same,earlier pipeline,44,19.5,44.3,,,5.369
+documents,one,all,Sun same,new images,44,22.9,52.1,,,1.916
+documents,one,all,Sun same,Galatea2,44,24.0,54.5,,,1.756
+documents,one,all,Sun day,terrain,45,8.9,19.7,,,3.146
+documents,one,all,Sun day,"terrain, sky rule",45,7.4,16.4,,,3.028
+documents,one,all,Sun day,earlier images,45,16.3,36.2,,,6.644
+documents,one,all,Sun day,earlier pipeline,45,17.2,38.2,,,5.822
+documents,one,all,Sun day,new images,45,21.5,47.7,,,2.274
+documents,one,all,Sun day,Galatea2,45,22.4,49.7,,,2.181
+documents,one,all,Sun any,terrain,43,6.9,16.0,,,3.132
+documents,one,all,Sun any,"terrain, sky rule",43,5.6,13.1,,,3.14
+documents,one,all,Sun any,earlier images,43,12.0,27.8,,,7.551
+documents,one,all,Sun any,earlier pipeline,43,12.9,30.0,,,6.546
+documents,one,all,Sun any,new images,43,17.4,40.3,,,2.554
+documents,one,all,Sun any,Galatea2,43,18.5,43.0,,,2.434
+documents,one,all,0 to 10 m,terrain,55,10.7,19.4,,,3.095
+documents,one,all,0 to 10 m,"terrain, sky rule",55,9.0,16.3,,,3.043
+documents,one,all,0 to 10 m,earlier images,55,21.9,39.8,,,6.927
+documents,one,all,0 to 10 m,earlier pipeline,55,22.8,41.5,,,6.138
+documents,one,all,0 to 10 m,new images,55,28.4,51.6,,,2.021
+documents,one,all,0 to 10 m,Galatea2,55,29.1,53.0,,,1.945
+documents,one,all,10 to 20 m,terrain,76,15.3,20.2,,,3.112
+documents,one,all,10 to 20 m,"terrain, sky rule",76,13.1,17.3,,,3.042
+documents,one,all,10 to 20 m,earlier images,76,24.7,32.5,,,6.54
+documents,one,all,10 to 20 m,earlier pipeline,76,26.8,35.2,,,5.679
+documents,one,all,10 to 20 m,new images,76,32.8,43.1,,,2.405
+documents,one,all,10 to 20 m,Galatea2,76,35.2,46.3,,,2.247
+documents,one,half,all,terrain,132,26.2,19.8,17.4,22.3,3.105
+documents,one,half,all,"terrain, sky rule",132,22.2,16.8,14.5,19.1,3.044
+documents,one,half,all,earlier images,132,25.5,19.3,15.6,23.0,6.017
+documents,one,half,all,earlier pipeline,132,37.7,28.5,25.6,31.6,5.269
+documents,one,half,all,new images,132,28.2,21.3,17.3,25.5,3.092
+documents,one,half,all,Galatea2,132,40.1,30.4,27.1,33.7,2.831
+documents,one,half,ground mare,terrain,33,6.1,18.3,,,3.122
+documents,one,half,ground mare,"terrain, sky rule",33,4.8,14.6,,,3.14
+documents,one,half,ground mare,earlier images,33,6.3,19.0,,,5.724
+documents,one,half,ground mare,earlier pipeline,33,8.2,25.0,,,5.145
+documents,one,half,ground mare,new images,33,6.5,19.7,,,3.082
+documents,one,half,ground mare,Galatea2,33,8.8,26.6,,,2.883
+documents,one,half,ground rolling,terrain,33,5.8,17.4,,,3.117
+documents,one,half,ground rolling,"terrain, sky rule",33,5.4,16.4,,,3.064
+documents,one,half,ground rolling,earlier images,33,5.9,17.9,,,6.33
+documents,one,half,ground rolling,earlier pipeline,33,9.2,28.0,,,5.64
+documents,one,half,ground rolling,new images,33,6.1,18.5,,,3.21
+documents,one,half,ground rolling,Galatea2,33,9.3,28.1,,,2.976
+documents,one,half,ground polar,terrain,66,14.4,21.8,,,3.091
+documents,one,half,ground polar,"terrain, sky rule",66,12.0,18.1,,,2.986
+documents,one,half,ground polar,earlier images,66,13.3,20.1,,,6.006
+documents,one,half,ground polar,earlier pipeline,66,20.2,30.6,,,5.145
+documents,one,half,ground polar,new images,66,15.6,23.6,,,3.038
+documents,one,half,ground polar,Galatea2,66,22.1,33.4,,,2.733
+documents,one,half,Sun same,terrain,44,10.4,23.8,,,3.037
+documents,one,half,Sun same,"terrain, sky rule",44,9.1,20.7,,,2.967
+documents,one,half,Sun same,earlier images,44,8.5,19.2,,,5.978
+documents,one,half,Sun same,earlier pipeline,44,13.1,29.8,,,5.183
+documents,one,half,Sun same,new images,44,10.4,23.6,,,2.902
+documents,one,half,Sun same,Galatea2,44,15.3,34.8,,,2.558
+documents,one,half,Sun day,terrain,45,8.9,19.7,,,3.146
+documents,one,half,Sun day,"terrain, sky rule",45,7.4,16.4,,,3.028
+documents,one,half,Sun day,earlier images,45,9.2,20.6,,,5.547
+documents,one,half,Sun day,earlier pipeline,45,13.2,29.2,,,4.92
+documents,one,half,Sun day,new images,45,10.3,22.8,,,2.981
+documents,one,half,Sun day,Galatea2,45,14.2,31.6,,,2.745
+documents,one,half,Sun any,terrain,43,6.9,16.0,,,3.132
+documents,one,half,Sun any,"terrain, sky rule",43,5.6,13.1,,,3.14
+documents,one,half,Sun any,earlier images,43,7.8,18.0,,,6.548
+documents,one,half,Sun any,earlier pipeline,43,11.4,26.5,,,5.722
+documents,one,half,Sun any,new images,43,7.5,17.5,,,3.402
+documents,one,half,Sun any,Galatea2,43,10.6,24.7,,,3.202
+documents,one,half,0 to 10 m,terrain,55,10.7,19.4,,,3.095
+documents,one,half,0 to 10 m,"terrain, sky rule",55,9.0,16.3,,,3.043
+documents,one,half,0 to 10 m,earlier images,55,13.7,24.9,,,6.053
+documents,one,half,0 to 10 m,earlier pipeline,55,17.9,32.5,,,5.411
+documents,one,half,0 to 10 m,new images,55,14.8,27.0,,,2.938
+documents,one,half,0 to 10 m,Galatea2,55,18.5,33.6,,,2.754
+documents,one,half,10 to 20 m,terrain,76,15.3,20.2,,,3.112
+documents,one,half,10 to 20 m,"terrain, sky rule",76,13.1,17.3,,,3.042
+documents,one,half,10 to 20 m,earlier images,76,11.8,15.5,,,6.006
+documents,one,half,10 to 20 m,earlier pipeline,76,19.7,25.9,,,5.184
+documents,one,half,10 to 20 m,new images,76,13.3,17.6,,,3.206
+documents,one,half,10 to 20 m,Galatea2,76,21.5,28.4,,,2.889
+documents,one,gone,all,terrain,132,26.2,19.8,17.4,22.3,3.105
+documents,one,gone,all,"terrain, sky rule",132,22.2,16.8,14.5,19.1,3.044
+documents,one,gone,all,earlier images,132,55.3,41.9,38.8,45.0,3.573
+documents,one,gone,all,earlier pipeline,132,64.3,48.7,45.2,52.3,2.946
+documents,one,gone,all,new images,132,78.1,59.2,55.5,62.7,2.025
+documents,one,gone,all,Galatea2,132,90.6,68.6,65.1,72.0,1.727
+documents,one,gone,ground mare,terrain,33,6.1,18.3,,,3.122
+documents,one,gone,ground mare,"terrain, sky rule",33,4.8,14.6,,,3.14
+documents,one,gone,ground mare,earlier images,33,16.3,49.5,,,3.152
+documents,one,gone,ground mare,earlier pipeline,33,17.9,54.2,,,2.601
+documents,one,gone,ground mare,new images,33,20.8,63.0,,,1.864
+documents,one,gone,ground mare,Galatea2,33,22.8,69.0,,,1.608
+documents,one,gone,ground rolling,terrain,33,5.8,17.4,,,3.117
+documents,one,gone,ground rolling,"terrain, sky rule",33,5.4,16.4,,,3.064
+documents,one,gone,ground rolling,earlier images,33,12.9,38.9,,,3.952
+documents,one,gone,ground rolling,earlier pipeline,33,15.4,46.8,,,3.469
+documents,one,gone,ground rolling,new images,33,19.2,58.1,,,1.984
+documents,one,gone,ground rolling,Galatea2,33,22.5,68.1,,,1.722
+documents,one,gone,ground polar,terrain,66,14.4,21.8,,,3.091
+documents,one,gone,ground polar,"terrain, sky rule",66,12.0,18.1,,,2.986
+documents,one,gone,ground polar,earlier images,66,26.1,39.6,,,3.595
+documents,one,gone,ground polar,earlier pipeline,66,31.0,46.9,,,2.856
+documents,one,gone,ground polar,new images,66,38.1,57.8,,,2.127
+documents,one,gone,ground polar,Galatea2,66,45.3,68.7,,,1.789
+documents,one,gone,Sun same,terrain,44,10.4,23.8,,,3.037
+documents,one,gone,Sun same,"terrain, sky rule",44,9.1,20.7,,,2.967
+documents,one,gone,Sun same,earlier images,44,19.7,44.8,,,3.257
+documents,one,gone,Sun same,earlier pipeline,44,22.9,51.9,,,2.63
+documents,one,gone,Sun same,new images,44,24.5,55.7,,,2.057
+documents,one,gone,Sun same,Galatea2,44,29.6,67.2,,,1.683
+documents,one,gone,Sun day,terrain,45,8.9,19.7,,,3.146
+documents,one,gone,Sun day,"terrain, sky rule",45,7.4,16.4,,,3.028
+documents,one,gone,Sun day,earlier images,45,20.0,44.3,,,3.443
+documents,one,gone,Sun day,earlier pipeline,45,22.9,50.9,,,2.819
+documents,one,gone,Sun day,new images,45,26.8,59.6,,,1.998
+documents,one,gone,Sun day,Galatea2,45,31.2,69.3,,,1.714
+documents,one,gone,Sun any,terrain,43,6.9,16.0,,,3.132
+documents,one,gone,Sun any,"terrain, sky rule",43,5.6,13.1,,,3.14
+documents,one,gone,Sun any,earlier images,43,15.6,36.3,,,4.034
+documents,one,gone,Sun any,earlier pipeline,43,18.6,43.1,,,3.402
+documents,one,gone,Sun any,new images,43,26.8,62.3,,,2.022
+documents,one,gone,Sun any,Galatea2,43,29.8,69.3,,,1.786
+documents,one,gone,0 to 10 m,terrain,55,10.7,19.4,,,3.095
+documents,one,gone,0 to 10 m,"terrain, sky rule",55,9.0,16.3,,,3.043
+documents,one,gone,0 to 10 m,earlier images,55,21.7,39.5,,,3.873
+documents,one,gone,0 to 10 m,earlier pipeline,55,25.0,45.4,,,3.231
+documents,one,gone,0 to 10 m,new images,55,32.4,58.9,,,2.038
+documents,one,gone,0 to 10 m,Galatea2,55,36.8,67.0,,,1.74
+documents,one,gone,10 to 20 m,terrain,76,15.3,20.2,,,3.112
+documents,one,gone,10 to 20 m,"terrain, sky rule",76,13.1,17.3,,,3.042
+documents,one,gone,10 to 20 m,earlier images,76,33.6,44.2,,,3.343
+documents,one,gone,10 to 20 m,earlier pipeline,76,39.3,51.6,,,2.73
+documents,one,gone,10 to 20 m,new images,76,44.9,59.1,,,2.021
+documents,one,gone,10 to 20 m,Galatea2,76,53.0,69.7,,,1.722
+documents,three,all,all,terrain,132,55.3,41.9,37.3,46.5,2.536
+documents,three,all,all,"terrain, sky rule",132,53.4,40.5,35.8,45.2,2.446
+documents,three,all,all,earlier images,132,63.8,48.3,43.4,53.2,3.505
+documents,three,all,all,earlier pipeline,132,74.6,56.5,52.0,61.1,2.784
+documents,three,all,all,new images,132,90.0,68.1,63.4,72.9,1.393
+documents,three,all,all,Galatea2,132,97.1,73.6,69.3,77.7,1.169
+documents,three,all,ground mare,terrain,33,12.9,39.1,,,2.638
+documents,three,all,ground mare,"terrain, sky rule",33,12.3,37.2,,,2.601
+documents,three,all,ground mare,earlier images,33,16.4,49.8,,,3.092
+documents,three,all,ground mare,earlier pipeline,33,19.0,57.5,,,2.5
+documents,three,all,ground mare,new images,33,23.3,70.7,,,1.15
+documents,three,all,ground mare,Galatea2,33,25.1,76.1,,,0.925
+documents,three,all,ground rolling,terrain,33,13.7,41.6,,,2.542
+documents,three,all,ground rolling,"terrain, sky rule",33,14.3,43.3,,,2.401
+documents,three,all,ground rolling,earlier images,33,14.7,44.4,,,3.832
+documents,three,all,ground rolling,earlier pipeline,33,17.3,52.4,,,3.111
+documents,three,all,ground rolling,new images,33,22.4,67.9,,,1.372
+documents,three,all,ground rolling,Galatea2,33,24.1,73.1,,,1.173
+documents,three,all,ground polar,terrain,66,28.7,43.4,,,2.481
+documents,three,all,ground polar,"terrain, sky rule",66,26.8,40.7,,,2.392
+documents,three,all,ground polar,earlier images,66,32.7,49.5,,,3.547
+documents,three,all,ground polar,earlier pipeline,66,38.3,58.1,,,2.762
+documents,three,all,ground polar,new images,66,44.2,67.0,,,1.525
+documents,three,all,ground polar,Galatea2,66,47.9,72.6,,,1.288
+documents,three,all,Sun same,terrain,44,20.5,46.6,,,2.421
+documents,three,all,Sun same,"terrain, sky rule",44,21.0,47.7,,,2.269
+documents,three,all,Sun same,earlier images,44,23.6,53.6,,,2.885
+documents,three,all,Sun same,earlier pipeline,44,27.1,61.7,,,2.261
+documents,three,all,Sun same,new images,44,33.9,77.0,,,1.031
+documents,three,all,Sun same,Galatea2,44,35.7,81.1,,,0.758
+documents,three,all,Sun day,terrain,45,19.0,42.3,,,2.601
+documents,three,all,Sun day,"terrain, sky rule",45,18.3,40.8,,,2.435
+documents,three,all,Sun day,earlier images,45,23.3,51.8,,,3.297
+documents,three,all,Sun day,earlier pipeline,45,26.8,59.6,,,2.62
+documents,three,all,Sun day,new images,45,32.6,72.5,,,1.297
+documents,three,all,Sun day,Galatea2,45,34.2,76.1,,,1.095
+documents,three,all,Sun any,terrain,43,15.7,36.6,,,2.586
+documents,three,all,Sun any,"terrain, sky rule",43,14.1,32.7,,,2.64
+documents,three,all,Sun any,earlier images,43,16.9,39.2,,,4.357
+documents,three,all,Sun any,earlier pipeline,43,20.7,48.0,,,3.49
+documents,three,all,Sun any,new images,43,23.4,54.5,,,1.864
+documents,three,all,Sun any,Galatea2,43,27.2,63.3,,,1.665
+documents,three,all,0 to 10 m,terrain,55,23.2,42.2,,,2.448
+documents,three,all,0 to 10 m,"terrain, sky rule",55,22.7,41.3,,,2.372
+documents,three,all,0 to 10 m,earlier images,55,28.5,51.7,,,3.461
+documents,three,all,0 to 10 m,earlier pipeline,55,32.7,59.5,,,2.743
+documents,three,all,0 to 10 m,new images,55,41.1,74.7,,,1.127
+documents,three,all,0 to 10 m,Galatea2,55,43.5,79.0,,,0.943
+documents,three,all,10 to 20 m,terrain,76,31.6,41.5,,,2.6
+documents,three,all,10 to 20 m,"terrain, sky rule",76,30.4,40.0,,,2.496
+documents,three,all,10 to 20 m,earlier images,76,35.2,46.4,,,3.464
+documents,three,all,10 to 20 m,earlier pipeline,76,41.8,54.9,,,2.758
+documents,three,all,10 to 20 m,new images,76,48.3,63.6,,,1.587
+documents,three,all,10 to 20 m,Galatea2,76,52.9,69.7,,,1.334
+documents,three,half,all,terrain,132,55.3,41.9,37.3,46.5,2.536
+documents,three,half,all,"terrain, sky rule",132,53.4,40.5,35.8,45.2,2.446
+documents,three,half,all,earlier images,132,19.8,15.0,11.2,18.9,5.3
+documents,three,half,all,earlier pipeline,132,51.6,39.1,34.6,43.6,4.152
+documents,three,half,all,new images,132,38.7,29.3,23.7,35.1,2.858
+documents,three,half,all,Galatea2,132,68.8,52.1,47.5,56.7,2.196
+documents,three,half,ground mare,terrain,33,12.9,39.1,,,2.638
+documents,three,half,ground mare,"terrain, sky rule",33,12.3,37.2,,,2.601
+documents,three,half,ground mare,earlier images,33,5.0,15.2,,,5.202
+documents,three,half,ground mare,earlier pipeline,33,12.1,36.5,,,4.235
+documents,three,half,ground mare,new images,33,9.7,29.4,,,2.816
+documents,three,half,ground mare,Galatea2,33,15.8,48.0,,,2.255
+documents,three,half,ground rolling,terrain,33,13.7,41.6,,,2.542
+documents,three,half,ground rolling,"terrain, sky rule",33,14.3,43.3,,,2.401
+documents,three,half,ground rolling,earlier images,33,3.8,11.6,,,5.63
+documents,three,half,ground rolling,earlier pipeline,33,11.7,35.5,,,4.43
+documents,three,half,ground rolling,new images,33,8.6,26.0,,,2.981
+documents,three,half,ground rolling,Galatea2,33,17.5,53.1,,,2.253
+documents,three,half,ground polar,terrain,66,28.7,43.4,,,2.481
+documents,three,half,ground polar,"terrain, sky rule",66,26.8,40.7,,,2.392
+documents,three,half,ground polar,earlier images,66,11.0,16.6,,,5.183
+documents,three,half,ground polar,earlier pipeline,66,27.8,42.2,,,3.972
+documents,three,half,ground polar,new images,66,20.4,30.9,,,2.818
+documents,three,half,ground polar,Galatea2,66,35.4,53.7,,,2.138
+documents,three,half,Sun same,terrain,44,20.5,46.6,,,2.421
+documents,three,half,Sun same,"terrain, sky rule",44,21.0,47.7,,,2.269
+documents,three,half,Sun same,earlier images,44,7.1,16.1,,,4.978
+documents,three,half,Sun same,earlier pipeline,44,18.9,43.1,,,3.844
+documents,three,half,Sun same,new images,44,15.2,34.6,,,2.513
+documents,three,half,Sun same,Galatea2,44,26.2,59.5,,,1.745
+documents,three,half,Sun day,terrain,45,19.0,42.3,,,2.601
+documents,three,half,Sun day,"terrain, sky rule",45,18.3,40.8,,,2.435
+documents,three,half,Sun day,earlier images,45,7.5,16.7,,,4.767
+documents,three,half,Sun day,earlier pipeline,45,18.7,41.6,,,3.839
+documents,three,half,Sun day,new images,45,13.8,30.8,,,2.67
+documents,three,half,Sun day,Galatea2,45,24.5,54.4,,,2.063
+documents,three,half,Sun any,terrain,43,15.7,36.6,,,2.586
+documents,three,half,Sun any,"terrain, sky rule",43,14.1,32.7,,,2.64
+documents,three,half,Sun any,earlier images,43,5.2,12.0,,,6.186
+documents,three,half,Sun any,earlier pipeline,43,13.9,32.4,,,4.796
+documents,three,half,Sun any,new images,43,9.6,22.3,,,3.409
+documents,three,half,Sun any,Galatea2,43,18.1,42.1,,,2.796
+documents,three,half,0 to 10 m,terrain,55,23.2,42.2,,,2.448
+documents,three,half,0 to 10 m,"terrain, sky rule",55,22.7,41.3,,,2.372
+documents,three,half,0 to 10 m,earlier images,55,11.0,20.0,,,5.207
+documents,three,half,0 to 10 m,earlier pipeline,55,22.6,41.0,,,4.12
+documents,three,half,0 to 10 m,new images,55,20.8,37.8,,,2.567
+documents,three,half,0 to 10 m,Galatea2,55,31.5,57.2,,,1.999
+documents,three,half,10 to 20 m,terrain,76,31.6,41.5,,,2.6
+documents,three,half,10 to 20 m,"terrain, sky rule",76,30.4,40.0,,,2.496
+documents,three,half,10 to 20 m,earlier images,76,8.8,11.5,,,5.398
+documents,three,half,10 to 20 m,earlier pipeline,76,28.4,37.4,,,4.203
+documents,three,half,10 to 20 m,new images,76,17.9,23.5,,,3.07
+documents,three,half,10 to 20 m,Galatea2,76,36.8,48.4,,,2.338
+documents,three,gone,all,terrain,132,55.3,41.9,37.3,46.5,2.536
+documents,three,gone,all,"terrain, sky rule",132,53.4,40.5,35.8,45.2,2.446
+documents,three,gone,all,earlier images,132,109.9,83.2,79.5,86.8,0.767
+documents,three,gone,all,earlier pipeline,132,113.5,86.0,82.4,89.3,0.642
+documents,three,gone,all,new images,132,104.3,79.0,74.9,82.8,1.037
+documents,three,gone,all,Galatea2,132,112.6,85.3,81.5,88.7,0.759
+documents,three,gone,ground mare,terrain,33,12.9,39.1,,,2.638
+documents,three,gone,ground mare,"terrain, sky rule",33,12.3,37.2,,,2.601
+documents,three,gone,ground mare,earlier images,33,26.4,80.0,,,0.922
+documents,three,gone,ground mare,earlier pipeline,33,27.6,83.7,,,0.757
+documents,three,gone,ground mare,new images,33,25.2,76.5,,,1.018
+documents,three,gone,ground mare,Galatea2,33,27.9,84.4,,,0.758
+documents,three,gone,ground rolling,terrain,33,13.7,41.6,,,2.542
+documents,three,gone,ground rolling,"terrain, sky rule",33,14.3,43.3,,,2.401
+documents,three,gone,ground rolling,earlier images,33,26.9,81.4,,,1.0
+documents,three,gone,ground rolling,earlier pipeline,33,27.7,83.9,,,0.913
+documents,three,gone,ground rolling,new images,33,27.1,82.2,,,0.999
+documents,three,gone,ground rolling,Galatea2,33,29.1,88.1,,,0.736
+documents,three,gone,ground polar,terrain,66,28.7,43.4,,,2.481
+documents,three,gone,ground polar,"terrain, sky rule",66,26.8,40.7,,,2.392
+documents,three,gone,ground polar,earlier images,66,56.6,85.8,,,0.573
+documents,three,gone,ground polar,earlier pipeline,66,58.2,88.1,,,0.449
+documents,three,gone,ground polar,new images,66,51.9,78.7,,,1.066
+documents,three,gone,ground polar,Galatea2,66,55.6,84.3,,,0.772
+documents,three,gone,Sun same,terrain,44,20.5,46.6,,,2.421
+documents,three,gone,Sun same,"terrain, sky rule",44,21.0,47.7,,,2.269
+documents,three,gone,Sun same,earlier images,44,36.6,83.2,,,0.788
+documents,three,gone,Sun same,earlier pipeline,44,37.7,85.7,,,0.618
+documents,three,gone,Sun same,new images,44,32.4,73.8,,,1.179
+documents,three,gone,Sun same,Galatea2,44,37.0,84.1,,,0.783
+documents,three,gone,Sun day,terrain,45,19.0,42.3,,,2.601
+documents,three,gone,Sun day,"terrain, sky rule",45,18.3,40.8,,,2.435
+documents,three,gone,Sun day,earlier images,45,38.8,86.2,,,0.534
+documents,three,gone,Sun day,earlier pipeline,45,40.1,89.2,,,0.445
+documents,three,gone,Sun day,new images,45,37.6,83.6,,,0.878
+documents,three,gone,Sun day,Galatea2,45,39.3,87.3,,,0.639
+documents,three,gone,Sun any,terrain,43,15.7,36.6,,,2.586
+documents,three,gone,Sun any,"terrain, sky rule",43,14.1,32.7,,,2.64
+documents,three,gone,Sun any,earlier images,43,34.4,80.1,,,0.99
+documents,three,gone,Sun any,earlier pipeline,43,35.6,82.8,,,0.872
+documents,three,gone,Sun any,new images,43,34.2,79.7,,,1.059
+documents,three,gone,Sun any,Galatea2,43,36.2,84.3,,,0.86
+documents,three,gone,0 to 10 m,terrain,55,23.2,42.2,,,2.448
+documents,three,gone,0 to 10 m,"terrain, sky rule",55,22.7,41.3,,,2.372
+documents,three,gone,0 to 10 m,earlier images,55,45.1,82.0,,,0.806
+documents,three,gone,0 to 10 m,earlier pipeline,55,46.7,85.0,,,0.681
+documents,three,gone,0 to 10 m,new images,55,43.2,78.6,,,1.03
+documents,three,gone,0 to 10 m,Galatea2,55,47.4,86.2,,,0.739
+documents,three,gone,10 to 20 m,terrain,76,31.6,41.5,,,2.6
+documents,three,gone,10 to 20 m,"terrain, sky rule",76,30.4,40.0,,,2.496
+documents,three,gone,10 to 20 m,earlier images,76,64.0,84.1,,,0.741
+documents,three,gone,10 to 20 m,earlier pipeline,76,65.8,86.6,,,0.617
+documents,three,gone,10 to 20 m,new images,76,60.1,79.1,,,1.047
+documents,three,gone,10 to 20 m,Galatea2,76,64.2,84.4,,,0.779
+documents,six,all,all,terrain,132,73.3,55.6,49.5,61.6,2.129
+documents,six,all,all,"terrain, sky rule",132,76.8,58.2,52.2,64.0,1.912
+documents,six,all,all,earlier images,132,71.1,53.8,47.9,59.8,2.652
+documents,six,all,all,earlier pipeline,132,86.0,65.2,59.4,70.7,1.827
+documents,six,all,all,new images,132,100.4,76.1,70.6,81.4,1.035
+documents,six,all,all,Galatea2,132,110.5,83.7,79.0,88.2,0.756
+documents,six,all,ground mare,terrain,33,17.8,53.8,,,2.266
+documents,six,all,ground mare,"terrain, sky rule",33,18.1,54.8,,,2.088
+documents,six,all,ground mare,earlier images,33,18.3,55.5,,,2.43
+documents,six,all,ground mare,earlier pipeline,33,21.9,66.4,,,1.73
+documents,six,all,ground mare,new images,33,26.5,80.5,,,0.833
+documents,six,all,ground mare,Galatea2,33,28.6,86.6,,,0.584
+documents,six,all,ground rolling,terrain,33,18.8,57.0,,,2.133
+documents,six,all,ground rolling,"terrain, sky rule",33,20.6,62.3,,,1.814
+documents,six,all,ground rolling,earlier images,33,16.1,48.7,,,2.968
+documents,six,all,ground rolling,earlier pipeline,33,20.1,60.8,,,2.096
+documents,six,all,ground rolling,new images,33,24.9,75.5,,,0.964
+documents,six,all,ground rolling,Galatea2,33,27.8,84.2,,,0.735
+documents,six,all,ground polar,terrain,66,36.8,55.8,,,2.06
+documents,six,all,ground polar,"terrain, sky rule",66,38.1,57.8,,,1.873
+documents,six,all,ground polar,earlier images,66,36.7,55.5,,,2.605
+documents,six,all,ground polar,earlier pipeline,66,44.1,66.8,,,1.741
+documents,six,all,ground polar,new images,66,48.9,74.2,,,1.171
+documents,six,all,ground polar,Galatea2,66,54.2,82.0,,,0.853
+documents,six,all,Sun same,terrain,44,28.2,64.1,,,1.951
+documents,six,all,Sun same,"terrain, sky rule",44,29.9,68.1,,,1.583
+documents,six,all,Sun same,earlier images,44,25.9,58.9,,,2.051
+documents,six,all,Sun same,earlier pipeline,44,30.4,69.1,,,1.319
+documents,six,all,Sun same,new images,44,38.1,86.5,,,0.67
+documents,six,all,Sun same,Galatea2,44,40.9,93.0,,,0.342
+documents,six,all,Sun day,terrain,45,23.4,52.0,,,2.25
+documents,six,all,Sun day,"terrain, sky rule",45,26.2,58.3,,,1.958
+documents,six,all,Sun day,earlier images,45,26.1,58.1,,,2.532
+documents,six,all,Sun day,earlier pipeline,45,30.0,66.7,,,1.811
+documents,six,all,Sun day,new images,45,35.9,79.8,,,0.925
+documents,six,all,Sun day,Galatea2,45,39.1,86.9,,,0.648
+documents,six,all,Sun any,terrain,43,21.7,50.5,,,2.186
+documents,six,all,Sun any,"terrain, sky rule",43,20.6,47.8,,,2.201
+documents,six,all,Sun any,earlier images,43,19.0,44.2,,,3.393
+documents,six,all,Sun any,earlier pipeline,43,25.6,59.5,,,2.363
+documents,six,all,Sun any,new images,43,26.4,61.4,,,1.523
+documents,six,all,Sun any,Galatea2,43,30.5,70.9,,,1.294
+documents,six,all,0 to 10 m,terrain,55,32.0,58.2,,,1.958
+documents,six,all,0 to 10 m,"terrain, sky rule",55,33.1,60.1,,,1.725
+documents,six,all,0 to 10 m,earlier images,55,31.5,57.4,,,2.479
+documents,six,all,0 to 10 m,earlier pipeline,55,39.5,71.8,,,1.633
+documents,six,all,0 to 10 m,new images,55,45.1,82.1,,,0.761
+documents,six,all,0 to 10 m,Galatea2,55,48.7,88.5,,,0.519
+documents,six,all,10 to 20 m,terrain,76,40.4,53.2,,,2.256
+documents,six,all,10 to 20 m,"terrain, sky rule",76,43.0,56.6,,,2.047
+documents,six,all,10 to 20 m,earlier images,76,39.5,52.0,,,2.711
+documents,six,all,10 to 20 m,earlier pipeline,76,46.5,61.2,,,1.926
+documents,six,all,10 to 20 m,new images,76,54.5,71.7,,,1.237
+documents,six,all,10 to 20 m,Galatea2,76,60.9,80.2,,,0.933
+documents,six,half,all,terrain,132,73.3,55.6,49.5,61.6,2.129
+documents,six,half,all,"terrain, sky rule",132,76.8,58.2,52.2,64.0,1.912
+documents,six,half,all,earlier images,132,12.2,9.2,5.9,12.8,5.634
+documents,six,half,all,earlier pipeline,132,55.9,42.3,36.4,48.2,3.867
+documents,six,half,all,new images,132,37.9,28.7,22.5,35.2,2.918
+documents,six,half,all,Galatea2,132,83.2,63.0,57.5,68.6,1.798
+documents,six,half,ground mare,terrain,33,17.8,53.8,,,2.266
+documents,six,half,ground mare,"terrain, sky rule",33,18.1,54.8,,,2.088
+documents,six,half,ground mare,earlier images,33,3.0,9.2,,,5.665
+documents,six,half,ground mare,earlier pipeline,33,13.4,40.5,,,4.126
+documents,six,half,ground mare,new images,33,9.0,27.4,,,2.927
+documents,six,half,ground mare,Galatea2,33,20.5,62.1,,,1.93
+documents,six,half,ground rolling,terrain,33,18.8,57.0,,,2.133
+documents,six,half,ground rolling,"terrain, sky rule",33,20.6,62.3,,,1.814
+documents,six,half,ground rolling,earlier images,33,2.5,7.6,,,5.853
+documents,six,half,ground rolling,earlier pipeline,33,12.3,37.3,,,4.068
+documents,six,half,ground rolling,new images,33,8.4,25.5,,,2.991
+documents,six,half,ground rolling,Galatea2,33,19.6,59.3,,,1.782
+documents,six,half,ground polar,terrain,66,36.8,55.8,,,2.06
+documents,six,half,ground polar,"terrain, sky rule",66,38.1,57.8,,,1.873
+documents,six,half,ground polar,earlier images,66,6.6,10.0,,,5.51
+documents,six,half,ground polar,earlier pipeline,66,30.2,45.8,,,3.636
+documents,six,half,ground polar,new images,66,20.4,30.9,,,2.877
+documents,six,half,ground polar,Galatea2,66,43.2,65.4,,,1.741
+documents,six,half,Sun same,terrain,44,28.2,64.1,,,1.951
+documents,six,half,Sun same,"terrain, sky rule",44,29.9,68.1,,,1.583
+documents,six,half,Sun same,earlier images,44,4.6,10.4,,,5.166
+documents,six,half,Sun same,earlier pipeline,44,21.2,48.2,,,3.455
+documents,six,half,Sun same,new images,44,15.2,34.5,,,2.457
+documents,six,half,Sun same,Galatea2,44,31.9,72.4,,,1.182
+documents,six,half,Sun day,terrain,45,23.4,52.0,,,2.25
+documents,six,half,Sun day,"terrain, sky rule",45,26.2,58.3,,,1.958
+documents,six,half,Sun day,earlier images,45,4.2,9.2,,,5.148
+documents,six,half,Sun day,earlier pipeline,45,19.5,43.2,,,3.695
+documents,six,half,Sun day,new images,45,13.1,29.2,,,2.694
+documents,six,half,Sun day,Galatea2,45,29.0,64.6,,,1.716
+documents,six,half,Sun any,terrain,43,21.7,50.5,,,2.186
+documents,six,half,Sun any,"terrain, sky rule",43,20.6,47.8,,,2.201
+documents,six,half,Sun any,earlier images,43,3.4,8.0,,,6.622
+documents,six,half,Sun any,earlier pipeline,43,15.2,35.5,,,4.467
+documents,six,half,Sun any,new images,43,9.5,22.1,,,3.622
+documents,six,half,Sun any,Galatea2,43,22.3,51.9,,,2.515
+documents,six,half,0 to 10 m,terrain,55,32.0,58.2,,,1.958
+documents,six,half,0 to 10 m,"terrain, sky rule",55,33.1,60.1,,,1.725
+documents,six,half,0 to 10 m,earlier images,55,7.4,13.4,,,5.538
+documents,six,half,0 to 10 m,earlier pipeline,55,25.2,45.8,,,3.717
+documents,six,half,0 to 10 m,new images,55,21.5,39.0,,,2.493
+documents,six,half,0 to 10 m,Galatea2,55,38.1,69.2,,,1.453
+documents,six,half,10 to 20 m,terrain,76,40.4,53.2,,,2.256
+documents,six,half,10 to 20 m,"terrain, sky rule",76,43.0,56.6,,,2.047
+documents,six,half,10 to 20 m,earlier images,76,4.8,6.3,,,5.74
+documents,six,half,10 to 20 m,earlier pipeline,76,29.8,39.1,,,4.005
+documents,six,half,10 to 20 m,new images,76,16.4,21.5,,,3.226
+documents,six,half,10 to 20 m,Galatea2,76,44.3,58.3,,,2.05
+documents,six,gone,all,terrain,132,73.3,55.6,49.5,61.6,2.129
+documents,six,gone,all,"terrain, sky rule",132,76.8,58.2,52.2,64.0,1.912
+documents,six,gone,all,earlier images,132,122.3,92.7,89.1,95.8,0.366
+documents,six,gone,all,earlier pipeline,132,123.7,93.7,90.4,96.6,0.32
+documents,six,gone,all,new images,132,115.9,87.8,83.4,91.9,0.646
+documents,six,gone,all,Galatea2,132,121.2,91.9,88.3,95.0,0.432
+documents,six,gone,ground mare,terrain,33,17.8,53.8,,,2.266
+documents,six,gone,ground mare,"terrain, sky rule",33,18.1,54.8,,,2.088
+documents,six,gone,ground mare,earlier images,33,28.9,87.5,,,0.54
+documents,six,gone,ground mare,earlier pipeline,33,29.6,89.6,,,0.416
+documents,six,gone,ground mare,new images,33,28.2,85.6,,,0.728
+documents,six,gone,ground mare,Galatea2,33,29.1,88.3,,,0.517
+documents,six,gone,ground rolling,terrain,33,18.8,57.0,,,2.133
+documents,six,gone,ground rolling,"terrain, sky rule",33,20.6,62.3,,,1.814
+documents,six,gone,ground rolling,earlier images,33,29.2,88.6,,,0.6
+documents,six,gone,ground rolling,earlier pipeline,33,29.6,89.8,,,0.597
+documents,six,gone,ground rolling,new images,33,29.9,90.6,,,0.634
+documents,six,gone,ground rolling,Galatea2,33,31.1,94.2,,,0.517
+documents,six,gone,ground polar,terrain,66,36.8,55.8,,,2.06
+documents,six,gone,ground polar,"terrain, sky rule",66,38.1,57.8,,,1.873
+documents,six,gone,ground polar,earlier images,66,64.2,97.3,,,0.161
+documents,six,gone,ground polar,earlier pipeline,66,64.5,97.7,,,0.133
+documents,six,gone,ground polar,new images,66,57.8,87.5,,,0.611
+documents,six,gone,ground polar,Galatea2,66,61.0,92.5,,,0.347
+documents,six,gone,Sun same,terrain,44,28.2,64.1,,,1.951
+documents,six,gone,Sun same,"terrain, sky rule",44,29.9,68.1,,,1.583
+documents,six,gone,Sun same,earlier images,44,39.8,90.4,,,0.412
+documents,six,gone,Sun same,earlier pipeline,44,40.5,92.2,,,0.308
+documents,six,gone,Sun same,new images,44,36.4,82.7,,,0.829
+documents,six,gone,Sun same,Galatea2,44,39.1,88.8,,,0.488
+documents,six,gone,Sun day,terrain,45,23.4,52.0,,,2.25
+documents,six,gone,Sun day,"terrain, sky rule",45,26.2,58.3,,,1.958
+documents,six,gone,Sun day,earlier images,45,43.6,96.8,,,0.173
+documents,six,gone,Sun day,earlier pipeline,45,43.6,96.8,,,0.158
+documents,six,gone,Sun day,new images,45,41.5,92.3,,,0.42
+documents,six,gone,Sun day,Galatea2,45,43.4,96.4,,,0.231
+documents,six,gone,Sun any,terrain,43,21.7,50.5,,,2.186
+documents,six,gone,Sun any,"terrain, sky rule",43,20.6,47.8,,,2.201
+documents,six,gone,Sun any,earlier images,43,39.0,90.6,,,0.521
+documents,six,gone,Sun any,earlier pipeline,43,39.5,91.9,,,0.501
+documents,six,gone,Sun any,new images,43,38.0,88.4,,,0.695
+documents,six,gone,Sun any,Galatea2,43,38.8,90.3,,,0.586
+documents,six,gone,0 to 10 m,terrain,55,32.0,58.2,,,1.958
+documents,six,gone,0 to 10 m,"terrain, sky rule",55,33.1,60.1,,,1.725
+documents,six,gone,0 to 10 m,earlier images,55,50.7,92.2,,,0.392
+documents,six,gone,0 to 10 m,earlier pipeline,55,50.6,92.1,,,0.335
+documents,six,gone,0 to 10 m,new images,55,48.4,87.9,,,0.625
+documents,six,gone,0 to 10 m,Galatea2,55,50.6,92.0,,,0.414
+documents,six,gone,10 to 20 m,terrain,76,40.4,53.2,,,2.256
+documents,six,gone,10 to 20 m,"terrain, sky rule",76,43.0,56.6,,,2.047
+documents,six,gone,10 to 20 m,earlier images,76,70.6,92.9,,,0.349
+documents,six,gone,10 to 20 m,earlier pipeline,76,72.0,94.7,,,0.312
+documents,six,gone,10 to 20 m,new images,76,66.6,87.6,,,0.667
+documents,six,gone,10 to 20 m,Galatea2,76,69.6,91.6,,,0.45
+documents,all,all,all,terrain,132,84.0,63.6,55.3,71.2,1.741
+documents,all,all,all,"terrain, sky rule",132,95.0,72.0,64.4,79.5,1.392
+documents,all,all,all,earlier images,132,68.0,51.5,43.2,59.8,2.3
+documents,all,all,all,earlier pipeline,132,98.0,74.2,66.7,81.1,1.281
+documents,all,all,all,new images,132,104.0,78.8,72.0,85.6,0.854
+documents,all,all,all,Galatea2,132,115.0,87.1,81.8,92.4,0.568
+documents,all,all,ground mare,terrain,33,19.0,57.6,,,1.829
+documents,all,all,ground mare,"terrain, sky rule",33,22.0,66.7,,,1.545
+documents,all,all,ground mare,earlier images,33,18.0,54.5,,,2.012
+documents,all,all,ground mare,earlier pipeline,33,25.0,75.8,,,1.225
+documents,all,all,ground mare,new images,33,28.0,84.8,,,0.549
+documents,all,all,ground mare,Galatea2,33,30.0,90.9,,,0.375
+documents,all,all,ground rolling,terrain,33,22.0,66.7,,,1.732
+documents,all,all,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.2
+documents,all,all,ground rolling,earlier images,33,14.0,42.4,,,2.7
+documents,all,all,ground rolling,earlier pipeline,33,23.0,69.7,,,1.433
+documents,all,all,ground rolling,new images,33,26.0,78.8,,,0.754
+documents,all,all,ground rolling,Galatea2,33,29.0,87.9,,,0.391
+documents,all,all,ground polar,terrain,66,43.0,65.2,,,1.701
+documents,all,all,ground polar,"terrain, sky rule",66,49.0,74.2,,,1.412
+documents,all,all,ground polar,earlier images,66,36.0,54.5,,,2.244
+documents,all,all,ground polar,earlier pipeline,66,50.0,75.8,,,1.232
+documents,all,all,ground polar,new images,66,50.0,75.8,,,1.056
+documents,all,all,ground polar,Galatea2,66,56.0,84.8,,,0.753
+documents,all,all,Sun same,terrain,44,33.0,75.0,,,1.515
+documents,all,all,Sun same,"terrain, sky rule",44,38.0,86.4,,,0.966
+documents,all,all,Sun same,earlier images,44,26.0,59.1,,,1.684
+documents,all,all,Sun same,earlier pipeline,44,34.0,77.3,,,0.841
+documents,all,all,Sun same,new images,44,38.0,86.4,,,0.453
+documents,all,all,Sun same,Galatea2,44,42.0,95.5,,,0.137
+documents,all,all,Sun day,terrain,45,28.0,62.2,,,1.867
+documents,all,all,Sun day,"terrain, sky rule",45,31.0,68.9,,,1.441
+documents,all,all,Sun day,earlier images,45,25.0,55.6,,,2.152
+documents,all,all,Sun day,earlier pipeline,45,32.0,71.1,,,1.249
+documents,all,all,Sun day,new images,45,38.0,84.4,,,0.711
+documents,all,all,Sun day,Galatea2,45,41.0,91.1,,,0.36
+documents,all,all,Sun any,terrain,43,23.0,53.5,,,1.84
+documents,all,all,Sun any,"terrain, sky rule",43,26.0,60.5,,,1.777
+documents,all,all,Sun any,earlier images,43,17.0,39.5,,,3.086
+documents,all,all,Sun any,earlier pipeline,43,32.0,74.4,,,1.764
+documents,all,all,Sun any,new images,43,28.0,65.1,,,1.415
+documents,all,all,Sun any,Galatea2,43,32.0,74.4,,,1.227
+documents,all,all,0 to 10 m,terrain,55,38.0,69.1,,,1.466
+documents,all,all,0 to 10 m,"terrain, sky rule",55,43.0,78.2,,,1.068
+documents,all,all,0 to 10 m,earlier images,55,31.0,56.4,,,1.99
+documents,all,all,0 to 10 m,earlier pipeline,55,47.0,85.5,,,0.994
+documents,all,all,0 to 10 m,new images,55,47.0,85.5,,,0.571
+documents,all,all,0 to 10 m,Galatea2,55,51.0,92.7,,,0.403
+documents,all,all,10 to 20 m,terrain,76,45.0,59.2,,,1.941
+documents,all,all,10 to 20 m,"terrain, sky rule",76,51.0,67.1,,,1.627
+documents,all,all,10 to 20 m,earlier images,76,37.0,48.7,,,2.446
+documents,all,all,10 to 20 m,earlier pipeline,76,51.0,67.1,,,1.441
+documents,all,all,10 to 20 m,new images,76,56.0,73.7,,,1.065
+documents,all,all,10 to 20 m,Galatea2,76,63.0,82.9,,,0.693
+documents,all,half,all,terrain,132,84.0,63.6,55.3,71.2,1.741
+documents,all,half,all,"terrain, sky rule",132,95.0,72.0,64.4,79.5,1.392
+documents,all,half,all,earlier images,132,7.0,5.3,2.3,9.1,5.991
+documents,all,half,all,earlier pipeline,132,60.0,45.5,37.1,53.8,3.487
+documents,all,half,all,new images,132,41.0,31.1,23.5,38.6,3.103
+documents,all,half,all,Galatea2,132,97.0,73.5,65.9,81.1,1.412
+documents,all,half,ground mare,terrain,33,19.0,57.6,,,1.829
+documents,all,half,ground mare,"terrain, sky rule",33,22.0,66.7,,,1.545
+documents,all,half,ground mare,earlier images,33,0.0,0.0,,,5.851
+documents,all,half,ground mare,earlier pipeline,33,13.0,39.4,,,3.57
+documents,all,half,ground mare,new images,33,10.0,30.3,,,2.808
+documents,all,half,ground mare,Galatea2,33,23.0,69.7,,,1.361
+documents,all,half,ground rolling,terrain,33,22.0,66.7,,,1.732
+documents,all,half,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.2
+documents,all,half,ground rolling,earlier images,33,2.0,6.1,,,6.207
+documents,all,half,ground rolling,earlier pipeline,33,13.0,39.4,,,3.669
+documents,all,half,ground rolling,new images,33,9.0,27.3,,,3.097
+documents,all,half,ground rolling,Galatea2,33,23.0,69.7,,,1.225
+documents,all,half,ground polar,terrain,66,43.0,65.2,,,1.701
+documents,all,half,ground polar,"terrain, sky rule",66,49.0,74.2,,,1.412
+documents,all,half,ground polar,earlier images,66,5.0,7.6,,,5.953
+documents,all,half,ground polar,earlier pipeline,66,34.0,51.5,,,3.355
+documents,all,half,ground polar,new images,66,22.0,33.3,,,3.253
+documents,all,half,ground polar,Galatea2,66,51.0,77.3,,,1.53
+documents,all,half,Sun same,terrain,44,33.0,75.0,,,1.515
+documents,all,half,Sun same,"terrain, sky rule",44,38.0,86.4,,,0.966
+documents,all,half,Sun same,earlier images,44,2.0,4.5,,,5.432
+documents,all,half,Sun same,earlier pipeline,44,22.0,50.0,,,3.031
+documents,all,half,Sun same,new images,44,17.0,38.6,,,2.367
+documents,all,half,Sun same,Galatea2,44,38.0,86.4,,,0.662
+documents,all,half,Sun day,terrain,45,28.0,62.2,,,1.867
+documents,all,half,Sun day,"terrain, sky rule",45,31.0,68.9,,,1.441
+documents,all,half,Sun day,earlier images,45,3.0,6.7,,,5.498
+documents,all,half,Sun day,earlier pipeline,45,23.0,51.1,,,3.461
+documents,all,half,Sun day,new images,45,13.0,28.9,,,2.761
+documents,all,half,Sun day,Galatea2,45,33.0,73.3,,,1.297
+documents,all,half,Sun any,terrain,43,23.0,53.5,,,1.84
+documents,all,half,Sun any,"terrain, sky rule",43,26.0,60.5,,,1.777
+documents,all,half,Sun any,earlier images,43,2.0,4.7,,,7.078
+documents,all,half,Sun any,earlier pipeline,43,15.0,34.9,,,3.982
+documents,all,half,Sun any,new images,43,11.0,25.6,,,4.214
+documents,all,half,Sun any,Galatea2,43,26.0,60.5,,,2.299
+documents,all,half,0 to 10 m,terrain,55,38.0,69.1,,,1.466
+documents,all,half,0 to 10 m,"terrain, sky rule",55,43.0,78.2,,,1.068
+documents,all,half,0 to 10 m,earlier images,55,4.0,7.3,,,5.959
+documents,all,half,0 to 10 m,earlier pipeline,55,25.0,45.5,,,3.299
+documents,all,half,0 to 10 m,new images,55,24.0,43.6,,,2.582
+documents,all,half,0 to 10 m,Galatea2,55,44.0,80.0,,,1.031
+documents,all,half,10 to 20 m,terrain,76,45.0,59.2,,,1.941
+documents,all,half,10 to 20 m,"terrain, sky rule",76,51.0,67.1,,,1.627
+documents,all,half,10 to 20 m,earlier images,76,3.0,3.9,,,6.055
+documents,all,half,10 to 20 m,earlier pipeline,76,34.0,44.7,,,3.651
+documents,all,half,10 to 20 m,new images,76,17.0,22.4,,,3.484
+documents,all,half,10 to 20 m,Galatea2,76,52.0,68.4,,,1.69
+documents,all,gone,all,terrain,132,84.0,63.6,55.3,71.2,1.741
+documents,all,gone,all,"terrain, sky rule",132,95.0,72.0,64.4,79.5,1.392
+documents,all,gone,all,earlier images,132,125.0,94.7,90.9,97.7,0.25
+documents,all,gone,all,earlier pipeline,132,126.0,95.5,91.7,98.5,0.219
+documents,all,gone,all,new images,132,119.0,90.2,84.8,94.7,0.479
+documents,all,gone,all,Galatea2,132,125.0,94.7,90.9,97.7,0.289
+documents,all,gone,ground mare,terrain,33,19.0,57.6,,,1.829
+documents,all,gone,ground mare,"terrain, sky rule",33,22.0,66.7,,,1.545
+documents,all,gone,ground mare,earlier images,33,29.0,87.9,,,0.409
+documents,all,gone,ground mare,earlier pipeline,33,30.0,90.9,,,0.284
+documents,all,gone,ground mare,new images,33,29.0,87.9,,,0.74
+documents,all,gone,ground mare,Galatea2,33,30.0,90.9,,,0.488
+documents,all,gone,ground rolling,terrain,33,22.0,66.7,,,1.732
+documents,all,gone,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.2
+documents,all,gone,ground rolling,earlier images,33,30.0,90.9,,,0.469
+documents,all,gone,ground rolling,earlier pipeline,33,31.0,93.9,,,0.475
+documents,all,gone,ground rolling,new images,33,30.0,90.9,,,0.413
+documents,all,gone,ground rolling,Galatea2,33,31.0,93.9,,,0.432
+documents,all,gone,ground polar,terrain,66,43.0,65.2,,,1.701
+documents,all,gone,ground polar,"terrain, sky rule",66,49.0,74.2,,,1.412
+documents,all,gone,ground polar,earlier images,66,66.0,100.0,,,0.061
+documents,all,gone,ground polar,earlier pipeline,66,65.0,98.5,,,0.059
+documents,all,gone,ground polar,new images,66,60.0,90.9,,,0.381
+documents,all,gone,ground polar,Galatea2,66,64.0,97.0,,,0.117
+documents,all,gone,Sun same,terrain,44,33.0,75.0,,,1.515
+documents,all,gone,Sun same,"terrain, sky rule",44,38.0,86.4,,,0.966
+documents,all,gone,Sun same,earlier images,44,41.0,93.2,,,0.284
+documents,all,gone,Sun same,earlier pipeline,44,40.0,90.9,,,0.21
+documents,all,gone,Sun same,new images,44,37.0,84.1,,,0.786
+documents,all,gone,Sun same,Galatea2,44,41.0,93.2,,,0.399
+documents,all,gone,Sun day,terrain,45,28.0,62.2,,,1.867
+documents,all,gone,Sun day,"terrain, sky rule",45,31.0,68.9,,,1.441
+documents,all,gone,Sun day,earlier images,45,45.0,100.0,,,0.059
+documents,all,gone,Sun day,earlier pipeline,45,45.0,100.0,,,0.063
+documents,all,gone,Sun day,new images,45,43.0,95.6,,,0.193
+documents,all,gone,Sun day,Galatea2,45,45.0,100.0,,,0.033
+documents,all,gone,Sun any,terrain,43,23.0,53.5,,,1.84
+documents,all,gone,Sun any,"terrain, sky rule",43,26.0,60.5,,,1.777
+documents,all,gone,Sun any,earlier images,43,39.0,90.7,,,0.414
+documents,all,gone,Sun any,earlier pipeline,43,41.0,95.3,,,0.392
+documents,all,gone,Sun any,new images,43,39.0,90.7,,,0.463
+documents,all,gone,Sun any,Galatea2,43,39.0,90.7,,,0.445
+documents,all,gone,0 to 10 m,terrain,55,38.0,69.1,,,1.466
+documents,all,gone,0 to 10 m,"terrain, sky rule",55,43.0,78.2,,,1.068
+documents,all,gone,0 to 10 m,earlier images,55,52.0,94.5,,,0.245
+documents,all,gone,0 to 10 m,earlier pipeline,55,51.0,92.7,,,0.209
+documents,all,gone,0 to 10 m,new images,55,49.0,89.1,,,0.455
+documents,all,gone,0 to 10 m,Galatea2,55,52.0,94.5,,,0.316
+documents,all,gone,10 to 20 m,terrain,76,45.0,59.2,,,1.941
+documents,all,gone,10 to 20 m,"terrain, sky rule",76,51.0,67.1,,,1.627
+documents,all,gone,10 to 20 m,earlier images,76,72.0,94.7,,,0.255
+documents,all,gone,10 to 20 m,earlier pipeline,76,74.0,97.4,,,0.229
+documents,all,gone,10 to 20 m,new images,76,69.0,90.8,,,0.502
+documents,all,gone,10 to 20 m,Galatea2,76,72.0,94.7,,,0.273
+panorama,three,all,all,terrain,132,91.0,68.9,61.4,75.8,1.491
+panorama,three,all,all,"terrain, sky rule",132,93.0,70.5,62.9,77.3,1.463
+panorama,three,all,all,earlier images,132,111.0,84.1,78.0,90.2,0.683
+panorama,three,all,all,earlier pipeline,132,125.0,94.7,90.9,97.7,0.239
+panorama,three,all,all,new images,132,114.0,86.4,80.3,91.7,0.526
+panorama,three,all,all,Galatea2,132,125.0,94.7,90.9,97.7,0.201
+panorama,three,all,ground mare,terrain,33,19.0,57.6,,,1.753
+panorama,three,all,ground mare,"terrain, sky rule",33,20.0,60.6,,,1.686
+panorama,three,all,ground mare,earlier images,33,29.0,87.9,,,0.282
+panorama,three,all,ground mare,earlier pipeline,33,32.0,97.0,,,0.149
+panorama,three,all,ground mare,new images,33,30.0,90.9,,,0.307
+panorama,three,all,ground mare,Galatea2,33,29.0,87.9,,,0.226
+panorama,three,all,ground rolling,terrain,33,22.0,66.7,,,1.816
+panorama,three,all,ground rolling,"terrain, sky rule",33,23.0,69.7,,,1.606
+panorama,three,all,ground rolling,earlier images,33,27.0,81.8,,,0.587
+panorama,three,all,ground rolling,earlier pipeline,33,31.0,93.9,,,0.268
+panorama,three,all,ground rolling,new images,33,31.0,93.9,,,0.335
+panorama,three,all,ground rolling,Galatea2,33,32.0,97.0,,,0.167
+panorama,three,all,ground polar,terrain,66,50.0,75.8,,,1.197
+panorama,three,all,ground polar,"terrain, sky rule",66,50.0,75.8,,,1.28
+panorama,three,all,ground polar,earlier images,66,55.0,83.3,,,0.932
+panorama,three,all,ground polar,earlier pipeline,66,62.0,93.9,,,0.268
+panorama,three,all,ground polar,new images,66,53.0,80.3,,,0.731
+panorama,three,all,ground polar,Galatea2,66,64.0,97.0,,,0.205
+panorama,three,all,Sun same,terrain,48,35.0,72.9,,,1.302
+panorama,three,all,Sun same,"terrain, sky rule",48,36.0,75.0,,,1.291
+panorama,three,all,Sun same,earlier images,48,42.0,87.5,,,0.388
+panorama,three,all,Sun same,earlier pipeline,48,46.0,95.8,,,0.128
+panorama,three,all,Sun same,new images,48,43.0,89.6,,,0.309
+panorama,three,all,Sun same,Galatea2,48,48.0,100.0,,,0.039
+panorama,three,all,Sun day,terrain,45,28.0,62.2,,,1.76
+panorama,three,all,Sun day,"terrain, sky rule",45,27.0,60.0,,,1.784
+panorama,three,all,Sun day,earlier images,45,40.0,88.9,,,0.633
+panorama,three,all,Sun day,earlier pipeline,45,45.0,100.0,,,0.134
+panorama,three,all,Sun day,new images,45,41.0,91.1,,,0.453
+panorama,three,all,Sun day,Galatea2,45,41.0,91.1,,,0.198
+panorama,three,all,Sun any,terrain,39,28.0,71.8,,,1.413
+panorama,three,all,Sun any,"terrain, sky rule",39,30.0,76.9,,,1.304
+panorama,three,all,Sun any,earlier images,39,29.0,74.4,,,1.104
+panorama,three,all,Sun any,earlier pipeline,39,34.0,87.2,,,0.494
+panorama,three,all,Sun any,new images,39,30.0,76.9,,,0.878
+panorama,three,all,Sun any,Galatea2,39,36.0,92.3,,,0.403
+panorama,three,all,0 to 10 m,terrain,55,38.0,69.1,,,1.537
+panorama,three,all,0 to 10 m,"terrain, sky rule",55,39.0,70.9,,,1.496
+panorama,three,all,0 to 10 m,earlier images,55,50.0,90.9,,,0.537
+panorama,three,all,0 to 10 m,earlier pipeline,55,52.0,94.5,,,0.251
+panorama,three,all,0 to 10 m,new images,55,50.0,90.9,,,0.294
+panorama,three,all,0 to 10 m,Galatea2,55,54.0,98.2,,,0.112
+panorama,three,all,10 to 20 m,terrain,76,52.0,68.4,,,1.452
+panorama,three,all,10 to 20 m,"terrain, sky rule",76,53.0,69.7,,,1.444
+panorama,three,all,10 to 20 m,earlier images,76,60.0,78.9,,,0.798
+panorama,three,all,10 to 20 m,earlier pipeline,76,72.0,94.7,,,0.233
+panorama,three,all,10 to 20 m,new images,76,63.0,82.9,,,0.701
+panorama,three,all,10 to 20 m,Galatea2,76,70.0,92.1,,,0.268
+panorama,three,half,all,terrain,132,91.0,68.9,61.4,75.8,1.491
+panorama,three,half,all,"terrain, sky rule",132,93.0,70.5,62.9,77.3,1.463
+panorama,three,half,all,earlier images,132,54.0,40.9,32.6,49.2,2.474
+panorama,three,half,all,earlier pipeline,132,100.0,75.8,68.9,82.6,1.105
+panorama,three,half,all,new images,132,53.0,40.2,31.8,48.5,2.424
+panorama,three,half,all,Galatea2,132,102.0,77.3,70.5,84.1,1.076
+panorama,three,half,ground mare,terrain,33,19.0,57.6,,,1.753
+panorama,three,half,ground mare,"terrain, sky rule",33,20.0,60.6,,,1.686
+panorama,three,half,ground mare,earlier images,33,15.0,45.5,,,1.969
+panorama,three,half,ground mare,earlier pipeline,33,25.0,75.8,,,0.888
+panorama,three,half,ground mare,new images,33,14.0,42.4,,,2.139
+panorama,three,half,ground mare,Galatea2,33,25.0,75.8,,,0.882
+panorama,three,half,ground rolling,terrain,33,22.0,66.7,,,1.816
+panorama,three,half,ground rolling,"terrain, sky rule",33,23.0,69.7,,,1.606
+panorama,three,half,ground rolling,earlier images,33,13.0,39.4,,,2.705
+panorama,three,half,ground rolling,earlier pipeline,33,25.0,75.8,,,1.39
+panorama,three,half,ground rolling,new images,33,13.0,39.4,,,2.417
+panorama,three,half,ground rolling,Galatea2,33,25.0,75.8,,,1.039
+panorama,three,half,ground polar,terrain,66,50.0,75.8,,,1.197
+panorama,three,half,ground polar,"terrain, sky rule",66,50.0,75.8,,,1.28
+panorama,three,half,ground polar,earlier images,66,26.0,39.4,,,2.611
+panorama,three,half,ground polar,earlier pipeline,66,50.0,75.8,,,1.07
+panorama,three,half,ground polar,new images,66,26.0,39.4,,,2.57
+panorama,three,half,ground polar,Galatea2,66,52.0,78.8,,,1.192
+panorama,three,half,Sun same,terrain,48,35.0,72.9,,,1.302
+panorama,three,half,Sun same,"terrain, sky rule",48,36.0,75.0,,,1.291
+panorama,three,half,Sun same,earlier images,48,20.0,41.7,,,2.199
+panorama,three,half,Sun same,earlier pipeline,48,42.0,87.5,,,0.805
+panorama,three,half,Sun same,new images,48,21.0,43.8,,,2.062
+panorama,three,half,Sun same,Galatea2,48,43.0,89.6,,,0.641
+panorama,three,half,Sun day,terrain,45,28.0,62.2,,,1.76
+panorama,three,half,Sun day,"terrain, sky rule",45,27.0,60.0,,,1.784
+panorama,three,half,Sun day,earlier images,45,20.0,44.4,,,2.295
+panorama,three,half,Sun day,earlier pipeline,45,32.0,71.1,,,1.033
+panorama,three,half,Sun day,new images,45,18.0,40.0,,,2.361
+panorama,three,half,Sun day,Galatea2,45,31.0,68.9,,,1.269
+panorama,three,half,Sun any,terrain,39,28.0,71.8,,,1.413
+panorama,three,half,Sun any,"terrain, sky rule",39,30.0,76.9,,,1.304
+panorama,three,half,Sun any,earlier images,39,14.0,35.9,,,3.019
+panorama,three,half,Sun any,earlier pipeline,39,26.0,66.7,,,1.556
+panorama,three,half,Sun any,new images,39,14.0,35.9,,,2.943
+panorama,three,half,Sun any,Galatea2,39,28.0,71.8,,,1.389
+panorama,three,half,0 to 10 m,terrain,55,38.0,69.1,,,1.537
+panorama,three,half,0 to 10 m,"terrain, sky rule",55,39.0,70.9,,,1.496
+panorama,three,half,0 to 10 m,earlier images,55,29.0,52.7,,,2.062
+panorama,three,half,0 to 10 m,earlier pipeline,55,43.0,78.2,,,1.084
+panorama,three,half,0 to 10 m,new images,55,26.0,47.3,,,1.955
+panorama,three,half,0 to 10 m,Galatea2,55,43.0,78.2,,,0.985
+panorama,three,half,10 to 20 m,terrain,76,52.0,68.4,,,1.452
+panorama,three,half,10 to 20 m,"terrain, sky rule",76,53.0,69.7,,,1.444
+panorama,three,half,10 to 20 m,earlier images,76,25.0,32.9,,,2.768
+panorama,three,half,10 to 20 m,earlier pipeline,76,56.0,73.7,,,1.113
+panorama,three,half,10 to 20 m,new images,76,27.0,35.5,,,2.758
+panorama,three,half,10 to 20 m,Galatea2,76,58.0,76.3,,,1.15
+panorama,three,gone,all,terrain,132,91.0,68.9,61.4,75.8,1.491
+panorama,three,gone,all,"terrain, sky rule",132,93.0,70.5,62.9,77.3,1.463
+panorama,three,gone,all,earlier images,132,116.0,87.9,81.8,93.2,0.623
+panorama,three,gone,all,earlier pipeline,132,122.0,92.4,87.9,96.2,0.339
+panorama,three,gone,all,new images,132,120.0,90.9,86.4,95.5,0.382
+panorama,three,gone,all,Galatea2,132,122.0,92.4,87.9,96.2,0.231
+panorama,three,gone,ground mare,terrain,33,19.0,57.6,,,1.753
+panorama,three,gone,ground mare,"terrain, sky rule",33,20.0,60.6,,,1.686
+panorama,three,gone,ground mare,earlier images,33,29.0,87.9,,,0.658
+panorama,three,gone,ground mare,earlier pipeline,33,28.0,84.8,,,0.56
+panorama,three,gone,ground mare,new images,33,32.0,97.0,,,0.281
+panorama,three,gone,ground mare,Galatea2,33,29.0,87.9,,,0.307
+panorama,three,gone,ground rolling,terrain,33,22.0,66.7,,,1.816
+panorama,three,gone,ground rolling,"terrain, sky rule",33,23.0,69.7,,,1.606
+panorama,three,gone,ground rolling,earlier images,33,29.0,87.9,,,0.667
+panorama,three,gone,ground rolling,earlier pipeline,33,30.0,90.9,,,0.493
+panorama,three,gone,ground rolling,new images,33,29.0,87.9,,,0.448
+panorama,three,gone,ground rolling,Galatea2,33,30.0,90.9,,,0.321
+panorama,three,gone,ground polar,terrain,66,50.0,75.8,,,1.197
+panorama,three,gone,ground polar,"terrain, sky rule",66,50.0,75.8,,,1.28
+panorama,three,gone,ground polar,earlier images,66,58.0,87.9,,,0.584
+panorama,three,gone,ground polar,earlier pipeline,66,64.0,97.0,,,0.152
+panorama,three,gone,ground polar,new images,66,59.0,89.4,,,0.399
+panorama,three,gone,ground polar,Galatea2,66,63.0,95.5,,,0.148
+panorama,three,gone,Sun same,terrain,48,35.0,72.9,,,1.302
+panorama,three,gone,Sun same,"terrain, sky rule",48,36.0,75.0,,,1.291
+panorama,three,gone,Sun same,earlier images,48,42.0,87.5,,,0.569
+panorama,three,gone,Sun same,earlier pipeline,48,44.0,91.7,,,0.389
+panorama,three,gone,Sun same,new images,48,44.0,91.7,,,0.369
+panorama,three,gone,Sun same,Galatea2,48,45.0,93.8,,,0.246
+panorama,three,gone,Sun day,terrain,45,28.0,62.2,,,1.76
+panorama,three,gone,Sun day,"terrain, sky rule",45,27.0,60.0,,,1.784
+panorama,three,gone,Sun day,earlier images,45,38.0,84.4,,,0.876
+panorama,three,gone,Sun day,earlier pipeline,45,40.0,88.9,,,0.449
+panorama,three,gone,Sun day,new images,45,39.0,86.7,,,0.433
+panorama,three,gone,Sun day,Galatea2,45,42.0,93.3,,,0.231
+panorama,three,gone,Sun any,terrain,39,28.0,71.8,,,1.413
+panorama,three,gone,Sun any,"terrain, sky rule",39,30.0,76.9,,,1.304
+panorama,three,gone,Sun any,earlier images,39,36.0,92.3,,,0.399
+panorama,three,gone,Sun any,earlier pipeline,39,38.0,97.4,,,0.152
+panorama,three,gone,Sun any,new images,39,37.0,94.9,,,0.339
+panorama,three,gone,Sun any,Galatea2,39,35.0,89.7,,,0.213
+panorama,three,gone,0 to 10 m,terrain,55,38.0,69.1,,,1.537
+panorama,three,gone,0 to 10 m,"terrain, sky rule",55,39.0,70.9,,,1.496
+panorama,three,gone,0 to 10 m,earlier images,55,48.0,87.3,,,0.665
+panorama,three,gone,0 to 10 m,earlier pipeline,55,51.0,92.7,,,0.3
+panorama,three,gone,0 to 10 m,new images,55,50.0,90.9,,,0.394
+panorama,three,gone,0 to 10 m,Galatea2,55,51.0,92.7,,,0.202
+panorama,three,gone,10 to 20 m,terrain,76,52.0,68.4,,,1.452
+panorama,three,gone,10 to 20 m,"terrain, sky rule",76,53.0,69.7,,,1.444
+panorama,three,gone,10 to 20 m,earlier images,76,67.0,88.2,,,0.599
+panorama,three,gone,10 to 20 m,earlier pipeline,76,70.0,92.1,,,0.372
+panorama,three,gone,10 to 20 m,new images,76,69.0,90.8,,,0.377
+panorama,three,gone,10 to 20 m,Galatea2,76,70.0,92.1,,,0.255
+panorama,six,all,all,terrain,132,106.0,80.3,73.5,86.4,0.943
+panorama,six,all,all,"terrain, sky rule",132,106.0,80.3,73.5,86.4,0.95
+panorama,six,all,all,earlier images,132,115.0,87.1,81.1,92.4,0.641
+panorama,six,all,all,earlier pipeline,132,126.0,95.5,91.7,98.5,0.132
+panorama,six,all,all,new images,132,117.0,88.6,83.3,93.2,0.474
+panorama,six,all,all,Galatea2,132,128.0,97.0,93.9,99.2,0.135
+panorama,six,all,ground mare,terrain,33,23.0,69.7,,,1.283
+panorama,six,all,ground mare,"terrain, sky rule",33,23.0,69.7,,,1.277
+panorama,six,all,ground mare,earlier images,33,29.0,87.9,,,0.393
+panorama,six,all,ground mare,earlier pipeline,33,31.0,93.9,,,0.175
+panorama,six,all,ground mare,new images,33,30.0,90.9,,,0.303
+panorama,six,all,ground mare,Galatea2,33,31.0,93.9,,,0.167
+panorama,six,all,ground rolling,terrain,33,24.0,72.7,,,1.264
+panorama,six,all,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.115
+panorama,six,all,ground rolling,earlier images,33,31.0,93.9,,,0.392
+panorama,six,all,ground rolling,earlier pipeline,33,32.0,97.0,,,0.056
+panorama,six,all,ground rolling,new images,33,32.0,97.0,,,0.273
+panorama,six,all,ground rolling,Galatea2,33,33.0,100.0,,,0.015
+panorama,six,all,ground polar,terrain,66,59.0,89.4,,,0.612
+panorama,six,all,ground polar,"terrain, sky rule",66,59.0,89.4,,,0.704
+panorama,six,all,ground polar,earlier images,66,55.0,83.3,,,0.89
+panorama,six,all,ground polar,earlier pipeline,66,63.0,95.5,,,0.148
+panorama,six,all,ground polar,new images,66,55.0,83.3,,,0.66
+panorama,six,all,ground polar,Galatea2,66,64.0,97.0,,,0.18
+panorama,six,all,Sun same,terrain,48,40.0,83.3,,,0.857
+panorama,six,all,Sun same,"terrain, sky rule",48,40.0,83.3,,,0.883
+panorama,six,all,Sun same,earlier images,48,43.0,89.6,,,0.457
+panorama,six,all,Sun same,earlier pipeline,48,47.0,97.9,,,0.106
+panorama,six,all,Sun same,new images,48,44.0,91.7,,,0.297
+panorama,six,all,Sun same,Galatea2,48,48.0,100.0,,,0.031
+panorama,six,all,Sun day,terrain,45,33.0,73.3,,,1.262
+panorama,six,all,Sun day,"terrain, sky rule",45,33.0,73.3,,,1.24
+panorama,six,all,Sun day,earlier images,45,40.0,88.9,,,0.494
+panorama,six,all,Sun day,earlier pipeline,45,43.0,95.6,,,0.146
+panorama,six,all,Sun day,new images,45,41.0,91.1,,,0.33
+panorama,six,all,Sun day,Galatea2,45,42.0,93.3,,,0.212
+panorama,six,all,Sun any,terrain,39,33.0,84.6,,,0.68
+panorama,six,all,Sun any,"terrain, sky rule",39,33.0,84.6,,,0.699
+panorama,six,all,Sun any,earlier images,39,32.0,82.1,,,1.037
+panorama,six,all,Sun any,earlier pipeline,39,36.0,92.3,,,0.148
+panorama,six,all,Sun any,new images,39,32.0,82.1,,,0.858
+panorama,six,all,Sun any,Galatea2,39,38.0,97.4,,,0.176
+panorama,six,all,0 to 10 m,terrain,55,46.0,83.6,,,0.914
+panorama,six,all,0 to 10 m,"terrain, sky rule",55,46.0,83.6,,,0.849
+panorama,six,all,0 to 10 m,earlier images,55,51.0,92.7,,,0.338
+panorama,six,all,0 to 10 m,earlier pipeline,55,53.0,96.4,,,0.081
+panorama,six,all,0 to 10 m,new images,55,52.0,94.5,,,0.187
+panorama,six,all,0 to 10 m,Galatea2,55,55.0,100.0,,,0.035
+panorama,six,all,10 to 20 m,terrain,76,59.0,77.6,,,0.956
+panorama,six,all,10 to 20 m,"terrain, sky rule",76,59.0,77.6,,,1.009
+panorama,six,all,10 to 20 m,earlier images,76,63.0,82.9,,,0.868
+panorama,six,all,10 to 20 m,earlier pipeline,76,72.0,94.7,,,0.17
+panorama,six,all,10 to 20 m,new images,76,64.0,84.2,,,0.688
+panorama,six,all,10 to 20 m,Galatea2,76,72.0,94.7,,,0.21
+panorama,six,half,all,terrain,132,106.0,80.3,73.5,86.4,0.943
+panorama,six,half,all,"terrain, sky rule",132,106.0,80.3,73.5,86.4,0.95
+panorama,six,half,all,earlier images,132,50.0,37.9,30.3,46.2,2.37
+panorama,six,half,all,earlier pipeline,132,111.0,84.1,78.0,90.2,0.65
+panorama,six,half,all,new images,132,52.0,39.4,31.1,47.7,2.352
+panorama,six,half,all,Galatea2,132,116.0,87.9,82.6,93.2,0.654
+panorama,six,half,ground mare,terrain,33,23.0,69.7,,,1.283
+panorama,six,half,ground mare,"terrain, sky rule",33,23.0,69.7,,,1.277
+panorama,six,half,ground mare,earlier images,33,13.0,39.4,,,2.078
+panorama,six,half,ground mare,earlier pipeline,33,27.0,81.8,,,0.789
+panorama,six,half,ground mare,new images,33,12.0,36.4,,,2.183
+panorama,six,half,ground mare,Galatea2,33,27.0,81.8,,,0.83
+panorama,six,half,ground rolling,terrain,33,24.0,72.7,,,1.264
+panorama,six,half,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.115
+panorama,six,half,ground rolling,earlier images,33,12.0,36.4,,,2.224
+panorama,six,half,ground rolling,earlier pipeline,33,28.0,84.8,,,0.572
+panorama,six,half,ground rolling,new images,33,14.0,42.4,,,2.167
+panorama,six,half,ground rolling,Galatea2,33,30.0,90.9,,,0.531
+panorama,six,half,ground polar,terrain,66,59.0,89.4,,,0.612
+panorama,six,half,ground polar,"terrain, sky rule",66,59.0,89.4,,,0.704
+panorama,six,half,ground polar,earlier images,66,25.0,37.9,,,2.589
+panorama,six,half,ground polar,earlier pipeline,66,56.0,84.8,,,0.618
+panorama,six,half,ground polar,new images,66,26.0,39.4,,,2.529
+panorama,six,half,ground polar,Galatea2,66,59.0,89.4,,,0.628
+panorama,six,half,Sun same,terrain,48,40.0,83.3,,,0.857
+panorama,six,half,Sun same,"terrain, sky rule",48,40.0,83.3,,,0.883
+panorama,six,half,Sun same,earlier images,48,18.0,37.5,,,2.161
+panorama,six,half,Sun same,earlier pipeline,48,44.0,91.7,,,0.418
+panorama,six,half,Sun same,new images,48,19.0,39.6,,,2.047
+panorama,six,half,Sun same,Galatea2,48,45.0,93.8,,,0.343
+panorama,six,half,Sun day,terrain,45,33.0,73.3,,,1.262
+panorama,six,half,Sun day,"terrain, sky rule",45,33.0,73.3,,,1.24
+panorama,six,half,Sun day,earlier images,45,18.0,40.0,,,2.271
+panorama,six,half,Sun day,earlier pipeline,45,35.0,77.8,,,0.876
+panorama,six,half,Sun day,new images,45,19.0,42.2,,,2.223
+panorama,six,half,Sun day,Galatea2,45,36.0,80.0,,,0.996
+panorama,six,half,Sun any,terrain,39,33.0,84.6,,,0.68
+panorama,six,half,Sun any,"terrain, sky rule",39,33.0,84.6,,,0.699
+panorama,six,half,Sun any,earlier images,39,14.0,35.9,,,2.742
+panorama,six,half,Sun any,earlier pipeline,39,32.0,82.1,,,0.674
+panorama,six,half,Sun any,new images,39,14.0,35.9,,,2.876
+panorama,six,half,Sun any,Galatea2,39,35.0,89.7,,,0.641
+panorama,six,half,0 to 10 m,terrain,55,46.0,83.6,,,0.914
+panorama,six,half,0 to 10 m,"terrain, sky rule",55,46.0,83.6,,,0.849
+panorama,six,half,0 to 10 m,earlier images,55,28.0,50.9,,,1.747
+panorama,six,half,0 to 10 m,earlier pipeline,55,48.0,87.3,,,0.527
+panorama,six,half,0 to 10 m,new images,55,28.0,50.9,,,1.717
+panorama,six,half,0 to 10 m,Galatea2,55,50.0,90.9,,,0.447
+panorama,six,half,10 to 20 m,terrain,76,59.0,77.6,,,0.956
+panorama,six,half,10 to 20 m,"terrain, sky rule",76,59.0,77.6,,,1.009
+panorama,six,half,10 to 20 m,earlier images,76,22.0,28.9,,,2.814
+panorama,six,half,10 to 20 m,earlier pipeline,76,62.0,81.6,,,0.731
+panorama,six,half,10 to 20 m,new images,76,24.0,31.6,,,2.805
+panorama,six,half,10 to 20 m,Galatea2,76,65.0,85.5,,,0.797
+panorama,six,gone,all,terrain,132,106.0,80.3,73.5,86.4,0.943
+panorama,six,gone,all,"terrain, sky rule",132,106.0,80.3,73.5,86.4,0.95
+panorama,six,gone,all,earlier images,132,115.0,87.1,81.1,92.4,0.506
+panorama,six,gone,all,earlier pipeline,132,124.0,93.9,89.4,97.7,0.228
+panorama,six,gone,all,new images,132,121.0,91.7,87.1,96.2,0.311
+panorama,six,gone,all,Galatea2,132,129.0,97.7,95.5,100.0,0.123
+panorama,six,gone,ground mare,terrain,33,23.0,69.7,,,1.283
+panorama,six,gone,ground mare,"terrain, sky rule",33,23.0,69.7,,,1.277
+panorama,six,gone,ground mare,earlier images,33,31.0,93.9,,,0.511
+panorama,six,gone,ground mare,earlier pipeline,33,31.0,93.9,,,0.431
+panorama,six,gone,ground mare,new images,33,32.0,97.0,,,0.189
+panorama,six,gone,ground mare,Galatea2,33,32.0,97.0,,,0.187
+panorama,six,gone,ground rolling,terrain,33,24.0,72.7,,,1.264
+panorama,six,gone,ground rolling,"terrain, sky rule",33,24.0,72.7,,,1.115
+panorama,six,gone,ground rolling,earlier images,33,28.0,84.8,,,0.57
+panorama,six,gone,ground rolling,earlier pipeline,33,29.0,87.9,,,0.325
+panorama,six,gone,ground rolling,new images,33,29.0,87.9,,,0.361
+panorama,six,gone,ground rolling,Galatea2,33,31.0,93.9,,,0.153
+panorama,six,gone,ground polar,terrain,66,59.0,89.4,,,0.612
+panorama,six,gone,ground polar,"terrain, sky rule",66,59.0,89.4,,,0.704
+panorama,six,gone,ground polar,earlier images,66,56.0,84.8,,,0.471
+panorama,six,gone,ground polar,earlier pipeline,66,64.0,97.0,,,0.078
+panorama,six,gone,ground polar,new images,66,60.0,90.9,,,0.347
+panorama,six,gone,ground polar,Galatea2,66,66.0,100.0,,,0.075
+panorama,six,gone,Sun same,terrain,48,40.0,83.3,,,0.857
+panorama,six,gone,Sun same,"terrain, sky rule",48,40.0,83.3,,,0.883
+panorama,six,gone,Sun same,earlier images,48,44.0,91.7,,,0.47
+panorama,six,gone,Sun same,earlier pipeline,48,45.0,93.8,,,0.218
+panorama,six,gone,Sun same,new images,48,43.0,89.6,,,0.349
+panorama,six,gone,Sun same,Galatea2,48,46.0,95.8,,,0.135
+panorama,six,gone,Sun day,terrain,45,33.0,73.3,,,1.262
+panorama,six,gone,Sun day,"terrain, sky rule",45,33.0,73.3,,,1.24
+panorama,six,gone,Sun day,earlier images,45,36.0,80.0,,,0.708
+panorama,six,gone,Sun day,earlier pipeline,45,41.0,91.1,,,0.374
+panorama,six,gone,Sun day,new images,45,41.0,91.1,,,0.321
+panorama,six,gone,Sun day,Galatea2,45,44.0,97.8,,,0.166
+panorama,six,gone,Sun any,terrain,39,33.0,84.6,,,0.68
+panorama,six,gone,Sun any,"terrain, sky rule",39,33.0,84.6,,,0.699
+panorama,six,gone,Sun any,earlier images,39,35.0,89.7,,,0.317
+panorama,six,gone,Sun any,earlier pipeline,39,38.0,97.4,,,0.073
+panorama,six,gone,Sun any,new images,39,37.0,94.9,,,0.252
+panorama,six,gone,Sun any,Galatea2,39,39.0,100.0,,,0.057
+panorama,six,gone,0 to 10 m,terrain,55,46.0,83.6,,,0.914
+panorama,six,gone,0 to 10 m,"terrain, sky rule",55,46.0,83.6,,,0.849
+panorama,six,gone,0 to 10 m,earlier images,55,47.0,85.5,,,0.45
+panorama,six,gone,0 to 10 m,earlier pipeline,55,53.0,96.4,,,0.128
+panorama,six,gone,0 to 10 m,new images,55,50.0,90.9,,,0.339
+panorama,six,gone,0 to 10 m,Galatea2,55,54.0,98.2,,,0.085
+panorama,six,gone,10 to 20 m,terrain,76,59.0,77.6,,,0.956
+panorama,six,gone,10 to 20 m,"terrain, sky rule",76,59.0,77.6,,,1.009
+panorama,six,gone,10 to 20 m,earlier images,76,67.0,88.2,,,0.549
+panorama,six,gone,10 to 20 m,earlier pipeline,76,70.0,92.1,,,0.302
+panorama,six,gone,10 to 20 m,new images,76,70.0,92.1,,,0.293
+panorama,six,gone,10 to 20 m,Galatea2,76,74.0,97.4,,,0.151

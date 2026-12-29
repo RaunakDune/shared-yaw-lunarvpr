@@ -42,9 +42,10 @@ for name in ('test','film'):
             if kind=='documents':sets={'all':[np.arange(N)]};plain,sky=(lambda i:terrain(t[key+'_plain'][i],be,z_)),(lambda i:terrain(t[key+'_sky'][i],be,z_))
             else:sets={'six':[np.arange(N) if N<=6 else np.unique(np.rint(np.arange(6)*N/6).astype(int))]};plain,sky=(lambda i:terrain(t[key+'_plain_six'][None],be,z_)),(lambda i:terrain(t[key+'_sky_six'][None],be,z_))
             if film and kind=='documents':
-                r=np.random.default_rng([884000,int(b)]);sets['six']=[np.arange(N)] if N<=6 else [np.sort(r.choice(N,6,replace=False)) for _ in range(200)][:12]
+                r=np.random.default_rng([884000,int(b)]);sets['six']=[np.arange(N)] if N<=6 else [np.sort(r.choice(N,6,replace=False)) for _ in range(200)]
             for v,D in sets.items():
-                if kind=='documents' and v=='six' and len(D)>1:continue          # draws of the report are checked with all photographs only
+                if len(D)>1:          # 200 random choices: the image term is a sum over photographs
+                    a,b_,c,p=P_['images'];one=np.array([photos(cos[:,[i]],old,yaw[[i]],[0],sun[[i]],be,w[[i]],own,P,a*6**-p,b_,c) for i in range(N)]);f=P_['terrain sky'];h=[win(P_['both'][0]*f[0]*6**-f[1]*sky(i)+P_['both'][1]*cap(one[i].sum(0),P_['miss']),j) for i in D];n+=1;miss+=abs(np.mean(h)-float(rows[kind,v,'all',b,j]['hit both']))>1e-3;continue
                 i=D[0];m=len(i);a,b_,c,p=P_['images'];I=cap(photos(cos[:,i],old,yaw[i],g[i],sun[i],be,w[i],own,P,a*m**-p,b_,c),P_['miss']);f=P_['terrain sky'];S=P_['both'][0]*f[0]*m**-f[1]*sky(i)+P_['both'][1]*I;lab='single' if kind=='documents' else 'six';e=O['single' if lab=='single' else 'view'];E=photos(co[:,i],old,yaw[i],g[i],sun[i],be,np.ones(m),own,P,e[0]/m,e[1],e[2]);q=(6/m)**.5 if lab=='single' else 1.;o=O['output'];Z=o[f'separate {lab}']['T']*q*plain(i)+o[f'separate {lab}']['I']*E
                 r=rows[kind,v,'all',b,j]
                 for lab_,s in (('both',S),('earlier both',Z),('terrain',o[f'terrain {lab}']['T']*q*plain(i))):n+=1;miss+=win(s,j)!=float(r['hit '+lab_]);worst=max(worst,abs(bits(s,j)-float(r['bits '+lab_])))

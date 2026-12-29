@@ -1,0 +1,127 @@
+new,photographs,old_photographs,method,against,cases,points,low,high,bits,bits_low,bits_high
+documents,one,all,Galatea2,terrain,132,29.3,25.7,33.1,-0.983,-1.136,-0.83
+documents,one,all,Galatea2,earlier pipeline,132,11.6,8.5,14.7,-3.785,-4.282,-3.305
+documents,one,all,Galatea2,"terrain, sky rule",132,32.3,28.9,35.9,-0.922,-1.058,-0.783
+documents,one,all,Galatea2,new images,132,2.4,1.1,3.8,-0.124,-0.184,-0.068
+documents,one,all,new images,earlier images,132,11.5,8.4,14.6,-4.499,-5.066,-3.947
+documents,one,all,"terrain, sky rule",terrain,132,-3.0,-4.2,-2.0,-0.061,-0.112,-0.012
+documents,one,all,earlier pipeline,terrain,132,17.7,14.3,21.2,2.801,2.249,3.37
+documents,one,half,Galatea2,terrain,132,10.5,7.5,13.7,-0.274,-0.414,-0.128
+documents,one,half,Galatea2,earlier pipeline,132,1.9,-0.5,4.1,-2.438,-2.914,-1.978
+documents,one,half,Galatea2,"terrain, sky rule",132,13.6,10.7,16.6,-0.213,-0.345,-0.075
+documents,one,half,Galatea2,new images,132,9.1,6.7,11.5,-0.261,-0.337,-0.188
+documents,one,half,new images,earlier images,132,2.1,0.1,4.0,-2.925,-3.467,-2.401
+documents,one,half,"terrain, sky rule",terrain,132,-3.0,-4.2,-2.0,-0.061,-0.112,-0.012
+documents,one,half,earlier pipeline,terrain,132,8.7,5.6,11.8,2.164,1.636,2.716
+documents,one,gone,Galatea2,terrain,132,48.8,45.2,52.2,-1.378,-1.491,-1.262
+documents,one,gone,Galatea2,earlier pipeline,132,19.9,16.8,23.0,-1.218,-1.458,-0.985
+documents,one,gone,Galatea2,"terrain, sky rule",132,51.8,48.3,55.3,-1.317,-1.415,-1.214
+documents,one,gone,Galatea2,new images,132,9.5,7.3,11.7,-0.298,-0.367,-0.23
+documents,one,gone,new images,earlier images,132,17.3,13.7,20.8,-1.548,-1.831,-1.266
+documents,one,gone,"terrain, sky rule",terrain,132,-3.0,-4.2,-2.0,-0.061,-0.112,-0.012
+documents,one,gone,earlier pipeline,terrain,132,28.9,25.6,32.2,-0.159,-0.45,0.147
+documents,three,all,Galatea2,terrain,132,31.7,27.3,36.0,-1.367,-1.564,-1.172
+documents,three,all,Galatea2,earlier pipeline,132,17.0,13.3,20.8,-1.615,-1.982,-1.268
+documents,three,all,Galatea2,"terrain, sky rule",132,33.1,28.8,37.3,-1.278,-1.449,-1.103
+documents,three,all,Galatea2,new images,132,5.4,3.1,8.0,-0.225,-0.32,-0.133
+documents,three,all,new images,earlier images,132,19.8,15.5,24.1,-2.112,-2.554,-1.691
+documents,three,all,"terrain, sky rule",terrain,132,-1.4,-3.3,0.4,-0.09,-0.166,-0.012
+documents,three,all,earlier pipeline,terrain,132,14.6,10.0,19.4,0.248,-0.158,0.676
+documents,three,half,Galatea2,terrain,132,10.2,6.7,13.8,-0.34,-0.54,-0.131
+documents,three,half,Galatea2,earlier pipeline,132,13.0,9.1,17.0,-1.956,-2.418,-1.522
+documents,three,half,Galatea2,"terrain, sky rule",132,11.6,8.1,15.2,-0.25,-0.439,-0.053
+documents,three,half,Galatea2,new images,132,22.8,17.9,27.9,-0.663,-0.804,-0.525
+documents,three,half,new images,earlier images,132,14.3,10.4,18.3,-2.441,-2.994,-1.921
+documents,three,half,"terrain, sky rule",terrain,132,-1.4,-3.3,0.4,-0.09,-0.166,-0.012
+documents,three,half,earlier pipeline,terrain,132,-2.8,-6.9,1.4,1.617,1.101,2.165
+documents,three,gone,Galatea2,terrain,132,43.4,39.1,47.6,-1.777,-1.949,-1.598
+documents,three,gone,Galatea2,earlier pipeline,132,-0.7,-3.3,1.9,0.117,-0.009,0.231
+documents,three,gone,Galatea2,"terrain, sky rule",132,44.8,40.5,49.1,-1.687,-1.844,-1.524
+documents,three,gone,Galatea2,new images,132,6.2,3.7,8.8,-0.278,-0.353,-0.203
+documents,three,gone,new images,earlier images,132,-4.2,-7.8,-0.7,0.27,0.104,0.421
+documents,three,gone,"terrain, sky rule",terrain,132,-1.4,-3.3,0.4,-0.09,-0.166,-0.012
+documents,three,gone,earlier pipeline,terrain,132,44.1,40.0,48.1,-1.894,-2.112,-1.652
+documents,six,all,Galatea2,terrain,132,28.2,23.0,33.4,-1.373,-1.614,-1.131
+documents,six,all,Galatea2,earlier pipeline,132,18.6,13.3,23.9,-1.07,-1.394,-0.768
+documents,six,all,Galatea2,"terrain, sky rule",132,25.6,20.6,30.7,-1.155,-1.371,-0.936
+documents,six,all,Galatea2,new images,132,7.7,4.5,11.1,-0.279,-0.418,-0.14
+documents,six,all,new images,earlier images,132,22.2,16.3,28.0,-1.617,-2.019,-1.241
+documents,six,all,"terrain, sky rule",terrain,132,2.6,0.2,5.1,-0.218,-0.314,-0.122
+documents,six,all,earlier pipeline,terrain,132,9.6,4.0,15.3,-0.303,-0.663,0.089
+documents,six,half,Galatea2,terrain,132,7.5,3.3,11.8,-0.331,-0.591,-0.053
+documents,six,half,Galatea2,earlier pipeline,132,20.7,15.6,25.9,-2.068,-2.55,-1.615
+documents,six,half,Galatea2,"terrain, sky rule",132,4.9,0.8,9.1,-0.114,-0.355,0.145
+documents,six,half,Galatea2,new images,132,34.4,28.1,40.7,-1.119,-1.352,-0.895
+documents,six,half,new images,earlier images,132,19.5,14.3,24.8,-2.717,-3.305,-2.161
+documents,six,half,"terrain, sky rule",terrain,132,2.6,0.2,5.1,-0.218,-0.314,-0.122
+documents,six,half,earlier pipeline,terrain,132,-13.2,-18.9,-7.7,1.737,1.197,2.312
+documents,six,gone,Galatea2,terrain,132,36.3,30.6,42.0,-1.697,-1.939,-1.446
+documents,six,gone,Galatea2,earlier pipeline,132,-1.8,-3.8,0.2,0.112,0.047,0.178
+documents,six,gone,Galatea2,"terrain, sky rule",132,33.7,28.3,39.2,-1.48,-1.715,-1.24
+documents,six,gone,Galatea2,new images,132,4.0,1.8,6.4,-0.214,-0.306,-0.12
+documents,six,gone,new images,earlier images,132,-4.8,-8.3,-1.6,0.28,0.163,0.399
+documents,six,gone,"terrain, sky rule",terrain,132,2.6,0.2,5.1,-0.218,-0.314,-0.122
+documents,six,gone,earlier pipeline,terrain,132,38.1,32.6,43.6,-1.81,-2.059,-1.544
+documents,all,all,Galatea2,terrain,132,23.5,16.7,31.1,-1.173,-1.501,-0.836
+documents,all,all,Galatea2,earlier pipeline,132,12.9,6.1,20.5,-0.713,-1.037,-0.407
+documents,all,all,Galatea2,"terrain, sky rule",132,15.2,7.6,22.7,-0.825,-1.133,-0.513
+documents,all,all,Galatea2,new images,132,8.3,3.0,13.6,-0.286,-0.506,-0.073
+documents,all,all,new images,earlier images,132,27.3,18.9,35.6,-1.446,-1.835,-1.08
+documents,all,all,"terrain, sky rule",terrain,132,8.3,3.8,13.6,-0.348,-0.504,-0.19
+documents,all,all,earlier pipeline,terrain,132,10.6,2.3,18.9,-0.46,-0.827,-0.067
+documents,all,half,Galatea2,terrain,132,9.8,3.0,16.7,-0.329,-0.716,0.104
+documents,all,half,Galatea2,earlier pipeline,132,28.0,20.5,36.4,-2.075,-2.625,-1.551
+documents,all,half,Galatea2,"terrain, sky rule",132,1.5,-4.5,7.6,0.02,-0.336,0.419
+documents,all,half,Galatea2,new images,132,42.4,33.3,51.5,-1.691,-2.099,-1.304
+documents,all,half,new images,earlier images,132,25.8,18.2,33.3,-2.888,-3.521,-2.283
+documents,all,half,"terrain, sky rule",terrain,132,8.3,3.8,13.6,-0.348,-0.504,-0.19
+documents,all,half,earlier pipeline,terrain,132,-18.2,-26.5,-9.8,1.746,1.185,2.355
+documents,all,gone,Galatea2,terrain,132,31.1,23.5,38.6,-1.452,-1.783,-1.117
+documents,all,gone,Galatea2,earlier pipeline,132,-0.8,-3.0,1.5,0.07,-0.002,0.163
+documents,all,gone,Galatea2,"terrain, sky rule",132,22.7,15.9,29.5,-1.104,-1.438,-0.768
+documents,all,gone,Galatea2,new images,132,4.5,0.8,8.3,-0.19,-0.338,-0.056
+documents,all,gone,new images,earlier images,132,-4.5,-8.3,-0.8,0.229,0.092,0.39
+documents,all,gone,"terrain, sky rule",terrain,132,8.3,3.8,13.6,-0.348,-0.504,-0.19
+documents,all,gone,earlier pipeline,terrain,132,31.8,24.2,39.4,-1.522,-1.835,-1.211
+panorama,three,all,Galatea2,terrain,132,25.8,18.2,33.3,-1.29,-1.564,-1.03
+panorama,three,all,Galatea2,earlier pipeline,132,0.0,-4.5,4.5,-0.038,-0.145,0.055
+panorama,three,all,Galatea2,"terrain, sky rule",132,24.2,16.7,31.8,-1.262,-1.553,-0.982
+panorama,three,all,Galatea2,new images,132,8.3,3.0,14.4,-0.325,-0.484,-0.181
+panorama,three,all,new images,earlier images,132,2.3,-3.0,7.6,-0.157,-0.332,0.004
+panorama,three,all,"terrain, sky rule",terrain,132,1.5,-1.5,5.3,-0.028,-0.142,0.082
+panorama,three,all,earlier pipeline,terrain,132,25.8,18.2,33.3,-1.252,-1.539,-0.979
+panorama,three,half,Galatea2,terrain,132,8.3,2.3,14.4,-0.415,-0.654,-0.17
+panorama,three,half,Galatea2,earlier pipeline,132,1.5,-3.8,6.8,-0.028,-0.257,0.206
+panorama,three,half,Galatea2,"terrain, sky rule",132,6.8,1.5,12.9,-0.387,-0.599,-0.174
+panorama,three,half,Galatea2,new images,132,37.1,27.3,47.0,-1.348,-1.698,-0.999
+panorama,three,half,new images,earlier images,132,-0.8,-4.5,3.0,-0.05,-0.239,0.131
+panorama,three,half,"terrain, sky rule",terrain,132,1.5,-1.5,5.3,-0.028,-0.142,0.082
+panorama,three,half,earlier pipeline,terrain,132,6.8,0.0,13.6,-0.386,-0.652,-0.118
+panorama,three,gone,Galatea2,terrain,132,23.5,16.7,31.1,-1.26,-1.502,-1.033
+panorama,three,gone,Galatea2,earlier pipeline,132,0.0,-5.3,5.3,-0.108,-0.217,-0.009
+panorama,three,gone,Galatea2,"terrain, sky rule",132,22.0,15.2,28.8,-1.232,-1.488,-0.988
+panorama,three,gone,Galatea2,new images,132,1.5,-3.8,6.8,-0.151,-0.256,-0.05
+panorama,three,gone,new images,earlier images,132,3.0,-2.3,8.3,-0.242,-0.384,-0.111
+panorama,three,gone,"terrain, sky rule",terrain,132,1.5,-1.5,5.3,-0.028,-0.142,0.082
+panorama,three,gone,earlier pipeline,terrain,132,23.5,16.7,31.1,-1.152,-1.399,-0.916
+panorama,six,all,Galatea2,terrain,132,16.7,10.6,22.7,-0.808,-1.043,-0.587
+panorama,six,all,Galatea2,earlier pipeline,132,1.5,-1.5,5.3,0.004,-0.087,0.106
+panorama,six,all,Galatea2,"terrain, sky rule",132,16.7,10.6,22.7,-0.815,-1.052,-0.597
+panorama,six,all,Galatea2,new images,132,8.3,3.0,13.6,-0.339,-0.542,-0.154
+panorama,six,all,new images,earlier images,132,1.5,-1.5,4.5,-0.167,-0.314,-0.034
+panorama,six,all,"terrain, sky rule",terrain,132,0.0,0.0,0.0,0.007,-0.061,0.073
+panorama,six,all,earlier pipeline,terrain,132,15.2,8.3,22.0,-0.811,-1.065,-0.579
+panorama,six,half,Galatea2,terrain,132,7.6,2.3,12.9,-0.289,-0.486,-0.094
+panorama,six,half,Galatea2,earlier pipeline,132,3.8,0.0,7.6,0.004,-0.116,0.134
+panorama,six,half,Galatea2,"terrain, sky rule",132,7.6,2.3,12.9,-0.296,-0.475,-0.125
+panorama,six,half,Galatea2,new images,132,48.5,39.4,57.6,-1.698,-2.052,-1.353
+panorama,six,half,new images,earlier images,132,1.5,-2.3,5.3,-0.018,-0.177,0.131
+panorama,six,half,"terrain, sky rule",terrain,132,0.0,0.0,0.0,0.007,-0.061,0.073
+panorama,six,half,earlier pipeline,terrain,132,3.8,-2.3,9.8,-0.293,-0.494,-0.109
+panorama,six,gone,Galatea2,terrain,132,17.4,11.4,23.5,-0.82,-1.056,-0.604
+panorama,six,gone,Galatea2,earlier pipeline,132,3.8,0.0,7.6,-0.106,-0.202,-0.028
+panorama,six,gone,Galatea2,"terrain, sky rule",132,17.4,11.4,23.5,-0.828,-1.071,-0.603
+panorama,six,gone,Galatea2,new images,132,6.1,2.3,9.8,-0.188,-0.269,-0.113
+panorama,six,gone,new images,earlier images,132,4.5,0.0,9.1,-0.195,-0.319,-0.089
+panorama,six,gone,"terrain, sky rule",terrain,132,0.0,0.0,0.0,0.007,-0.061,0.073
+panorama,six,gone,earlier pipeline,terrain,132,13.6,7.6,19.7,-0.715,-0.953,-0.491

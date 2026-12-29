@@ -1,0 +1,14 @@
+ok   galatea2_224.pt is the frozen file
+ok   galatea2_322.pt is the frozen file
+ok   the new flat places are at least 100 km from every earlier one (116 km)
+ok   no training, development or calibration in the polar test regions
+ok   test, documents: 396 decisions of three methods agree
+ok      largest difference of the log loss 0.0001 bits
+ok   test, panorama: 396 decisions of three methods agree
+ok      largest difference of the log loss 0.0000 bits
+ok   film, documents: 204 decisions of three methods agree
+ok      largest difference of the log loss 0.0000 bits
+ok   film, panorama: 180 decisions of three methods agree
+ok      largest difference of the log loss 0.0001 bits
+ok   film: terrain and earlier pipeline repeat the published numbers of all 46 sets
+all checks passed

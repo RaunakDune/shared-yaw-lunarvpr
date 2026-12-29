@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Galatea2](galatea2/README.md) joins the terrain matcher with photographs from an earlier visit. Its image network is trained on simulated photographs with equipment, footprints, film and views without sky. From six documentation photographs it identified 84% of 132 new simulated places, against 56% for terrain alone and 65% for the pipeline of the last study. On 46 sets of Apollo documentation photographs that the last study had already scored, the share was 38%, against 22% for terrain. Most of that gain comes from a rule that recognizes photographs without sky, which alone reaches 34%. On 60 Apollo panoramas it identified 50, as many as terrain alone.
+
 [Terrain and earlier photographs together](revisit/README.md) identified 127 of 132 new simulated places from six photographs, against 92 for terrain alone and 122 for photographs alone. When only half of the places had been photographed before, the counts were 112, 92 and 66. The image network is SALAD tuned on simulated pairs of visits. On Apollo film the combination gained nothing over terrain.
 
 [Unused Apollo film](new_film/README.md) did not confirm the gain of the matcher for missing relief by the rule set before the test. On 47 sets of documentation photographs the chance to identify the station from six photographs was 27% with missing relief, 21% without it and 21% for the older matcher, and the intervals of both differences include zero. With all photographs the counts were 16, 11 and 9. More than half of these photographs show no sky.

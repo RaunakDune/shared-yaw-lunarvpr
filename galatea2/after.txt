@@ -1,0 +1,12 @@
+panorama: pub ranks the right station first for 20 of 43, chance 4.1
+panorama: ft2 ranks the right station first for 21 of 43, chance 4.1
+panorama: A ranks the right station first for 25 of 43, chance 4.1
+panorama: C ranks the right station first for 25 of 43, chance 4.1
+panorama: A+C ranks the right station first for 26 of 43, chance 4.1
+documents: pub ranks the right station first for 15 of 44, chance 4.1
+documents: ft2 ranks the right station first for 12 of 44, chance 4.1
+documents: A ranks the right station first for 18 of 44, chance 4.1
+documents: C ranks the right station first for 21 of 44, chance 4.1
+documents: A+C ranks the right station first for 19 of 44, chance 4.1
+documents: 820 photographs, terrain evidence from 820 before and 455 after the sky rule
+median weight of a photograph that passes the sky rule 1.91, of the others 1.11
