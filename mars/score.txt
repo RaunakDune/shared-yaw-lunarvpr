@@ -1,0 +1,24 @@
+41 returns, 323 panoramas, 3868 photographs. Ten wrong places each, at least 100 m away. Chance 9%.
+SALAD as published
+   heading unknown one  photographs:  17.2 of 41, 42% [35, 49]
+   heading unknown six  photographs:  25.0 of 41, 61% [46, 76]
+   heading unknown all  photographs:  26.0 of 41, 63% [49, 78]
+   heading known   one  photographs:  17.6 of 41, 43% [36, 51]
+   heading known   six  photographs:  25.0 of 41, 61% [46, 76]
+   heading known   all  photographs:  25.0 of 41, 61% [46, 76]
+network of ../revisit
+   heading unknown one  photographs:  20.9 of 41, 51% [44, 58]
+   heading unknown six  photographs:  31.0 of 41, 76% [61, 88]
+   heading unknown all  photographs:  32.0 of 41, 78% [66, 90]
+   heading known   one  photographs:  21.4 of 41, 52% [45, 59]
+   heading known   six  photographs:  31.0 of 41, 76% [61, 88]
+   heading known   all  photographs:  31.0 of 41, 76% [61, 88]
+Galatea2, both networks
+   heading unknown one  photographs:  24.5 of 41, 60% [53, 67]
+   heading unknown six  photographs:  35.0 of 41, 85% [73, 95]
+   heading unknown all  photographs:  34.0 of 41, 83% [71, 93]
+   heading known   one  photographs:  24.6 of 41, 60% [52, 68]
+   heading known   six  photographs:  34.0 of 41, 83% [71, 93]
+   heading known   all  photographs:  34.0 of 41, 83% [71, 93]
+Galatea2 less SALAD as published, six photographs, heading unknown: +24 points [7, 41]
+largest cosine of a new photograph with the old ones of a wrong place, mean: 0.570

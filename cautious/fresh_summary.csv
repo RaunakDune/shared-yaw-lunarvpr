@@ -1,0 +1,21 @@
+part,cases,hit terrain,open with old,bits terrain,open with new,open without old,hit old images,bits old images,open without new,hit new images,open bits new less open bits old,open both old,bits new images,open both new,silence,hit Galatea2,open new less old,bits Galatea2,hit new Galatea2,bits new Galatea2,open bits old,open bits new,elsewhere old,elsewhere new,hit new Galatea2 less hit Galatea2,hit new Galatea2 less hit terrain,bits new Galatea2 less bits Galatea2,bits new images less bits old images
+"at stations, one",11,2.025,,3.194,,,3.175,2.649,,3.35,,,3.088,,,3.7,,2.531,4.125,2.81,3.349,4.194,0.313,0.545,"3.86 [-3.86, 12.95]","19.09 [7.05, 34.55]","0.28 [0.09, 0.48]","0.44 [0.26, 0.62]"
+"on the way, at least 150 m from a station, one",32,,,,,,,,,,"-2.43 [-3.66, -1.54]",,,,,,,,,,3.285,0.852,0.212,0.555,,,,
+"open: fresh film, at least 150 m from a station, one",43,,3.349,,4.194,3.285,,,0.852,,,3.317,,2.523,2.786,,"-0.79 [-1.44, -0.31]",,,,,,,,,,,
+"on the way, all ways, one",38,,,,,,,,,,"-2.60 [-3.69, -1.73]",,,,,,,,,,3.451,0.849,0.199,0.556,,,,
+"open: fresh film, all ways, one",49,,3.349,,4.194,3.451,,,0.849,,,3.4,,2.522,2.786,,"-0.88 [-1.46, -0.40]",,,,,,,,,,,
+"at stations, three",11,3.95,,2.771,,,4.375,2.398,,4.5,,,2.728,,,6.0,,2.157,5.975,2.275,3.035,3.758,0.262,0.515,"-0.23 [-8.64, 6.59]","18.41 [5.68, 37.05]","0.12 [-0.21, 0.45]","0.33 [-0.00, 0.66]"
+"on the way, at least 150 m from a station, three",32,,,,,,,,,,"-3.74 [-5.90, -2.25]",,,,,,,,,,4.633,0.894,0.176,0.541,,,,
+"open: fresh film, at least 150 m from a station, three",43,,3.035,,3.758,4.633,,,0.894,,,3.834,,2.326,2.786,,"-1.51 [-2.59, -0.71]",,,,,,,,,,,
+"on the way, all ways, three",38,,,,,,,,,,"-4.03 [-5.87, -2.56]",,,,,,,,,,4.921,0.886,0.16,0.543,,,,
+"open: fresh film, all ways, three",49,,3.035,,3.758,4.921,,,0.886,,,3.978,,2.322,2.786,,"-1.66 [-2.63, -0.86]",,,,,,,,,,,
+"at stations, six",11,5.22,,2.478,,,4.66,2.567,,4.33,,,2.666,,,6.245,,2.155,6.145,2.01,3.22,3.667,0.237,0.505,"-0.91 [-5.36, 3.95]","8.41 [-3.36, 28.00]","-0.15 [-0.68, 0.31]","0.10 [-0.46, 0.62]"
+"on the way, at least 150 m from a station, six",32,,,,,,,,,,"-5.12 [-8.02, -3.03]",,,,,,,,,,6.027,0.911,0.152,0.535,,,,
+"open: fresh film, at least 150 m from a station, six",43,,3.22,,3.667,6.027,,,0.911,,,4.623,,2.289,2.786,,"-2.33 [-3.85, -1.23]",,,,,,,,,,,
+"on the way, all ways, six",38,,,,,,,,,,"-5.45 [-7.94, -3.45]",,,,,,,,,,6.351,0.9,0.139,0.538,,,,
+"open: fresh film, all ways, six",49,,3.22,,3.667,6.351,,,0.9,,,4.785,,2.283,2.786,,"-2.50 [-3.81, -1.41]",,,,,,,,,,,
+"at stations, all",11,6.0,,2.318,,,4.0,3.428,,4.0,,,2.741,,,7.0,,2.601,7.0,1.751,4.086,3.729,0.218,0.5,"0.00 [0.00, 0.00]","9.09 [0.00, 27.27]","-0.85 [-2.44, 0.22]","-0.69 [-2.14, 0.45]"
+"on the way, at least 150 m from a station, all",32,,,,,,,,,,"-5.12 [-7.98, -3.06]",,,,,,,,,,6.027,0.911,0.152,0.535,,,,
+"open: fresh film, at least 150 m from a station, all",43,,4.086,,3.729,6.027,,,0.911,,,5.056,,2.32,2.786,,"-2.74 [-4.35, -1.49]",,,,,,,,,,,
+"on the way, all ways, all",38,,,,,,,,,,"-5.45 [-7.95, -3.45]",,,,,,,,,,6.351,0.9,0.139,0.538,,,,
+"open: fresh film, all ways, all",49,,4.086,,3.729,6.351,,,0.9,,,5.218,,2.315,2.786,,"-2.90 [-4.35, -1.67]",,,,,,,,,,,

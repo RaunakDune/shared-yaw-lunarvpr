@@ -1,0 +1,13 @@
+laboratory, share of the twelve sandboxes found by the weighted mean of the largest cosines
+  SALAD as published           other light, one 65%, other light, six 75%, other side, one 42%, other side, six 52%
+  network of ../revisit        other light, one 53%, other light, six 64%, other side, one 31%, other side, six 36%
+  both networks of Galatea2    other light, one 48%, other light, six 58%, other side, one 34%, other side, six 38%
+largest cosine of a new photograph with the old ones of one place, mean over all places that are not right
+  simulation, calibration ground, as rendered    0.304, spread 0.034
+  the same, mix                                  0.306, spread 0.039
+  the same, hard                                 0.346, spread 0.047
+  the same, wreck                                0.398, spread 0.052
+  known film                                     0.411, spread 0.070
+  fresh film at stations                         0.449, spread 0.080
+  fresh film on the way                          0.507, spread 0.053
+  laboratory, other side                         0.521

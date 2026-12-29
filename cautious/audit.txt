@@ -1,0 +1,12 @@
+ok   fresh documents clean, all photographs: 120 decisions, largest difference 0.0001
+ok   film documents clean, all photographs: 180 decisions, largest difference 0.0000
+ok   film panorama clean, six photographs: 206 decisions, largest difference 0.0001
+ok   polar documents clean, all photographs: 264 decisions, largest difference 0.0000
+ok   polar panorama clean, six photographs: 264 decisions, largest difference 0.0001
+ok   polar documents mix, all photographs: 264 decisions, largest difference 0.0001
+ok   laboratory: 1344 decisions, largest difference 0.0001
+ok   322 fresh photographs in 49 sets, none twice
+ok   98 fresh photographs were downloaded for ../new_film or stand in a published table of Apollo 12 camera positions and are in no set, result or figure
+ok   4300 photographs named in the files of earlier studies, 0 of them among the fresh ones []
+ok   no photograph of the 500 mm lens
+all checks passed

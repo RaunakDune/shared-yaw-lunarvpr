@@ -1,0 +1,55 @@
+known film documents, one, old photographs all             n  46   hit terrain 6.5  bits terrain 3.28  hit old images 12.0  bits old images 3.31  hit new images 11.8  bits new images 3.19  hit Galatea2 13.1  bits Galatea2 3.26  hit new Galatea2 12.0  bits new Galatea2 3.08  elsewhere old 0.44  elsewhere new 0.54
+      hit new Galatea2 less hit Galatea2: -2.28 [-4.95, 0.22] points
+      hit new Galatea2 less hit terrain: +12.01 [7.50, 16.74] points
+      bits new Galatea2 less bits Galatea2: -0.18 [-0.40, 0.04] 
+      bits new images less bits old images: -0.12 [-0.36, 0.12] 
+known film documents, one, old photographs gone            n  44   hit terrain 6.5  bits terrain 3.27  hit old images 8.5  bits old images 4.18  hit new images 6.0  bits new images 3.26  hit Galatea2 10.9  bits Galatea2 3.94  hit new Galatea2 9.1  bits new Galatea2 3.06  elsewhere old 0.48  elsewhere new 0.55
+      hit new Galatea2 less hit Galatea2: -4.09 [-13.13, 4.55] points
+      hit new Galatea2 less hit terrain: +6.08 [2.56, 10.17] points
+      bits new Galatea2 less bits Galatea2: -0.87 [-1.43, -0.38] 
+      bits new images less bits old images: -0.92 [-1.45, -0.42] 
+known film documents, one                                  n 44 and 46   with old photographs: old 4.37 new 4.24   without: old 1.78 new 0.87   both: old 3.08 new 2.55 silence 2.71   new less old -0.52 [-0.78, -0.27]
+known film documents, three, old photographs all           n  46   hit terrain 12.5  bits terrain 3.03  hit old images 14.2  bits old images 3.10  hit new images 14.7  bits new images 3.00  hit Galatea2 16.6  bits Galatea2 3.01  hit new Galatea2 15.6  bits new Galatea2 2.78  elsewhere old 0.47  elsewhere new 0.52
+      hit new Galatea2 less hit Galatea2: -2.07 [-6.58, 1.14] points
+      hit new Galatea2 less hit terrain: +6.74 [0.65, 12.77] points
+      bits new Galatea2 less bits Galatea2: -0.23 [-0.54, 0.06] 
+      bits new images less bits old images: -0.10 [-0.44, 0.24] 
+known film documents, three, old photographs gone          n  44   hit terrain 12.4  bits terrain 2.99  hit old images 9.2  bits old images 4.07  hit new images 1.8  bits new images 3.37  hit Galatea2 15.9  bits Galatea2 3.69  hit new Galatea2 11.3  bits new Galatea2 2.94  elsewhere old 0.53  elsewhere new 0.53
+      hit new Galatea2 less hit Galatea2: -10.45 [-20.97, -0.40] points
+      hit new Galatea2 less hit terrain: -2.44 [-6.53, 1.08] points
+      bits new Galatea2 less bits Galatea2: -0.75 [-1.62, 0.04] 
+      bits new images less bits old images: -0.69 [-1.58, 0.10] 
+known film documents, three                                n 44 and 46   with old photographs: old 4.36 new 3.98   without: old 1.81 new 0.93   both: old 3.08 new 2.46 silence 2.71   new less old -0.63 [-1.06, -0.24]
+known film documents, six, old photographs all             n  46   hit terrain 15.8  bits terrain 2.88  hit old images 13.4  bits old images 3.30  hit new images 14.7  bits new images 3.00  hit Galatea2 17.6  bits Galatea2 3.12  hit new Galatea2 16.0  bits new Galatea2 2.69  elsewhere old 0.49  elsewhere new 0.50
+      hit new Galatea2 less hit Galatea2: -3.47 [-10.70, 2.16] points
+      hit new Galatea2 less hit terrain: +0.61 [-6.92, 7.53] points
+      bits new Galatea2 less bits Galatea2: -0.43 [-0.87, -0.02] 
+      bits new images less bits old images: -0.31 [-0.78, 0.14] 
+known film documents, six, old photographs gone            n  44   hit terrain 15.6  bits terrain 2.84  hit old images 11.0  bits old images 4.15  hit new images 1.1  bits new images 3.45  hit Galatea2 18.9  bits Galatea2 3.64  hit new Galatea2 14.5  bits new Galatea2 2.86  elsewhere old 0.56  elsewhere new 0.51
+      hit new Galatea2 less hit Galatea2: -9.90 [-21.17, 1.44] points
+      hit new Galatea2 less hit terrain: -2.51 [-7.72, 1.63] points
+      bits new Galatea2 less bits Galatea2: -0.78 [-1.85, 0.17] 
+      bits new images less bits old images: -0.70 [-1.82, 0.30] 
+known film documents, six                                  n 44 and 46   with old photographs: old 4.78 new 3.95   without: old 2.00 new 0.98   both: old 3.39 new 2.47 silence 2.71   new less old -0.92 [-1.48, -0.40]
+known film documents, all, old photographs all             n  46   hit terrain 20.0  bits terrain 2.78  hit old images 12.0  bits old images 4.32  hit new images 14.0  bits new images 3.05  hit Galatea2 18.0  bits Galatea2 4.11  hit new Galatea2 18.0  bits new Galatea2 2.72  elsewhere old 0.50  elsewhere new 0.50
+      hit new Galatea2 less hit Galatea2: +0.00 [-13.04, 13.04] points
+      hit new Galatea2 less hit terrain: -4.35 [-17.39, 6.52] points
+      bits new Galatea2 less bits Galatea2: -1.39 [-2.46, -0.49] 
+      bits new images less bits old images: -1.26 [-2.28, -0.38] 
+known film documents, all, old photographs gone            n  44   hit terrain 19.0  bits terrain 2.78  hit old images 12.0  bits old images 4.95  hit new images 1.0  bits new images 3.50  hit Galatea2 23.0  bits Galatea2 3.87  hit new Galatea2 18.0  bits new Galatea2 2.82  elsewhere old 0.58  elsewhere new 0.51
+      hit new Galatea2 less hit Galatea2: -11.36 [-27.27, 4.55] points
+      hit new Galatea2 less hit terrain: -2.27 [-9.09, 4.55] points
+      bits new Galatea2 less bits Galatea2: -1.05 [-2.35, 0.16] 
+      bits new images less bits old images: -1.45 [-3.49, 0.26] 
+known film documents, all                                  n 44 and 46   with old photographs: old 6.09 new 3.99   without: old 2.87 new 1.01   both: old 4.48 new 2.50 silence 2.71   new less old -1.98 [-3.03, -1.05]
+known film panorama, six, old photographs all              n  60   hit terrain 51.0  bits terrain 0.63  hit old images 27.0  bits old images 2.86  hit new images 29.0  bits new images 2.19  hit Galatea2 50.0  bits Galatea2 0.88  hit new Galatea2 49.0  bits new Galatea2 0.59  elsewhere old 0.32  elsewhere new 0.33
+      hit new Galatea2 less hit Galatea2: -1.67 [-8.33, 5.00] points
+      hit new Galatea2 less hit terrain: -3.33 [-13.33, 5.00] points
+      bits new Galatea2 less bits Galatea2: -0.29 [-0.64, -0.00] 
+      bits new images less bits old images: -0.67 [-1.25, -0.15] 
+known film panorama, six, old photographs gone             n  43   hit terrain 36.0  bits terrain 0.64  hit old images 10.0  bits old images 4.62  hit new images 0.0  bits new images 4.06  hit Galatea2 29.0  bits Galatea2 1.51  hit new Galatea2 30.0  bits new Galatea2 1.10  elsewhere old 0.45  elsewhere new 0.41
+      hit new Galatea2 less hit Galatea2: +2.33 [-11.63, 16.28] points
+      hit new Galatea2 less hit terrain: -13.95 [-25.58, -2.33] points
+      bits new Galatea2 less bits Galatea2: -0.41 [-0.95, 0.07] 
+      bits new images less bits old images: -0.56 [-1.36, 0.20] 
+known film panorama, six                                   n 43 and 60   with old photographs: old 2.99 new 2.04   without: old 2.36 new 1.48   both: old 2.68 new 1.76 silence 2.71   new less old -0.91 [-1.41, -0.47]

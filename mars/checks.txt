@@ -1,0 +1,12 @@
+the old panorama of the same place is the latest of the eleven in 32 of 41 returns
+its rover heading is the closest to the new one in 7
+SALAD as published: right 25 of 41, where the right panorama is the latest 19 of 32, elsewhere 6 of 9
+Galatea2: right 35 of 41, where the right panorama is the latest 28 of 32, elsewhere 7 of 9
+  10 to 30 sols in between: 14 of 15
+  30 to 60 sols in between: 11 of 13
+  60 to 400 sols in between: 10 of 13
+  0 to 10 m apart: 10 of 10
+  10 to 20 m apart: 14 of 14
+  20 to 26 m apart: 11 of 17
+laws for documents, six photographs, heading unknown, bits: which of the eleven old 0.78 new 1.98 (even guess 3.46) | one of them or elsewhere, place among them old 0.78 new 3.07, not among them old 13.03 new 0.87 (silence 4.46 and 1) | chance of elsewhere when it is right old 0.00 new 0.55
+laws for panorama, six photographs, heading unknown, bits: which of the eleven old 0.95 new 0.75 (even guess 3.46) | one of them or elsewhere, place among them old 0.99 new 1.39, not among them old 4.95 new 1.03 (silence 4.46 and 1) | chance of elsewhere when it is right old 0.07 new 0.50

@@ -1,0 +1,4 @@
+21 returns with 3 to 10 wrong places that were photographed closer in time than the right one. Guessing 12%, the closest in time 0%.
+   SALAD as published         six photographs: 11 of 21, 52% [33, 71], beats 79% of the wrong places
+   network of ../revisit      six photographs: 15 of 21, 71% [52, 90], beats 88% of the wrong places
+   Galatea2, both networks    six photographs: 16 of 21, 76% [57, 90], beats 90% of the wrong places

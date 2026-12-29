@@ -4,6 +4,10 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[A more cautious image score](cautious/README.md) makes Galatea2 less sure of itself on photographs that differ from its training. On unused Apollo photographs taken between two stations, where no known station is right, the old score gave one of them a chance of 86% and the new one 46%. On known film the log loss fell and the number of correct stations stayed the same. On 66 new simulated places in the Artemis candidate regions Galatea2 identified 84% with either score, against 55% for terrain alone. Two of four planned comparisons were supported.
+
+[Galatea2 on Mars](mars/README.md), without any training there, found the earlier panorama in 35 of 41 places that the Curiosity rover came back to, against 25 for the published image network. The skyline part does not work under a bright sky. This was a first look without a frozen plan.
+
 [Galatea2](galatea2/README.md) joins the terrain matcher with photographs from an earlier visit. Its image network is trained on simulated photographs with equipment, footprints, film and views without sky. From six documentation photographs it identified 84% of 132 new simulated places, against 56% for terrain alone and 65% for the pipeline of the last study. On 46 sets of Apollo documentation photographs that the last study had already scored, the share was 38%, against 22% for terrain. Most of that gain comes from a rule that recognizes photographs without sky, which alone reaches 34%. On 60 Apollo panoramas it identified 50, as many as terrain alone.
 
 [Terrain and earlier photographs together](revisit/README.md) identified 127 of 132 new simulated places from six photographs, against 92 for terrain alone and 122 for photographs alone. When only half of the places had been photographed before, the counts were 112, 92 and 66. The image network is SALAD tuned on simulated pairs of visits. On Apollo film the combination gained nothing over terrain.
