@@ -1,0 +1,6 @@
+A:G2/galatea2_224.pt:224
+C:G2/galatea2_322.pt:322
+P:PWD/P.pt:322
+Q:PWD/Q.pt:224
+M:G2/../polar_light/n2.pt:224
+N:G2/../polar_light/n1.pt:322

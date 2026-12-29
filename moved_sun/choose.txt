@@ -1,0 +1,24 @@
+Mean log loss in bits of the full pipeline on calibration ground, fitted on one half of the blocks and scored on the other, and places identified in percent.
+Networks: A, C those of Galatea2. M, N (n2.pt, n1.pt) those of ../polar_light. P, Q new, trained with a turned Sun.
+Numbers: old = those of ../cautious and ../galatea2. refitted = fitted here, with 40 or 25 percent of the weight on photographs as rendered, the rest on photographs with a changed look. old sum = the factors of terrain and photographs in the sum unchanged. turn = the score may depend on the turn of the Sun.
+natural: Suns of the earlier studies. moved: Suns at least 30 degrees apart. mix: every visit with a changed look.
+
+networks     numbers                 bits | six photographs, sum: natural clean, mix, moved clean, mix, documents; panorama the same
+A+C+P+Q      old numbers            0.972 |  91.6  71.9  76.8  65.0 100.0  90.9  96.1  87.0
+A+C+P+Q      refitted, old sum 40   0.991 |  90.4  70.6  76.9  65.2 100.0  90.9  96.1  87.0
+P+Q          old numbers            0.991 |  90.5  68.7  80.6  66.6 100.0  90.9  96.1  87.0
+A+C          old numbers            0.993 |  91.5  74.4  73.3  62.6 100.0  90.9  93.5  88.3
+A+C          refitted, old sum 40   0.993 |  91.1  74.1  74.2  62.8 100.0  90.9  93.5  88.3
+A+C+M+N      old numbers            1.022 |  90.4  72.4  72.2  62.4  97.4  89.6  93.5  88.3
+P+Q          refitted, old sum 40   1.022 |  88.7  67.8  78.4  67.0  98.7  90.9  98.7  87.0
+A+C+P+Q      refitted 40            1.026 |  88.8  69.7  75.3  63.6 100.0  90.9  96.1  87.0
+A+C          refitted 40            1.026 |  90.0  72.5  72.6  61.3 100.0  90.9  93.5  88.3
+A+C          refitted, turn 25      1.048 |  87.9  71.7  72.8  61.8 100.0  90.9  94.8  87.0
+A+C          refitted 25            1.055 |  88.5  71.7  71.4  60.4 100.0  90.9  93.5  88.3
+A+C+P+Q      refitted 25            1.059 |  87.5  69.0  73.3  62.4 100.0  90.9  96.1  87.0
+P+Q          refitted 40            1.059 |  86.9  67.1  76.6  65.0 100.0  89.6  98.7  87.0
+A+C+P+Q      refitted, turn 25      1.063 |  87.1  69.7  73.0  62.7  98.7  90.9  97.4  87.0
+A+C+M+N      refitted, turn 25      1.087 |  85.8  68.4  71.8  64.0  94.8  89.6  96.1  85.7
+A+C+M+N      refitted 25            1.087 |  86.3  69.0  70.1  62.1  97.4  89.6  94.8  85.7
+P+Q          refitted 25            1.093 |  85.0  65.4  76.6  64.6  96.1  88.3  98.7  85.7
+P+Q          refitted, turn 25      1.103 |  86.5  66.7  72.7  62.4  96.1  88.3  98.7  85.7
