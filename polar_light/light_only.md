@@ -10,3 +10,8 @@ Two more networks at 224 pixels separate the light from the camera. Both start f
 - **Still Sun**, `n7.pt`: the same places, camera places, aims, exposures and noise, rendered again with the Sun of the first visit in all three visits ([box_still.py](box_still.py)). Only the light differs between the two sets of pictures.
 
 **Outcome.** New near ground with the lamp moved, `n6.pt` less `n7.pt`: the change of light in training is held responsible if the 95% interval lies above 0. The same difference is reported for POLAR Traverse, LunaPolaris, the 66 Artemis stations and the laboratory sandboxes. Other networks have been scored on all these tests before, so this is a check of the cause and no new confirmation. The choice of networks stays as it is.
+
+Added after the run: the results are in [after.txt](after.txt) and in the [report](README.md#effect-of-the-light-alone). The two sets of pictures were rendered by the same program and the first visits are identical. Hashes of the networks:
+
+- `n6.pt` 1c68709257c1c07ff5e4a34bfac4e252c241e660aaa5a32e8273c202d26214e2
+- `n7.pt` b1d5502ffdfefd6539c91fe0ec70fd586def1429382839eae286ac96f7b87e4a

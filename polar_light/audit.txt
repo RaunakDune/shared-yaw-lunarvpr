@@ -1,0 +1,9 @@
+ok   679 LunaPolaris pictures with a pose
+ok   7280 decisions of 10 sets of networks, all of POLAR Traverse and every sixth place of LunaPolaris: 0 differ, 0 ties within 1e-6
+ok   traverse: 264 visits for every set of networks
+ok   luna: 1358 visits for every set of networks
+ok   whole: 1358 visits for every set of networks
+ok   the same visits, candidates and right pictures for every set of networks
+ok   frozen programs unchanged on the computer that ran the tests 
+ok   networks as frozen 
+all checks passed

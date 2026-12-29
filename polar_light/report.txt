@@ -1,0 +1,176 @@
+LunaPolaris visits without a right old picture, left out: 1
+POLAR Traverse, other lamp, right place of eleven, guessing 9%: 264 visits, 11 places
+   chosen        44.3% (30.7 to 58.3)
+   control       36.7% (25.4 to 48.5)
+   galatea2      29.2% (18.6 to 41.7)
+   half          37.5% (24.6 to 51.1)
+   n2            49.6% (35.6 to 64.0)
+   n6            46.6% (35.2 to 58.0)
+   n7            31.8% (20.1 to 45.5)
+   published     37.9% (28.4 to 47.7)
+   round1        52.7% (39.0 to 65.9)
+   round2        51.9% (34.8 to 68.6)
+   chosen less galatea2: +15.2 points (+8.3 to +22.7)
+   chosen less published: +6.4 points (-3.0 to +17.0)
+   galatea2 less published: -8.7 points (-17.8 to +0.0)
+   n2 less control: +12.9 points (+5.7 to +22.0)
+POLAR Traverse, at most 1 m off: 264 visits, 11 places
+   chosen        55.7% (39.4 to 70.8)
+   control       47.7% (33.3 to 62.1)
+   galatea2      40.9% (27.7 to 54.9)
+   half          49.2% (34.1 to 64.4)
+   n2            57.6% (42.4 to 72.0)
+   n6            59.1% (47.3 to 70.1)
+   n7            48.5% (33.0 to 64.4)
+   published     48.9% (34.1 to 63.3)
+   round1        60.6% (46.2 to 73.9)
+   round2        58.0% (40.2 to 74.6)
+   chosen less galatea2: +14.8 points (+7.2 to +22.7)
+   chosen less published: +6.8 points (-1.9 to +15.5)
+   galatea2 less published: -8.0 points (-19.7 to +2.7)
+   n2 less control: +9.8 points (+3.4 to +16.3)
+LunaPolaris, other light, ground alone, right within 0.5 m and 30 degrees: 1357 visits, 20 places
+   chosen        44.3% (40.1 to 48.3)
+   control       28.4% (25.4 to 31.4)
+   galatea2      31.2% (27.2 to 34.8)
+   half          40.4% (35.6 to 45.3)
+   n2            37.0% (32.8 to 41.4)
+   n6            39.7% (35.1 to 44.4)
+   n7            21.5% (18.9 to 24.1)
+   published     30.8% (26.8 to 35.1)
+   round1        44.9% (40.3 to 49.4)
+   round2        45.2% (41.5 to 49.0)
+   chosen less galatea2: +13.2 points (+10.1 to +16.2)
+   chosen less published: +13.5 points (+9.1 to +17.6)
+   galatea2 less published: +0.3 points (-4.7 to +5.4)
+   n2 less control: +8.6 points (+4.8 to +12.7)
+LunaPolaris, whole picture with the walls: 1357 visits, 20 places
+   chosen        63.6% (54.4 to 72.4)
+   control       49.3% (39.7 to 58.9)
+   galatea2      50.3% (42.2 to 58.5)
+   half          59.2% (48.9 to 69.5)
+   n2            62.9% (54.0 to 71.4)
+   n6            63.9% (56.0 to 71.8)
+   n7            44.5% (38.0 to 51.1)
+   published     53.5% (43.2 to 63.5)
+   round1        66.2% (56.5 to 75.5)
+   round2        66.2% (57.0 to 75.4)
+   chosen less galatea2: +13.4 points (+10.0 to +16.7)
+   chosen less published: +10.1 points (+6.1 to +14.1)
+   galatea2 less published: -3.2 points (-8.1 to +1.4)
+   n2 less control: +13.6 points (+10.2 to +16.8)
+      ground alone, craters only, chosen        37.6%
+      ground alone, craters only, control       20.2%
+      ground alone, craters only, galatea2      24.4%
+      ground alone, craters only, half          31.0%
+      ground alone, craters only, n2            31.7%
+      ground alone, craters only, n6            32.8%
+      ground alone, craters only, n7            16.9%
+      ground alone, craters only, published     24.8%
+      ground alone, craters only, round1        38.5%
+      ground alone, craters only, round2        37.5%
+      ground alone, small rocks, chosen        51.3%
+      ground alone, small rocks, control       31.7%
+      ground alone, small rocks, galatea2      37.5%
+      ground alone, small rocks, half          48.0%
+      ground alone, small rocks, n2            43.5%
+      ground alone, small rocks, n6            45.1%
+      ground alone, small rocks, n7            25.4%
+      ground alone, small rocks, published     34.8%
+      ground alone, small rocks, round1        50.4%
+      ground alone, small rocks, round2        51.6%
+      ground alone, large rocks, chosen        44.0%
+      ground alone, large rocks, control       33.3%
+      ground alone, large rocks, galatea2      31.6%
+      ground alone, large rocks, half          42.3%
+      ground alone, large rocks, n2            35.7%
+      ground alone, large rocks, n6            41.1%
+      ground alone, large rocks, n7            22.1%
+      ground alone, large rocks, published     32.8%
+      ground alone, large rocks, round1        45.6%
+      ground alone, large rocks, round2        46.5%
+   guessing: 3.5%, right old pictures for a new one: 2.6 of 75 on average
+New near ground, lamp moved, same camera place: 16 groups
+   chosen        74.2% (62.4 to 85.1)
+   control       43.9% (37.1 to 50.7)
+   galatea2      50.8% (40.7 to 61.0)
+   n2            72.4% (62.0 to 82.2)
+   n6            73.0% (62.3 to 83.2)
+   n7            46.7% (36.2 to 57.9)
+   published     55.0% (46.7 to 62.9)
+   round1        76.4% (65.7 to 86.4)
+   round2        77.6% (67.1 to 87.5)
+   chosen less galatea2: +23.4 points (+18.0 to +29.6)
+   chosen less published: +19.2 points (+14.8 to +23.4)
+   galatea2 less published: -4.3 points (-9.1 to +0.5)
+   n2 less control: +28.5 points (+23.2 to +34.0)
+New near ground, camera moved by 80 degrees: 16 groups
+   chosen        35.8% (30.0 to 41.3)
+   control       22.9% (20.0 to 26.0)
+   galatea2      18.8% (16.7 to 21.1)
+   n2            36.3% (30.3 to 42.3)
+   n6            37.0% (30.8 to 43.1)
+   n7            35.9% (31.8 to 40.2)
+   published     25.7% (23.4 to 28.2)
+   round1        39.0% (32.6 to 45.1)
+   round2        39.2% (32.7 to 45.5)
+   chosen less galatea2: +17.0 points (+12.6 to +21.2)
+   chosen less published: +10.0 points (+5.7 to +14.7)
+   galatea2 less published: -6.9 points (-9.1 to -4.7)
+   n2 less control: +13.4 points (+9.4 to +17.5)
+Artemis stations, documents, six photographs, images alone: 66 stations
+   chosen        74.7% (65.6 to 83.3)
+   control       70.2% (60.6 to 79.2)
+   galatea2      74.9% (66.0 to 83.4)
+   n2            68.6% (59.2 to 77.4)
+   n6            71.2% (62.3 to 79.8)
+   n7            71.9% (62.8 to 80.5)
+   published     41.2% (31.8 to 50.5)
+   round1        71.4% (62.2 to 80.0)
+   round2        72.9% (63.4 to 81.8)
+   chosen less galatea2: -0.2 points (-1.8 to +1.3)
+   chosen less published: +33.5 points (+25.2 to +42.1)
+   galatea2 less published: +33.8 points (+25.3 to +42.3)
+   n2 less control: -1.6 points (-6.0 to +2.5)
+Artemis stations, documents, all photographs, images alone: 66 stations
+   chosen        80.3% (71.2 to 89.4)
+   control       77.3% (66.7 to 86.4)
+   galatea2      80.3% (71.2 to 89.4)
+   n2            74.2% (63.6 to 84.8)
+   n6            77.3% (66.7 to 86.4)
+   n7            77.3% (66.7 to 86.4)
+   published     39.4% (27.3 to 51.5)
+   round1        75.8% (65.2 to 86.4)
+   round2        78.8% (68.2 to 87.9)
+   chosen less galatea2: +0.0 points (+0.0 to +0.0)
+   chosen less published: +40.9 points (+28.8 to +53.0)
+   galatea2 less published: +40.9 points (+28.8 to +53.0)
+   n2 less control: -3.0 points (-9.1 to +3.0)
+Artemis stations, panorama, six photographs, images alone: 66 stations
+   chosen        92.0% (86.6 to 96.6)
+   control       91.2% (85.6 to 95.9)
+   galatea2      92.7% (87.9 to 96.7)
+   n2            89.2% (83.1 to 94.5)
+   n6            90.5% (84.9 to 95.4)
+   n7            88.4% (81.9 to 94.2)
+   published     54.3% (44.4 to 64.4)
+   round1        90.6% (84.8 to 95.5)
+   round2        91.0% (85.4 to 95.9)
+   chosen less galatea2: -0.7 points (-2.0 to +0.6)
+   chosen less published: +37.7 points (+28.8 to +47.0)
+   galatea2 less published: +38.4 points (+29.5 to +47.6)
+   n2 less control: -2.0 points (-5.0 to +0.5)
+Artemis stations, panorama, all photographs, images alone: 66 stations
+   chosen        93.9% (87.9 to 98.5)
+   control       92.4% (84.8 to 98.5)
+   galatea2      95.5% (89.4 to 100.0)
+   n2            93.9% (87.9 to 98.5)
+   n6            93.9% (87.9 to 98.5)
+   n7            90.9% (83.3 to 97.0)
+   published     57.6% (45.5 to 69.7)
+   round1        93.9% (87.9 to 98.5)
+   round2        92.4% (84.8 to 98.5)
+   chosen less galatea2: -1.5 points (-4.5 to +0.0)
+   chosen less published: +36.4 points (+25.8 to +48.5)
+   galatea2 less published: +37.9 points (+25.8 to +50.0)
+   n2 less control: +1.5 points (-3.0 to +6.1)

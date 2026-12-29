@@ -1,0 +1,9 @@
+published  laboratory: other light 78% (nine sandboxes with rocks 73%), other side 50%; Curiosity 25 of 41; Apollo sets 15 of 44, panoramas 20 of 43
+galatea2   laboratory: other light 58% (nine sandboxes with rocks 45%), other side 38%; Curiosity 35 of 41; Apollo sets 19 of 44, panoramas 26 of 43
+chosen     laboratory: other light 72% (nine sandboxes with rocks 62%), other side 49%; Curiosity 34 of 41; Apollo sets 21 of 44, panoramas 26 of 43
+round1     laboratory: other light 75% (nine sandboxes with rocks 67%), other side 55%; Curiosity 35 of 41; Apollo sets 19 of 44, panoramas 26 of 43
+n2         laboratory: other light 77% (nine sandboxes with rocks 70%), other side 54%; Curiosity 30 of 41; Apollo sets 17 of 44, panoramas 25 of 43
+control    laboratory: other light 65% (nine sandboxes with rocks 56%), other side 46%; Curiosity 32 of 41; Apollo sets 13 of 44, panoramas 25 of 43
+round2     laboratory: other light 75% (nine sandboxes with rocks 67%), other side 56%; Curiosity 34 of 41; Apollo sets 19 of 44, panoramas 28 of 43
+n6         laboratory: other light 70% (nine sandboxes with rocks 62%), other side 52%; Curiosity 32 of 41; Apollo sets 15 of 44, panoramas 27 of 43
+n7         laboratory: other light 68% (nine sandboxes with rocks 58%), other side 53%; Curiosity 30 of 41; Apollo sets 19 of 44, panoramas 26 of 43

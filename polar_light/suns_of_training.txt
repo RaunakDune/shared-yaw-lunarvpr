@@ -1,0 +1,2 @@
+film-like 12096 pairs; direction of the Sun changes by less than 10 deg 60%, 10 to 30 21%, 30 to 60 3%, more than 60 16% ; Sun below 12 deg in 55% of the visits ; median distance between the visits 9.9 m, within 3 m 15%
+clean 10584 pairs; direction of the Sun changes by less than 10 deg 59%, 10 to 30 21%, 30 to 60 3%, more than 60 17% ; Sun below 12 deg in 55% of the visits ; median distance between the visits 9.9 m, within 3 m 14%

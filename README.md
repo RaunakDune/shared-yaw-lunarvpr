@@ -4,6 +4,8 @@ A change in camera heading moves the skyline and the ground in the same directio
 
 ## Results
 
+[Close ground under a moving polar Sun](polar_light/README.md) repairs much of the harm that training on simulation had done to the image networks of Galatea2. In 81% of the earlier training pairs the Sun had turned by less than 30 degrees between the two visits. With close ground under Suns from every direction added, the new networks found 44% of the places on two sets of real photographs that no study here had used, against 29% and 31% before. On 66 simulated stations in the Artemis candidate regions the share stayed at 75%. All four planned comparisons were supported. On the older laboratory pictures published SALAD is still ahead, 78% against 72%.
+
 [A more cautious image score](cautious/README.md) makes Galatea2 less sure of itself on photographs that differ from its training. On unused Apollo photographs taken between two stations, where no known station is right, the old score gave one of them a chance of 86% and the new one 46%. On known film the log loss fell and the number of correct stations stayed the same. On 66 new simulated places in the Artemis candidate regions Galatea2 identified 84% with either score, against 55% for terrain alone. Two of four planned comparisons were supported.
 
 [Galatea2 on Mars](mars/README.md), without any training there, found the earlier panorama in 35 of 41 places that the Curiosity rover came back to, against 25 for the published image network. The skyline part does not work under a bright sky. This was a first look without a frozen plan.

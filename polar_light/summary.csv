@@ -1,0 +1,95 @@
+test,measure,net,n,places,share,low,high
+traverse,right,chosen,264,11,44.32,30.68,58.33
+traverse,right,control,264,11,36.74,25.38,48.48
+traverse,right,galatea2,264,11,29.17,18.56,41.67
+traverse,right,half,264,11,37.5,24.62,51.14
+traverse,right,n2,264,11,49.62,35.61,64.02
+traverse,right,n6,264,11,46.59,35.23,57.95
+traverse,right,n7,264,11,31.82,20.08,45.45
+traverse,right,published,264,11,37.88,28.4,47.73
+traverse,right,round1,264,11,52.65,39.02,65.91
+traverse,right,round2,264,11,51.89,34.85,68.56
+traverse,near,chosen,264,11,55.68,39.39,70.84
+traverse,near,control,264,11,47.73,33.33,62.12
+traverse,near,galatea2,264,11,40.91,27.65,54.92
+traverse,near,half,264,11,49.24,34.09,64.39
+traverse,near,n2,264,11,57.58,42.42,71.97
+traverse,near,n6,264,11,59.09,47.35,70.08
+traverse,near,n7,264,11,48.48,32.95,64.39
+traverse,near,published,264,11,48.86,34.09,63.26
+traverse,near,round1,264,11,60.61,46.2,73.86
+traverse,near,round2,264,11,57.95,40.15,74.62
+luna,right,chosen,1357,20,44.32,40.11,48.32
+luna,right,control,1357,20,28.39,25.39,31.37
+luna,right,galatea2,1357,20,31.16,27.24,34.78
+luna,right,half,1357,20,40.42,35.56,45.29
+luna,right,n2,1357,20,36.98,32.81,41.36
+luna,right,n6,1357,20,39.68,35.08,44.36
+luna,right,n7,1357,20,21.49,18.89,24.1
+luna,right,published,1357,20,30.82,26.8,35.07
+luna,right,round1,1357,20,44.85,40.34,49.44
+luna,right,round2,1357,20,45.19,41.52,48.99
+whole,right,chosen,1357,20,63.64,54.43,72.39
+whole,right,control,1357,20,49.33,39.66,58.92
+whole,right,galatea2,1357,20,50.27,42.2,58.47
+whole,right,half,1357,20,59.23,48.88,69.46
+whole,right,n2,1357,20,62.88,53.96,71.36
+whole,right,n6,1357,20,63.93,55.98,71.76
+whole,right,n7,1357,20,44.46,38.02,51.07
+whole,right,published,1357,20,53.49,43.22,63.47
+whole,right,round1,1357,20,66.22,56.49,75.48
+whole,right,round2,1357,20,66.17,57.04,75.38
+near light,right,chosen,16,16,74.22,62.39,85.14
+near light,right,control,16,16,43.92,37.11,50.65
+near light,right,galatea2,16,16,50.78,40.67,60.98
+near light,right,n2,16,16,72.37,62.02,82.18
+near light,right,n6,16,16,73.05,62.28,83.18
+near light,right,n7,16,16,46.7,36.24,57.92
+near light,right,published,16,16,55.03,46.74,62.87
+near light,right,round1,16,16,76.41,65.73,86.39
+near light,right,round2,16,16,77.63,67.08,87.46
+near side,right,chosen,16,16,35.79,30.01,41.32
+near side,right,control,16,16,22.95,19.99,26.01
+near side,right,galatea2,16,16,18.83,16.67,21.13
+near side,right,n2,16,16,36.33,30.34,42.32
+near side,right,n6,16,16,36.96,30.83,43.05
+near side,right,n7,16,16,35.92,31.77,40.17
+near side,right,published,16,16,25.75,23.39,28.17
+near side,right,round1,16,16,38.96,32.58,45.13
+near side,right,round2,16,16,39.19,32.68,45.48
+documents six photographs,right,chosen,66,66,74.7,65.64,83.26
+documents six photographs,right,control,66,66,70.15,60.61,79.2
+documents six photographs,right,galatea2,66,66,74.92,65.98,83.37
+documents six photographs,right,n2,66,66,68.56,59.24,77.39
+documents six photographs,right,n6,66,66,71.25,62.27,79.77
+documents six photographs,right,n7,66,66,71.93,62.8,80.49
+documents six photographs,right,published,66,66,41.17,31.78,50.53
+documents six photographs,right,round1,66,66,71.36,62.2,80.0
+documents six photographs,right,round2,66,66,72.88,63.45,81.82
+documents all photographs,right,chosen,66,66,80.3,71.21,89.39
+documents all photographs,right,control,66,66,77.27,66.67,86.36
+documents all photographs,right,galatea2,66,66,80.3,71.21,89.39
+documents all photographs,right,n2,66,66,74.24,63.64,84.85
+documents all photographs,right,n6,66,66,77.27,66.67,86.36
+documents all photographs,right,n7,66,66,77.27,66.67,86.36
+documents all photographs,right,published,66,66,39.39,27.27,51.52
+documents all photographs,right,round1,66,66,75.76,65.15,86.36
+documents all photographs,right,round2,66,66,78.79,68.18,87.88
+panorama six photographs,right,chosen,66,66,92.05,86.55,96.63
+panorama six photographs,right,control,66,66,91.21,85.57,95.95
+panorama six photographs,right,galatea2,66,66,92.73,87.92,96.74
+panorama six photographs,right,n2,66,66,89.17,83.14,94.51
+panorama six photographs,right,n6,66,66,90.53,84.92,95.38
+panorama six photographs,right,n7,66,66,88.45,81.93,94.17
+panorama six photographs,right,published,66,66,54.32,44.36,64.39
+panorama six photographs,right,round1,66,66,90.57,84.81,95.49
+panorama six photographs,right,round2,66,66,91.02,85.38,95.91
+panorama all photographs,right,chosen,66,66,93.94,87.88,98.48
+panorama all photographs,right,control,66,66,92.42,84.85,98.48
+panorama all photographs,right,galatea2,66,66,95.45,89.39,100.0
+panorama all photographs,right,n2,66,66,93.94,87.88,98.48
+panorama all photographs,right,n6,66,66,93.94,87.88,98.48
+panorama all photographs,right,n7,66,66,90.91,83.33,96.97
+panorama all photographs,right,published,66,66,57.58,45.45,69.7
+panorama all photographs,right,round1,66,66,93.94,87.88,98.48
+panorama all photographs,right,round2,66,66,92.42,84.85,98.48
