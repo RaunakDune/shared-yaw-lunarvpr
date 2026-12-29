@@ -1,0 +1,8 @@
+documents which 2.352 whether 0.969 {'a': 11.683, 'b': -0.545, 'c': 0.3, 'l': 2.04, 'q': 0.9, 'k': 0.231, 'u': -0.263, 'v': 0.309}
+   which, whether by quality, as in ../galatea2 {'clean': (1.08, 1.47), 'tone': (1.1, 1.57), 'detail': (1.21, 1.74), 'frame': (1.91, 2.14), 'mix': (2.15, 2.35), 'hard': (4.47, 1.96), 'wreck': (5.61, 1.37)}
+   which, whether by quality, now               {'clean': (1.11, 0.92), 'tone': (1.15, 0.92), 'detail': (1.27, 0.93), 'frame': (1.85, 0.96), 'mix': (2.13, 0.97), 'hard': (3.35, 1.0), 'wreck': (3.74, 1.01)}
+panorama which 1.856 whether 0.893 {'a': 12.829, 'b': -0.037, 'c': 0.3, 'l': 0.856, 'q': 0.9, 'k': 0.319, 'u': -0.519, 'v': 0.418}
+   which, whether by quality, as in ../galatea2 {'clean': (0.5, 1.25), 'tone': (0.5, 1.31), 'detail': (0.62, 1.59), 'frame': (0.95, 1.97), 'mix': (1.7, 2.44), 'hard': (3.83, 2.44), 'wreck': (4.52, 1.76)}
+   which, whether by quality, now               {'clean': (0.44, 0.79), 'tone': (0.45, 0.78), 'detail': (0.64, 0.78), 'frame': (0.89, 0.83), 'mix': (1.56, 0.86), 'hard': (3.01, 0.99), 'wreck': (3.61, 1.04)}
+calibrate documents 2772 rows
+calibrate panorama 1386 rows
