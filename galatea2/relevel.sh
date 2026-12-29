@@ -1,0 +1,3 @@
+#!/bin/bash
+# links of the panoramas checked with the frozen program.   bash relevel.sh DATA BLOCK...
+D=$(realpath $1); shift; for b in "$@"; do (cd $FLAT; P=${P:-8} python relevel.py $D/query "obs${b}_*") | tail -n 1; done

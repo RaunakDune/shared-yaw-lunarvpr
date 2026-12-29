@@ -1,0 +1,3 @@
+#!/bin/bash
+# answers of the frozen Sun network.   bash suns.sh DATA BLOCK...
+D=$(realpath $1); shift; cd $POLE; python -W ignore net.py sweeps $D/query net "$@" | cut -c1-700
