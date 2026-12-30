@@ -1,6 +1,6 @@
 # Apollo 16 replication and skyline controls
 
-The [evaluation plan](protocol.md) and [script hashes](locked.sha256) were recorded locally before scoring. This is a transfer test with fixed settings, without external preregistration. The source solver is unchanged from [Apollo 15](../TerrainPose/solver.cpp). All runs used CPUs on joshi. No neural network was fitted or evaluated in this comparison.
+The [evaluation plan](protocol.md) and [script hashes](locked.sha256) were recorded locally before scoring. This is a transfer test with fixed settings, without external preregistration. The source solver is unchanged from [Apollo 15](../TerrainPose/solver.cpp). All runs used CPUs. No neural network was fitted or evaluated in this comparison.
 
 ## Inputs and eligibility
 

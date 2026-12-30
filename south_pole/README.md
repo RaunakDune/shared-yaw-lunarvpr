@@ -11,7 +11,7 @@ Near the lunar south pole the Sun stands a few degrees above the horizon. Much o
 
 ## Artemis regions
 
-The test ground is the 5 m terrain of Nobile Rim 1 and 2, Haworth, de Gerlache Rim 2, Malapert Massif and Leibnitz Beta Plateau, six of the nine regions that NASA lists as candidates. The matcher sees only the older LOLA map with added error. Each of the 132 places is compared with ten others in its region. Values are correct first choices and log loss in bits.
+The test ground is the 5 m terrain of Nobile Rim 1 and 2, Haworth, de Gerlache Rim 2, Malapert Massif and Leibnitz Beta Plateau, which is called Mons Mouton Plateau in the current list. They are six of the nine regions that NASA has listed as candidates since 2024. The matcher sees only the older LOLA map with added error. Each of the 132 places is compared with ten others in its region. Values are correct first choices and log loss in bits.
 
 | Method | Six views, sparse links | Six views, all links | All views, sparse links | All views, all links |
 |---|---:|---:|---:|---:|

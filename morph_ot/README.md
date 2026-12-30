@@ -52,4 +52,4 @@ Uniform guessing would average six correct azimuth bins. The full method identif
 
 ## Reproduction
 
-From morph_ot/ with Python 3.11+ and NumPy, run `python study.py`, `python audit.py` and `python diagnostic.py`. These replay the archived transport scores, verify calibration, hashes and pose alignment, and reproduce the paired comparisons and follow-up. Full image processing and training used one Joshi GPU. See [methods](methods.md) for generation instructions and scope.
+From morph_ot/ with Python 3.11+ and NumPy, run `python study.py`, `python audit.py` and `python diagnostic.py`. These replay the archived transport scores, verify calibration, hashes and pose alignment, and reproduce the paired comparisons and follow-up. Full image processing and training used one GPU. See [methods](methods.md) for generation instructions and scope.

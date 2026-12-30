@@ -1,6 +1,6 @@
 # Local terrain inputs
 
-The original full LROC GeoTIFFs were downloaded on Joshi. SHA-256 values below refer to the source files. The repository includes the station-centered cutouts for offline use.
+The original full LROC GeoTIFFs were downloaded for this study. SHA-256 values below refer to the source files. The repository includes the station-centered cutouts for offline use.
 
 | Product | Sampling | Source SHA-256 |
 |---|---:|---|

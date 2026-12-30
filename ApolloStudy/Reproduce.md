@@ -22,9 +22,9 @@ The two *_scores.npz archives contain 261 by 108 similarity matrices, larger is 
 - macroR1 gives stations equal weight, macroPanR1 gives panoramas equal weight. R5 uses the top five views with duplicates of a station allowed. station_hits.csv contains counts, including fractional counts for averages across seeds. For v1mean the gained and lost columns are positive and negative parts of the per-query difference of seed means.
 - The separate diagnostics script evaluates all 362,880 permutations of station identities and the 288 preserving three approximate Sun groups. The statistic is frame-weighted R@1. These one-sided tests against a station-assignment null differ from the two-sided paired sign flips testing score differences. No multiplicity adjustment was applied. Neither analysis treats individual photographs as independent trials.
 
-## Rebuild from imagery on joshi
+## Rebuild from imagery on the original server
 
-The original run used ~/galatea/horizon_study/apollo15 on joshi with the existing Galatea virtual environment. It requires the original ~/apollo_bench archive, including r2r_a15.pt, img and views_a15, the Galatea checkout and dependencies under ~/galatea/galatea-lunar-vpr, v2 seed-0 weights under ~/galatea/audit_exp/runs and three rft_netvlad checkpoints in ~/galatea/results_robust/runs. No raw photos, generative model weights or retrieval weights are bundled. Use the archived trusted PyTorch inputs only. Run in a fresh copy of the directory to retain the original scores.
+The original run used ~/galatea/horizon_study/apollo15 on the original server with the existing Galatea virtual environment. It requires the original ~/apollo_bench archive, including r2r_a15.pt, img and views_a15, the Galatea checkout and dependencies under ~/galatea/galatea-lunar-vpr, v2 seed-0 weights under ~/galatea/audit_exp/runs and three rft_netvlad checkpoints in ~/galatea/results_robust/runs. No raw photos, generative model weights or retrieval weights are bundled. Use the archived trusted PyTorch inputs only. Run in a fresh copy of the directory to retain the original scores.
 
 ```bash
 source ~/galatea/venv/bin/activate

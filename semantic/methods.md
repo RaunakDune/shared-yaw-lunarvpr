@@ -57,4 +57,4 @@ For image-level replay, use the [dense setup](../dense/README.md) on Linux inclu
     python ../semantic/collect.py 1 3 5 7 15 16 17
     python ../semantic/fixed_pose.py
 
-The original job used CPUs on Joshi. Calibration scenes used the nominal simulation mask before adding the unrectified Apollo lattice branch. That branch does not alter simulation processing. Archive byte hashes may change on regeneration. The freeze covers calibration measurements and the listed sources, excluding external images, rasters and binaries.
+The original job used CPUs. Calibration scenes used the nominal simulation mask before adding the unrectified Apollo lattice branch. That branch does not alter simulation processing. Archive byte hashes may change on regeneration. The freeze covers calibration measurements and the listed sources, excluding external images, rasters and binaries.

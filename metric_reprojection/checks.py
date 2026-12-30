@@ -1,4 +1,4 @@
-"""Numerical and ideal-observation checks. Run on Joshi."""
+"""Numerical and ideal-observation checks. Run on the original server."""
 from solve import *
 torch.manual_seed(4321)
 p=torch.randn(6,3,device='cuda')*gpu([120,8,6])

@@ -1,4 +1,4 @@
-"""Post-freeze numerical checks on a calibration batch. Run on Joshi."""
+"""Post-freeze numerical checks on a calibration batch. Run on the original server."""
 from transport import *
 a,w=load(4)
 x=a[:12].float();w=w[:12]

@@ -1,4 +1,4 @@
-"""Check subpixel reprojection, gradients and front-to-back mass on Joshi."""
+"""Check subpixel reprojection, gradients and front-to-back mass on the original server."""
 from train import *
 torch.manual_seed(507)
 p=torch.randn(8,3,device='cuda')*gpu([120,10,5])

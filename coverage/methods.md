@@ -20,4 +20,4 @@ The center64 and multi64 controls keep one quarter of each 16 by 16 grid. The eq
 
 ## Replay
 
-Run `python study.py` then `python audit.py` from coverage/ with NumPy and Python 3.11+. Replay uses the released score archives. To regenerate on the original Joshi data, run `python ../coverage/bank.py 0 1 3 5 7 9` from dense/, then `python learn.py`, `python score.py fit` and `python study.py fit` from coverage/. Freeze the outputs. Run bank.py from dense/ with 2 4 6 8 10 11 15 16 17 and then `python score.py test` from coverage/. Generation uses one CUDA GPU. The manifests record this run and hashes may differ after retraining.
+Run `python study.py` then `python audit.py` from coverage/ with NumPy and Python 3.11+. Replay uses the released score archives. To regenerate on the original data, run `python ../coverage/bank.py 0 1 3 5 7 9` from dense/, then `python learn.py`, `python score.py fit` and `python study.py fit` from coverage/. Freeze the outputs. Run bank.py from dense/ with 2 4 6 8 10 11 15 16 17 and then `python score.py test` from coverage/. Generation uses one CUDA GPU. The manifests record this run and hashes may differ after retraining.

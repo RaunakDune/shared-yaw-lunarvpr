@@ -63,6 +63,6 @@ We selected the positive near weight by station log loss on even regional simula
 
 ## Reproduction
 
-From dual/ with Python 3.11+ and NumPy, run `python study.py` and `python audit.py`. These verify the freeze, replay the score archives, check the earlier skyline decisions, and summarize the archived landmark and exact-angle tests. The published weights and scores allow replay without Joshi.
+From dual/ with Python 3.11+ and NumPy, run `python study.py` and `python audit.py`. These verify the freeze, replay the score archives, check the earlier skyline decisions, and summarize the archived landmark and exact-angle tests. The published weights and scores allow replay without the original server.
 
-Full generation needs the earlier simulation, feature and terrain archives on Joshi and one CUDA GPU. Run `python experts.py`, `python hierarchy.py fit` and `python study.py fit`. Preserve the calibration outputs before running `python hierarchy.py test` and `python diagnose.py` and `python oracle.py`. The [freeze](freeze.sha256) and [test manifest](archive.sha256) describe the original files. Retraining and GPU reductions can change hashes and small numerical details.
+Full generation needs the earlier simulation, feature and terrain archives on the original server and one CUDA GPU. Run `python experts.py`, `python hierarchy.py fit` and `python study.py fit`. Preserve the calibration outputs before running `python hierarchy.py test` and `python diagnose.py` and `python oracle.py`. The [freeze](freeze.sha256) and [test manifest](archive.sha256) describe the original files. Retraining and GPU reductions can change hashes and small numerical details.

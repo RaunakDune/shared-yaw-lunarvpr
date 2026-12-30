@@ -60,6 +60,6 @@ On the four held-out simulation regions the equal-region mean normal error (one 
 
 Run `python study.py` and `python audit.py` with NumPy and Python 3.11 or later from this directory. These commands use the released score archives, earlier contrast inputs and frozen weights manifest. The audit checks calibration, labels, test counts and the earlier skyline results under the earlier frame rule.
 
-For full regeneration on Joshi use the original contrast archive, PyTorch, NumPy, SciPy and OpenCV. From dense/ run `python ../dense_learning/prepare.py 0 2 4 6`. From dense_learning/ run `python train.py`, `python score.py 0 2 4 6` and `python study.py fit`. Freeze before preparing and scoring regions 1 3 5 7 15 16 17. Rebuilding produces new files whose byte hashes may vary. [Archive manifest](archive.sha256)
+For full regeneration on the original server use the original contrast archive, PyTorch, NumPy, SciPy and OpenCV. From dense/ run `python ../dense_learning/prepare.py 0 2 4 6`. From dense_learning/ run `python train.py`, `python score.py 0 2 4 6` and `python study.py fit`. Freeze before preparing and scoring regions 1 3 5 7 15 16 17. Rebuilding produces new files whose byte hashes may vary. [Archive manifest](archive.sha256)
 
 On the training tensors, checks.py passed finite differences for opacity, conditional depth and radiance. Both trained geometry heads had nonzero gradients through opacity and normals. The maximum identity reprojection error was 2.39e-7 in normalized image coordinates.

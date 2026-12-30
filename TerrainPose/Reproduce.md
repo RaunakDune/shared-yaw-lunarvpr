@@ -14,7 +14,7 @@ The map arrays have shape 9 by 3600 by 3. The last axis is elevation angle in de
 
 ## Rebuild the scores from the source data
 
-The bundled maps, labels, NetVLAD and Shared-Yaw scores, and extracted observations suffice for the geometric fit. External inputs for rebuilding them include the Galatea Apollo archive on joshi, the earlier ApolloStudy score and label files, and the [PDS float elevation tile](https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/sldem2015/tiles/float_img/). Raw imagery and full elevation rasters are excluded. The archived baseline scores come from the same Apollo 15 query ordering. No GPU is required.
+The bundled maps, labels, NetVLAD and Shared-Yaw scores, and extracted observations suffice for the geometric fit. External inputs for rebuilding them include the original Galatea Apollo archive, the earlier ApolloStudy score and label files, and the [PDS float elevation tile](https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/sldem2015/tiles/float_img/). Raw imagery and full elevation rasters are excluded. The archived baseline scores come from the same Apollo 15 query ordering. No GPU is required.
 
 Run in a fresh copy under Linux with Python, NumPy, OpenCV with SIFT, SciPy, rasterio, curl and GCC with OpenMP. The first four commands below can be skipped if using the archived maps and observations. The regional download requests 14 slices of 128 rows and verifies lengths. regional.log lists their run hashes. sldem.lbl describes the source. The LROC GeoTIFF was the archived NAC_DTM_APOLLO15.TIF v1.9. The code uses ~/apollo_bench/dtm, ~/apollo_bench/views_a15/views.json and ~/apollo_bench/img.
 

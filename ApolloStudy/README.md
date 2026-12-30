@@ -4,7 +4,7 @@
 
 ## Data and scoring
 
-I used the archived Apollo 15 benchmark on joshi with all 261 processed real photographs from 14 panoramas, 108 synthetic DESPINA seed-0 images and 108 matching shaded DEM images. Each gallery covers nine stations at twelve headings spaced 30 degrees apart. The query and reference domains differ. This evaluates photo-to-render retrieval. There is no real-to-real test here.
+I used the archived Apollo 15 benchmark with all 261 processed real photographs from 14 panoramas, 108 synthetic DESPINA seed-0 images and 108 matching shaded DEM images. Each gallery covers nine stations at twelve headings spaced 30 degrees apart. The query and reference domains differ. This evaluates photo-to-render retrieval. There is no real-to-real test here.
 
 The [Galatea protocol](https://github.com/RaunakDune/galatea-lunar-vpr/blob/d05a8a226ce934e3440b38ce855b029fe26591e5/src/apollo/apollo_r2r.py) counts a hit when the highest-scoring view belongs to the correct station. Station 8 is merged with ALSEP. The SEVA panoramas and stations without rendered references are excluded. R@5 allows any of the top five **views** to come from the correct station. Uniform random selection gives 11.11% R@1 and 45.17% R@5. This task differs from the LunarSim distance-and-heading test, so absolute percentages cannot be compared directly.
 

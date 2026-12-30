@@ -1,4 +1,4 @@
-"""New paired polar sweeps on actual LOLA strips. Run from dense/ on Joshi."""
+"""New paired polar sweeps on actual LOLA strips. Run from dense/ on the original server."""
 import sys
 sys.path[:0]=['../semantic','../cast_shadow','.']
 import terrain_views as tv
