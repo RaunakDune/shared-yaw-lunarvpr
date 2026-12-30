@@ -1,0 +1,799 @@
+set,mode,kind,photographs,old_photographs,a,b,measure,difference,low,high
+turned,documents,clean,six,all,new,old,hit,1.995,0.896,3.308
+turned,documents,clean,six,all,new,old,bits,-0.06,-0.09,-0.032
+turned,documents,clean,six,all,new,old,hit images,3.763,2.298,5.303
+turned,documents,clean,six,all,two,old,hit,1.503,-0.088,3.22
+turned,documents,clean,six,all,two,old,bits,-0.049,-0.105,0.004
+turned,documents,clean,six,all,two,old,hit images,5.051,2.576,7.538
+turned,documents,clean,six,all,suggested,old,hit,-1.225,-2.386,-0.038
+turned,documents,clean,six,all,suggested,old,bits,0.071,0.023,0.113
+turned,documents,clean,six,all,suggested,old,hit images,-2.197,-3.46,-0.96
+turned,documents,clean,six,all,refitted,old,hit,0.101,-1.237,1.465
+turned,documents,clean,six,all,refitted,old,bits,0.014,-0.044,0.067
+turned,documents,clean,six,all,refitted,old,hit images,3.75,2.222,5.316
+turned,documents,clean,six,all,new,terrain,hit,21.515,17.412,25.682
+turned,documents,clean,six,all,new,terrain,bits,-0.878,-1.031,-0.726
+turned,documents,clean,six,half,new,old,hit,0.492,-0.354,1.515
+turned,documents,clean,six,half,new,old,bits,-0.018,-0.037,-0.0
+turned,documents,clean,six,half,new,old,hit images,0.745,-0.038,1.578
+turned,documents,clean,six,half,two,old,hit,0.682,-0.556,2.146
+turned,documents,clean,six,half,two,old,bits,-0.012,-0.046,0.019
+turned,documents,clean,six,half,two,old,hit images,0.316,-1.326,1.97
+turned,documents,clean,six,half,suggested,old,hit,0.076,-0.821,1.01
+turned,documents,clean,six,half,suggested,old,bits,0.033,0.006,0.06
+turned,documents,clean,six,half,suggested,old,hit images,-0.379,-1.174,0.391
+turned,documents,clean,six,half,refitted,old,hit,0.808,-0.417,2.26
+turned,documents,clean,six,half,refitted,old,bits,0.012,-0.021,0.041
+turned,documents,clean,six,half,refitted,old,hit images,1.389,0.657,2.172
+turned,documents,clean,six,half,new,terrain,hit,8.662,5.518,11.869
+turned,documents,clean,six,half,new,terrain,bits,-0.339,-0.435,-0.248
+turned,documents,clean,six,gone,new,old,hit,1.086,0.442,1.73
+turned,documents,clean,six,gone,new,old,bits,-0.018,-0.028,-0.008
+turned,documents,clean,six,gone,new,old,hit images,0.24,0.025,0.53
+turned,documents,clean,six,gone,two,old,hit,2.134,1.162,3.207
+turned,documents,clean,six,gone,two,old,bits,-0.043,-0.062,-0.024
+turned,documents,clean,six,gone,two,old,hit images,0.77,0.366,1.276
+turned,documents,clean,six,gone,suggested,old,hit,1.515,0.758,2.323
+turned,documents,clean,six,gone,suggested,old,bits,-0.04,-0.059,-0.022
+turned,documents,clean,six,gone,suggested,old,hit images,-0.063,-0.152,0.0
+turned,documents,clean,six,gone,refitted,old,hit,2.02,1.149,2.942
+turned,documents,clean,six,gone,refitted,old,bits,-0.039,-0.058,-0.02
+turned,documents,clean,six,gone,refitted,old,hit images,0.013,-0.051,0.101
+turned,documents,clean,six,gone,new,terrain,hit,-3.561,-5.631,-1.616
+turned,documents,clean,six,gone,new,terrain,bits,-0.05,-0.088,-0.011
+turned,documents,clean,all,all,new,old,hit,2.02,0.0,4.545
+turned,documents,clean,all,all,new,old,bits,-0.039,-0.068,-0.012
+turned,documents,clean,all,all,new,old,hit images,3.535,0.0,7.071
+turned,documents,clean,all,all,two,old,hit,2.02,-1.01,5.556
+turned,documents,clean,all,all,two,old,bits,-0.022,-0.074,0.023
+turned,documents,clean,all,all,two,old,hit images,4.04,-0.505,8.598
+turned,documents,clean,all,all,suggested,old,hit,-2.02,-5.051,1.01
+turned,documents,clean,all,all,suggested,old,bits,0.057,0.02,0.092
+turned,documents,clean,all,all,suggested,old,hit images,-2.525,-6.061,1.01
+turned,documents,clean,all,all,refitted,old,hit,-0.505,-3.535,2.525
+turned,documents,clean,all,all,refitted,old,bits,0.024,-0.025,0.07
+turned,documents,clean,all,all,refitted,old,hit images,3.535,0.505,6.566
+turned,documents,clean,all,all,new,terrain,hit,14.646,9.596,20.202
+turned,documents,clean,all,all,new,terrain,bits,-0.687,-0.867,-0.524
+turned,documents,clean,all,half,new,old,hit,1.01,0.0,2.525
+turned,documents,clean,all,half,new,old,bits,-0.012,-0.032,0.005
+turned,documents,clean,all,half,new,old,hit images,1.515,-0.505,3.535
+turned,documents,clean,all,half,two,old,hit,1.515,0.0,3.535
+turned,documents,clean,all,half,two,old,bits,-0.005,-0.038,0.023
+turned,documents,clean,all,half,two,old,hit images,1.01,-2.02,4.04
+turned,documents,clean,all,half,suggested,old,hit,0.505,-1.01,2.02
+turned,documents,clean,all,half,suggested,old,bits,0.027,0.002,0.052
+turned,documents,clean,all,half,suggested,old,hit images,0.505,-1.01,2.02
+turned,documents,clean,all,half,refitted,old,hit,0.0,-2.02,2.02
+turned,documents,clean,all,half,refitted,old,bits,0.018,-0.014,0.047
+turned,documents,clean,all,half,refitted,old,hit images,1.515,-0.505,3.535
+turned,documents,clean,all,half,new,terrain,hit,5.556,2.02,9.091
+turned,documents,clean,all,half,new,terrain,bits,-0.25,-0.344,-0.165
+turned,documents,clean,all,gone,new,old,hit,0.0,-2.02,2.02
+turned,documents,clean,all,gone,new,old,bits,-0.006,-0.021,0.009
+turned,documents,clean,all,gone,new,old,hit images,0.0,0.0,0.0
+turned,documents,clean,all,gone,two,old,hit,0.0,-2.02,2.02
+turned,documents,clean,all,gone,two,old,bits,-0.016,-0.043,0.01
+turned,documents,clean,all,gone,two,old,hit images,0.0,0.0,0.0
+turned,documents,clean,all,gone,suggested,old,hit,1.515,-0.505,3.535
+turned,documents,clean,all,gone,suggested,old,bits,-0.013,-0.035,0.008
+turned,documents,clean,all,gone,suggested,old,hit images,0.0,0.0,0.0
+turned,documents,clean,all,gone,refitted,old,hit,-1.01,-3.03,1.01
+turned,documents,clean,all,gone,refitted,old,bits,-0.007,-0.029,0.015
+turned,documents,clean,all,gone,refitted,old,hit images,0.0,0.0,0.0
+turned,documents,clean,all,gone,new,terrain,hit,-2.02,-5.556,1.515
+turned,documents,clean,all,gone,new,terrain,bits,-0.048,-0.107,0.012
+turned,documents,clean,three,all,new,old,hit,1.313,0.303,2.311
+turned,documents,clean,three,all,new,old,bits,-0.054,-0.081,-0.027
+turned,documents,clean,three,all,new,old,hit images,2.992,1.616,4.381
+turned,documents,clean,three,all,two,old,hit,0.619,-0.934,2.172
+turned,documents,clean,three,all,two,old,bits,-0.03,-0.081,0.02
+turned,documents,clean,three,all,two,old,hit images,3.952,1.793,6.199
+turned,documents,clean,three,all,suggested,old,hit,-2.033,-3.081,-0.997
+turned,documents,clean,three,all,suggested,old,bits,0.09,0.051,0.126
+turned,documents,clean,three,all,suggested,old,hit images,-1.376,-2.449,-0.379
+turned,documents,clean,three,all,refitted,old,hit,0.152,-0.985,1.301
+turned,documents,clean,three,all,refitted,old,bits,0.025,-0.023,0.071
+turned,documents,clean,three,all,refitted,old,hit images,3.409,2.146,4.684
+turned,documents,clean,three,all,new,terrain,hit,25.253,21.641,28.876
+turned,documents,clean,three,all,new,terrain,bits,-0.87,-0.999,-0.742
+turned,documents,clean,three,half,new,old,hit,0.101,-0.53,0.745
+turned,documents,clean,three,half,new,old,bits,-0.015,-0.031,0.001
+turned,documents,clean,three,half,new,old,hit images,0.606,-0.164,1.376
+turned,documents,clean,three,half,two,old,hit,-0.253,-1.313,0.884
+turned,documents,clean,three,half,two,old,bits,-0.005,-0.035,0.024
+turned,documents,clean,three,half,two,old,hit images,0.076,-1.364,1.54
+turned,documents,clean,three,half,suggested,old,hit,-0.013,-0.77,0.758
+turned,documents,clean,three,half,suggested,old,bits,0.035,0.01,0.06
+turned,documents,clean,three,half,suggested,old,hit images,-0.126,-0.795,0.568
+turned,documents,clean,three,half,refitted,old,hit,0.316,-0.53,1.212
+turned,documents,clean,three,half,refitted,old,bits,0.012,-0.018,0.039
+turned,documents,clean,three,half,refitted,old,hit images,1.364,0.619,2.121
+turned,documents,clean,three,half,new,terrain,hit,11.591,8.447,14.886
+turned,documents,clean,three,half,new,terrain,bits,-0.332,-0.42,-0.247
+turned,documents,clean,three,gone,new,old,hit,0.581,0.101,1.073
+turned,documents,clean,three,gone,new,old,bits,-0.018,-0.025,-0.01
+turned,documents,clean,three,gone,new,old,hit images,0.391,0.164,0.644
+turned,documents,clean,three,gone,two,old,hit,2.02,1.149,2.929
+turned,documents,clean,three,gone,two,old,bits,-0.043,-0.058,-0.028
+turned,documents,clean,three,gone,two,old,hit images,1.578,1.086,2.134
+turned,documents,clean,three,gone,suggested,old,hit,1.174,0.417,1.957
+turned,documents,clean,three,gone,suggested,old,bits,-0.033,-0.05,-0.017
+turned,documents,clean,three,gone,suggested,old,hit images,-0.593,-1.01,-0.278
+turned,documents,clean,three,gone,refitted,old,hit,1.326,0.644,2.008
+turned,documents,clean,three,gone,refitted,old,bits,-0.033,-0.049,-0.017
+turned,documents,clean,three,gone,refitted,old,hit images,-0.29,-0.505,-0.101
+turned,documents,clean,three,gone,new,terrain,hit,-3.119,-4.596,-1.692
+turned,documents,clean,three,gone,new,terrain,bits,-0.073,-0.103,-0.042
+turned,documents,clean,one,all,new,old,hit,0.833,-0.48,2.172
+turned,documents,clean,one,all,new,old,bits,-0.035,-0.054,-0.017
+turned,documents,clean,one,all,new,old,hit images,1.313,-0.025,2.664
+turned,documents,clean,one,all,two,old,hit,1.326,-0.619,3.245
+turned,documents,clean,one,all,two,old,bits,-0.013,-0.047,0.021
+turned,documents,clean,one,all,two,old,hit images,2.399,0.429,4.394
+turned,documents,clean,one,all,suggested,old,hit,-0.871,-2.058,0.303
+turned,documents,clean,one,all,suggested,old,bits,0.059,0.031,0.086
+turned,documents,clean,one,all,suggested,old,hit images,-0.732,-1.919,0.467
+turned,documents,clean,one,all,refitted,old,hit,0.568,-0.657,1.793
+turned,documents,clean,one,all,refitted,old,bits,0.011,-0.02,0.042
+turned,documents,clean,one,all,refitted,old,hit images,1.742,0.467,3.068
+turned,documents,clean,one,all,new,terrain,hit,24.154,21.187,27.134
+turned,documents,clean,one,all,new,terrain,bits,-0.558,-0.64,-0.476
+turned,documents,clean,one,half,new,old,hit,0.0,-0.732,0.72
+turned,documents,clean,one,half,new,old,bits,-0.008,-0.019,0.003
+turned,documents,clean,one,half,new,old,hit images,0.139,-0.72,0.997
+turned,documents,clean,one,half,two,old,hit,-0.379,-1.616,0.783
+turned,documents,clean,one,half,two,old,bits,0.004,-0.016,0.023
+turned,documents,clean,one,half,two,old,hit images,-0.379,-1.743,0.972
+turned,documents,clean,one,half,suggested,old,hit,1.313,0.404,2.247
+turned,documents,clean,one,half,suggested,old,bits,0.031,0.013,0.048
+turned,documents,clean,one,half,suggested,old,hit images,1.389,0.429,2.386
+turned,documents,clean,one,half,refitted,old,hit,1.301,0.48,2.134
+turned,documents,clean,one,half,refitted,old,bits,0.012,-0.007,0.03
+turned,documents,clean,one,half,refitted,old,hit images,1.692,0.795,2.626
+turned,documents,clean,one,half,new,terrain,hit,11.086,8.359,13.99
+turned,documents,clean,one,half,new,terrain,bits,-0.224,-0.281,-0.169
+turned,documents,clean,one,gone,new,old,hit,2.689,1.591,3.813
+turned,documents,clean,one,gone,new,old,bits,-0.01,-0.014,-0.005
+turned,documents,clean,one,gone,new,old,hit images,3.093,1.944,4.268
+turned,documents,clean,one,gone,two,old,hit,8.043,6.364,9.735
+turned,documents,clean,one,gone,two,old,bits,-0.024,-0.033,-0.015
+turned,documents,clean,one,gone,two,old,hit images,9.028,7.298,10.808
+turned,documents,clean,one,gone,suggested,old,hit,-4.028,-5.189,-2.891
+turned,documents,clean,one,gone,suggested,old,bits,0.033,0.022,0.043
+turned,documents,clean,one,gone,suggested,old,hit images,-4.886,-5.884,-3.927
+turned,documents,clean,one,gone,refitted,old,hit,-1.351,-2.412,-0.341
+turned,documents,clean,one,gone,refitted,old,bits,0.031,0.021,0.041
+turned,documents,clean,one,gone,refitted,old,hit images,-2.235,-3.093,-1.376
+turned,documents,clean,one,gone,new,terrain,hit,8.598,6.856,10.354
+turned,documents,clean,one,gone,new,terrain,bits,-0.181,-0.199,-0.162
+turned,documents,mix,six,all,new,old,hit,0.24,-0.518,1.023
+turned,documents,mix,six,all,new,old,bits,-0.001,-0.03,0.029
+turned,documents,mix,six,all,new,old,hit images,1.755,-0.24,3.826
+turned,documents,mix,six,all,two,old,hit,-1.187,-2.639,0.278
+turned,documents,mix,six,all,two,old,bits,0.051,-0.004,0.109
+turned,documents,mix,six,all,two,old,hit images,1.035,-1.856,4.015
+turned,documents,mix,six,all,suggested,old,hit,-1.351,-2.386,-0.354
+turned,documents,mix,six,all,suggested,old,bits,0.05,0.016,0.086
+turned,documents,mix,six,all,suggested,old,hit images,-2.639,-4.962,-0.316
+turned,documents,mix,six,all,refitted,old,hit,-0.164,-1.136,0.821
+turned,documents,mix,six,all,refitted,old,bits,0.02,-0.019,0.06
+turned,documents,mix,six,all,refitted,old,hit images,2.071,0.038,4.23
+turned,documents,mix,six,all,new,terrain,hit,9.104,5.77,12.475
+turned,documents,mix,six,all,new,terrain,bits,-0.385,-0.49,-0.282
+turned,documents,mix,six,half,new,old,hit,0.48,-0.568,1.818
+turned,documents,mix,six,half,new,old,bits,-0.005,-0.021,0.011
+turned,documents,mix,six,half,new,old,hit images,0.972,-0.177,2.197
+turned,documents,mix,six,half,two,old,hit,-0.126,-1.225,0.909
+turned,documents,mix,six,half,two,old,bits,0.006,-0.025,0.038
+turned,documents,mix,six,half,two,old,hit images,0.619,-1.174,2.462
+turned,documents,mix,six,half,suggested,old,hit,0.0,-0.997,0.96
+turned,documents,mix,six,half,suggested,old,bits,0.008,-0.019,0.033
+turned,documents,mix,six,half,suggested,old,hit images,-0.669,-1.856,0.518
+turned,documents,mix,six,half,refitted,old,hit,0.619,-0.404,1.692
+turned,documents,mix,six,half,refitted,old,bits,-0.006,-0.034,0.02
+turned,documents,mix,six,half,refitted,old,hit images,1.313,0.152,2.551
+turned,documents,mix,six,half,new,terrain,hit,3.119,0.606,5.732
+turned,documents,mix,six,half,new,terrain,bits,-0.13,-0.198,-0.061
+turned,documents,mix,six,gone,new,old,hit,0.556,-0.202,1.338
+turned,documents,mix,six,gone,new,old,bits,-0.006,-0.016,0.004
+turned,documents,mix,six,gone,new,old,hit images,0.0,-0.303,0.278
+turned,documents,mix,six,gone,two,old,hit,1.831,0.644,3.043
+turned,documents,mix,six,gone,two,old,bits,-0.019,-0.037,-0.001
+turned,documents,mix,six,gone,two,old,hit images,0.934,0.265,1.604
+turned,documents,mix,six,gone,suggested,old,hit,0.013,-1.035,0.909
+turned,documents,mix,six,gone,suggested,old,bits,0.018,0.004,0.032
+turned,documents,mix,six,gone,suggested,old,hit images,-0.455,-0.884,-0.126
+turned,documents,mix,six,gone,refitted,old,hit,1.237,0.467,2.058
+turned,documents,mix,six,gone,refitted,old,bits,0.019,0.004,0.034
+turned,documents,mix,six,gone,refitted,old,hit images,-0.417,-0.783,-0.126
+turned,documents,mix,six,gone,new,terrain,hit,-0.795,-2.298,0.669
+turned,documents,mix,six,gone,new,terrain,bits,-0.126,-0.153,-0.099
+turned,documents,mix,all,all,new,old,hit,0.0,-1.515,1.515
+turned,documents,mix,all,all,new,old,bits,0.01,-0.018,0.04
+turned,documents,mix,all,all,new,old,hit images,1.01,-3.03,5.556
+turned,documents,mix,all,all,two,old,hit,-1.01,-3.535,1.515
+turned,documents,mix,all,all,two,old,bits,0.063,0.01,0.122
+turned,documents,mix,all,all,two,old,hit images,0.505,-5.051,6.061
+turned,documents,mix,all,all,suggested,old,hit,-1.515,-4.04,1.01
+turned,documents,mix,all,all,suggested,old,bits,0.067,0.032,0.104
+turned,documents,mix,all,all,suggested,old,hit images,-4.04,-9.091,1.01
+turned,documents,mix,all,all,refitted,old,hit,-2.02,-4.545,0.0
+turned,documents,mix,all,all,refitted,old,bits,0.053,0.016,0.094
+turned,documents,mix,all,all,refitted,old,hit images,1.515,-2.525,5.556
+turned,documents,mix,all,all,new,terrain,hit,8.081,4.04,12.121
+turned,documents,mix,all,all,new,terrain,bits,-0.371,-0.485,-0.264
+turned,documents,mix,all,half,new,old,hit,0.505,-1.01,2.02
+turned,documents,mix,all,half,new,old,bits,0.001,-0.014,0.016
+turned,documents,mix,all,half,new,old,hit images,0.0,-2.02,2.525
+turned,documents,mix,all,half,two,old,hit,-1.01,-3.03,0.505
+turned,documents,mix,all,half,two,old,bits,0.016,-0.014,0.046
+turned,documents,mix,all,half,two,old,hit images,0.505,-3.03,4.04
+turned,documents,mix,all,half,suggested,old,hit,-0.505,-2.525,1.515
+turned,documents,mix,all,half,suggested,old,bits,0.02,-0.003,0.043
+turned,documents,mix,all,half,suggested,old,hit images,-0.505,-2.02,1.01
+turned,documents,mix,all,half,refitted,old,hit,0.505,-1.515,2.525
+turned,documents,mix,all,half,refitted,old,bits,0.017,-0.007,0.041
+turned,documents,mix,all,half,refitted,old,hit images,1.515,-1.01,4.04
+turned,documents,mix,all,half,new,terrain,hit,4.04,1.01,7.576
+turned,documents,mix,all,half,new,terrain,bits,-0.137,-0.202,-0.074
+turned,documents,mix,all,gone,new,old,hit,1.01,-0.505,3.03
+turned,documents,mix,all,gone,new,old,bits,0.002,-0.01,0.015
+turned,documents,mix,all,gone,new,old,hit images,0.0,0.0,0.0
+turned,documents,mix,all,gone,two,old,hit,1.515,-0.505,3.535
+turned,documents,mix,all,gone,two,old,bits,-0.002,-0.025,0.022
+turned,documents,mix,all,gone,two,old,hit images,0.505,0.0,1.515
+turned,documents,mix,all,gone,suggested,old,hit,1.01,-1.01,3.03
+turned,documents,mix,all,gone,suggested,old,bits,0.019,-0.0,0.039
+turned,documents,mix,all,gone,suggested,old,hit images,0.0,0.0,0.0
+turned,documents,mix,all,gone,refitted,old,hit,2.525,0.505,5.051
+turned,documents,mix,all,gone,refitted,old,bits,0.025,0.006,0.046
+turned,documents,mix,all,gone,refitted,old,hit images,0.0,0.0,0.0
+turned,documents,mix,all,gone,new,terrain,hit,1.01,-2.02,4.04
+turned,documents,mix,all,gone,new,terrain,bits,-0.097,-0.139,-0.054
+turned,documents,mix,three,all,new,old,hit,-0.063,-1.061,0.934
+turned,documents,mix,three,all,new,old,bits,-0.012,-0.04,0.015
+turned,documents,mix,three,all,new,old,hit images,0.909,-0.366,2.21
+turned,documents,mix,three,all,two,old,hit,-1.25,-2.879,0.391
+turned,documents,mix,three,all,two,old,bits,0.032,-0.021,0.085
+turned,documents,mix,three,all,two,old,hit images,-0.455,-2.702,1.843
+turned,documents,mix,three,all,suggested,old,hit,-1.212,-2.437,0.013
+turned,documents,mix,three,all,suggested,old,bits,0.015,-0.018,0.049
+turned,documents,mix,three,all,suggested,old,hit images,-1.111,-2.664,0.467
+turned,documents,mix,three,all,refitted,old,hit,-0.202,-1.351,0.934
+turned,documents,mix,three,all,refitted,old,bits,-0.014,-0.049,0.021
+turned,documents,mix,three,all,refitted,old,hit images,1.187,-0.139,2.551
+turned,documents,mix,three,all,new,terrain,hit,10.29,7.298,13.384
+turned,documents,mix,three,all,new,terrain,bits,-0.315,-0.411,-0.221
+turned,documents,mix,three,half,new,old,hit,0.139,-0.492,0.758
+turned,documents,mix,three,half,new,old,bits,-0.011,-0.027,0.005
+turned,documents,mix,three,half,new,old,hit images,0.758,-0.013,1.553
+turned,documents,mix,three,half,two,old,hit,-0.253,-1.427,0.846
+turned,documents,mix,three,half,two,old,bits,-0.002,-0.034,0.029
+turned,documents,mix,three,half,two,old,hit images,-0.215,-1.641,1.225
+turned,documents,mix,three,half,suggested,old,hit,-0.215,-0.997,0.556
+turned,documents,mix,three,half,suggested,old,bits,-0.003,-0.029,0.02
+turned,documents,mix,three,half,suggested,old,hit images,0.341,-0.543,1.225
+turned,documents,mix,three,half,refitted,old,hit,0.543,-0.328,1.389
+turned,documents,mix,three,half,refitted,old,bits,-0.018,-0.044,0.007
+turned,documents,mix,three,half,refitted,old,hit images,1.654,0.821,2.551
+turned,documents,mix,three,half,new,terrain,hit,4.823,2.462,7.323
+turned,documents,mix,three,half,new,terrain,bits,-0.11,-0.173,-0.045
+turned,documents,mix,three,gone,new,old,hit,0.783,0.227,1.351
+turned,documents,mix,three,gone,new,old,bits,-0.009,-0.016,-0.002
+turned,documents,mix,three,gone,new,old,hit images,0.126,-0.391,0.631
+turned,documents,mix,three,gone,two,old,hit,2.803,1.793,3.876
+turned,documents,mix,three,gone,two,old,bits,-0.021,-0.034,-0.007
+turned,documents,mix,three,gone,two,old,hit images,2.298,1.313,3.321
+turned,documents,mix,three,gone,suggested,old,hit,0.568,-0.139,1.301
+turned,documents,mix,three,gone,suggested,old,bits,0.028,0.017,0.04
+turned,documents,mix,three,gone,suggested,old,hit images,-1.427,-1.919,-0.985
+turned,documents,mix,three,gone,refitted,old,hit,0.808,0.088,1.553
+turned,documents,mix,three,gone,refitted,old,bits,0.028,0.016,0.041
+turned,documents,mix,three,gone,refitted,old,hit images,-1.326,-1.844,-0.846
+turned,documents,mix,three,gone,new,terrain,hit,-0.354,-1.667,0.934
+turned,documents,mix,three,gone,new,terrain,bits,-0.163,-0.183,-0.144
+turned,documents,mix,one,all,new,old,hit,0.253,-0.96,1.477
+turned,documents,mix,one,all,new,old,bits,-0.015,-0.033,0.004
+turned,documents,mix,one,all,new,old,hit images,0.505,-0.821,1.806
+turned,documents,mix,one,all,two,old,hit,-0.745,-2.727,1.187
+turned,documents,mix,one,all,two,old,bits,0.009,-0.028,0.045
+turned,documents,mix,one,all,two,old,hit images,-0.694,-2.765,1.301
+turned,documents,mix,one,all,suggested,old,hit,0.177,-0.997,1.389
+turned,documents,mix,one,all,suggested,old,bits,-0.012,-0.035,0.011
+turned,documents,mix,one,all,suggested,old,hit images,-0.088,-1.427,1.25
+turned,documents,mix,one,all,refitted,old,hit,0.694,-0.581,1.97
+turned,documents,mix,one,all,refitted,old,bits,-0.027,-0.05,-0.005
+turned,documents,mix,one,all,refitted,old,hit images,0.669,-0.644,2.008
+turned,documents,mix,one,all,new,terrain,hit,12.21,9.697,14.886
+turned,documents,mix,one,all,new,terrain,bits,-0.17,-0.229,-0.114
+turned,documents,mix,one,half,new,old,hit,0.101,-0.745,0.922
+turned,documents,mix,one,half,new,old,bits,-0.01,-0.021,0.001
+turned,documents,mix,one,half,new,old,hit images,-0.177,-1.061,0.682
+turned,documents,mix,one,half,two,old,hit,-0.328,-1.629,0.884
+turned,documents,mix,one,half,two,old,bits,-0.003,-0.026,0.018
+turned,documents,mix,one,half,two,old,hit images,-1.174,-2.664,0.215
+turned,documents,mix,one,half,suggested,old,hit,1.275,0.53,2.02
+turned,documents,mix,one,half,suggested,old,bits,-0.005,-0.023,0.011
+turned,documents,mix,one,half,suggested,old,hit images,0.429,-0.265,1.136
+turned,documents,mix,one,half,refitted,old,hit,1.465,0.581,2.336
+turned,documents,mix,one,half,refitted,old,bits,-0.013,-0.031,0.004
+turned,documents,mix,one,half,refitted,old,hit images,0.808,-0.114,1.73
+turned,documents,mix,one,half,new,terrain,hit,5.619,3.485,7.828
+turned,documents,mix,one,half,new,terrain,bits,-0.071,-0.111,-0.031
+turned,documents,mix,one,gone,new,old,hit,0.795,-0.808,2.348
+turned,documents,mix,one,gone,new,old,bits,-0.009,-0.012,-0.005
+turned,documents,mix,one,gone,new,old,hit images,0.644,-1.073,2.336
+turned,documents,mix,one,gone,two,old,hit,4.924,2.677,7.121
+turned,documents,mix,one,gone,two,old,bits,-0.016,-0.023,-0.008
+turned,documents,mix,one,gone,two,old,hit images,5.265,2.992,7.589
+turned,documents,mix,one,gone,suggested,old,hit,-7.639,-9.457,-5.909
+turned,documents,mix,one,gone,suggested,old,bits,0.077,0.069,0.085
+turned,documents,mix,one,gone,suggested,old,hit images,-9.747,-11.578,-8.018
+turned,documents,mix,one,gone,refitted,old,hit,-6.136,-7.854,-4.482
+turned,documents,mix,one,gone,refitted,old,bits,0.073,0.065,0.081
+turned,documents,mix,one,gone,refitted,old,hit images,-8.068,-9.747,-6.503
+turned,documents,mix,one,gone,new,terrain,hit,12.386,10.593,14.167
+turned,documents,mix,one,gone,new,terrain,bits,-0.246,-0.258,-0.234
+turned,panorama,clean,six,all,new,old,hit,0.0,0.0,0.0
+turned,panorama,clean,six,all,new,old,bits,-0.051,-0.081,-0.024
+turned,panorama,clean,six,all,new,old,hit images,6.061,1.515,12.121
+turned,panorama,clean,six,all,two,old,hit,0.0,0.0,0.0
+turned,panorama,clean,six,all,two,old,bits,-0.079,-0.129,-0.036
+turned,panorama,clean,six,all,two,old,hit images,6.061,1.515,12.121
+turned,panorama,clean,six,all,suggested,old,hit,-1.515,-4.545,0.0
+turned,panorama,clean,six,all,suggested,old,bits,0.037,-0.051,0.11
+turned,panorama,clean,six,all,suggested,old,hit images,-6.061,-12.121,-1.515
+turned,panorama,clean,six,all,refitted,old,hit,-1.515,-4.545,0.0
+turned,panorama,clean,six,all,refitted,old,bits,-0.014,-0.089,0.042
+turned,panorama,clean,six,all,refitted,old,hit images,6.061,0.0,13.636
+turned,panorama,clean,six,all,new,terrain,hit,19.697,10.606,28.788
+turned,panorama,clean,six,all,new,terrain,bits,-0.824,-1.13,-0.519
+turned,panorama,clean,six,half,new,old,hit,1.515,0.0,4.545
+turned,panorama,clean,six,half,new,old,bits,-0.039,-0.068,-0.015
+turned,panorama,clean,six,half,new,old,hit images,0.0,0.0,0.0
+turned,panorama,clean,six,half,two,old,hit,1.515,0.0,4.545
+turned,panorama,clean,six,half,two,old,bits,-0.062,-0.107,-0.023
+turned,panorama,clean,six,half,two,old,hit images,0.0,0.0,0.0
+turned,panorama,clean,six,half,suggested,old,hit,-1.515,-4.545,0.0
+turned,panorama,clean,six,half,suggested,old,bits,-0.003,-0.072,0.053
+turned,panorama,clean,six,half,suggested,old,hit images,-4.545,-10.606,0.0
+turned,panorama,clean,six,half,refitted,old,hit,0.0,-4.545,4.545
+turned,panorama,clean,six,half,refitted,old,bits,-0.029,-0.089,0.02
+turned,panorama,clean,six,half,refitted,old,hit images,0.0,-4.545,4.545
+turned,panorama,clean,six,half,new,terrain,hit,9.091,3.03,16.667
+turned,panorama,clean,six,half,new,terrain,bits,-0.375,-0.6,-0.145
+turned,panorama,clean,six,gone,new,old,hit,1.515,0.0,4.545
+turned,panorama,clean,six,gone,new,old,bits,0.014,-0.003,0.032
+turned,panorama,clean,six,gone,new,old,hit images,1.515,0.0,4.545
+turned,panorama,clean,six,gone,two,old,hit,1.515,0.0,4.545
+turned,panorama,clean,six,gone,two,old,bits,0.039,0.002,0.078
+turned,panorama,clean,six,gone,two,old,hit images,3.03,0.0,7.576
+turned,panorama,clean,six,gone,suggested,old,hit,-4.545,-9.091,0.0
+turned,panorama,clean,six,gone,suggested,old,bits,0.022,-0.058,0.084
+turned,panorama,clean,six,gone,suggested,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,six,gone,refitted,old,hit,0.0,-4.545,4.545
+turned,panorama,clean,six,gone,refitted,old,bits,0.033,-0.036,0.088
+turned,panorama,clean,six,gone,refitted,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,six,gone,new,terrain,hit,1.515,-4.545,7.576
+turned,panorama,clean,six,gone,new,terrain,bits,-0.046,-0.177,0.136
+turned,panorama,clean,three,all,new,old,hit,3.03,0.0,7.576
+turned,panorama,clean,three,all,new,old,bits,-0.097,-0.161,-0.047
+turned,panorama,clean,three,all,new,old,hit images,6.061,1.515,12.121
+turned,panorama,clean,three,all,two,old,hit,4.545,0.0,9.091
+turned,panorama,clean,three,all,two,old,bits,-0.156,-0.271,-0.069
+turned,panorama,clean,three,all,two,old,hit images,7.576,1.515,13.636
+turned,panorama,clean,three,all,suggested,old,hit,-1.515,-4.545,0.0
+turned,panorama,clean,three,all,suggested,old,bits,0.074,0.024,0.124
+turned,panorama,clean,three,all,suggested,old,hit images,0.0,-6.061,6.061
+turned,panorama,clean,three,all,refitted,old,hit,1.515,0.0,4.545
+turned,panorama,clean,three,all,refitted,old,bits,-0.008,-0.08,0.044
+turned,panorama,clean,three,all,refitted,old,hit images,6.061,1.515,12.121
+turned,panorama,clean,three,all,new,terrain,hit,22.727,13.636,33.333
+turned,panorama,clean,three,all,new,terrain,bits,-1.041,-1.372,-0.732
+turned,panorama,clean,three,half,new,old,hit,1.515,0.0,4.545
+turned,panorama,clean,three,half,new,old,bits,-0.057,-0.117,-0.014
+turned,panorama,clean,three,half,new,old,hit images,3.03,0.0,7.576
+turned,panorama,clean,three,half,two,old,hit,0.0,-4.545,4.545
+turned,panorama,clean,three,half,two,old,bits,-0.085,-0.192,-0.009
+turned,panorama,clean,three,half,two,old,hit images,4.545,0.0,10.606
+turned,panorama,clean,three,half,suggested,old,hit,3.03,0.0,7.576
+turned,panorama,clean,three,half,suggested,old,bits,0.012,-0.035,0.057
+turned,panorama,clean,three,half,suggested,old,hit images,1.515,0.0,4.545
+turned,panorama,clean,three,half,refitted,old,hit,1.515,0.0,4.545
+turned,panorama,clean,three,half,refitted,old,bits,-0.03,-0.1,0.029
+turned,panorama,clean,three,half,refitted,old,hit images,1.515,0.0,4.545
+turned,panorama,clean,three,half,new,terrain,hit,10.606,4.545,18.182
+turned,panorama,clean,three,half,new,terrain,bits,-0.432,-0.602,-0.276
+turned,panorama,clean,three,gone,new,old,hit,0.0,0.0,0.0
+turned,panorama,clean,three,gone,new,old,bits,0.002,-0.018,0.02
+turned,panorama,clean,three,gone,new,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,three,gone,two,old,hit,-1.515,-6.061,3.03
+turned,panorama,clean,three,gone,two,old,bits,0.026,-0.015,0.066
+turned,panorama,clean,three,gone,two,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,three,gone,suggested,old,hit,0.0,0.0,0.0
+turned,panorama,clean,three,gone,suggested,old,bits,0.026,-0.018,0.068
+turned,panorama,clean,three,gone,suggested,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,three,gone,refitted,old,hit,-1.515,-4.545,0.0
+turned,panorama,clean,three,gone,refitted,old,bits,0.019,-0.032,0.066
+turned,panorama,clean,three,gone,refitted,old,hit images,-1.515,-4.545,0.0
+turned,panorama,clean,three,gone,new,terrain,hit,0.0,-4.545,4.545
+turned,panorama,clean,three,gone,new,terrain,bits,-0.149,-0.241,-0.061
+natural,documents,clean,six,all,new,old,hit,-1.477,-4.129,0.492
+natural,documents,clean,six,all,new,old,bits,0.052,0.0,0.106
+natural,documents,clean,six,all,new,old,hit images,0.076,-1.667,1.856
+natural,documents,clean,six,all,two,old,hit,-3.03,-6.098,-0.417
+natural,documents,clean,six,all,two,old,bits,0.161,0.063,0.26
+natural,documents,clean,six,all,two,old,hit images,-1.061,-4.054,1.856
+natural,documents,clean,six,all,suggested,old,hit,-1.894,-4.508,0.227
+natural,documents,clean,six,all,suggested,old,bits,0.116,0.061,0.173
+natural,documents,clean,six,all,suggested,old,hit images,-0.795,-2.348,0.606
+natural,documents,clean,six,all,refitted,old,hit,-3.333,-6.591,-0.606
+natural,documents,clean,six,all,refitted,old,bits,0.158,0.08,0.235
+natural,documents,clean,six,all,refitted,old,hit images,-0.492,-2.348,1.364
+natural,documents,clean,six,all,new,terrain,hit,24.697,17.424,32.235
+natural,documents,clean,six,all,new,terrain,bits,-1.06,-1.328,-0.81
+natural,documents,clean,six,half,new,old,hit,0.72,-0.038,1.553
+natural,documents,clean,six,half,new,old,bits,0.008,-0.014,0.029
+natural,documents,clean,six,half,new,old,hit images,0.606,-0.341,1.742
+natural,documents,clean,six,half,two,old,hit,0.303,-1.174,1.78
+natural,documents,clean,six,half,two,old,bits,0.046,0.002,0.089
+natural,documents,clean,six,half,two,old,hit images,-1.023,-3.598,0.871
+natural,documents,clean,six,half,suggested,old,hit,0.076,-1.136,1.25
+natural,documents,clean,six,half,suggested,old,bits,0.044,0.009,0.081
+natural,documents,clean,six,half,suggested,old,hit images,0.833,-0.795,2.689
+natural,documents,clean,six,half,refitted,old,hit,0.379,-0.986,1.705
+natural,documents,clean,six,half,refitted,old,bits,0.053,0.009,0.099
+natural,documents,clean,six,half,refitted,old,hit images,0.909,-0.492,2.538
+natural,documents,clean,six,half,new,terrain,hit,9.015,4.697,13.447
+natural,documents,clean,six,half,new,terrain,bits,-0.411,-0.58,-0.253
+natural,documents,clean,six,gone,new,old,hit,1.78,0.909,2.727
+natural,documents,clean,six,gone,new,old,bits,-0.037,-0.055,-0.02
+natural,documents,clean,six,gone,new,old,hit images,1.098,-0.038,3.258
+natural,documents,clean,six,gone,two,old,hit,4.28,2.424,6.288
+natural,documents,clean,six,gone,two,old,bits,-0.067,-0.102,-0.036
+natural,documents,clean,six,gone,two,old,hit images,1.932,0.189,5.076
+natural,documents,clean,six,gone,suggested,old,hit,3.674,2.273,5.303
+natural,documents,clean,six,gone,suggested,old,bits,-0.033,-0.062,-0.005
+natural,documents,clean,six,gone,suggested,old,hit images,-0.038,-0.114,0.0
+natural,documents,clean,six,gone,refitted,old,hit,3.977,2.424,5.644
+natural,documents,clean,six,gone,refitted,old,bits,-0.046,-0.08,-0.012
+natural,documents,clean,six,gone,refitted,old,hit images,0.0,-0.114,0.114
+natural,documents,clean,six,gone,new,terrain,hit,-5.189,-7.955,-2.5
+natural,documents,clean,six,gone,new,terrain,bits,-0.102,-0.163,-0.044
+natural,documents,clean,all,all,new,old,hit,-3.03,-7.576,0.0
+natural,documents,clean,all,all,new,old,bits,0.039,-0.002,0.088
+natural,documents,clean,all,all,new,old,hit images,-1.515,-6.061,3.03
+natural,documents,clean,all,all,two,old,hit,-6.061,-12.121,-1.515
+natural,documents,clean,all,all,two,old,bits,0.109,0.03,0.197
+natural,documents,clean,all,all,two,old,hit images,-3.03,-10.606,3.03
+natural,documents,clean,all,all,suggested,old,hit,-4.545,-10.606,0.0
+natural,documents,clean,all,all,suggested,old,bits,0.072,0.021,0.133
+natural,documents,clean,all,all,suggested,old,hit images,-1.515,-6.061,3.03
+natural,documents,clean,all,all,refitted,old,hit,-6.061,-12.121,-1.515
+natural,documents,clean,all,all,refitted,old,bits,0.116,0.044,0.197
+natural,documents,clean,all,all,refitted,old,hit images,-1.515,-6.061,3.03
+natural,documents,clean,all,all,new,terrain,hit,16.667,9.091,25.758
+natural,documents,clean,all,all,new,terrain,bits,-0.715,-1.056,-0.431
+natural,documents,clean,all,half,new,old,hit,0.0,0.0,0.0
+natural,documents,clean,all,half,new,old,bits,-0.001,-0.025,0.021
+natural,documents,clean,all,half,new,old,hit images,3.03,0.0,7.576
+natural,documents,clean,all,half,two,old,hit,0.0,0.0,0.0
+natural,documents,clean,all,half,two,old,bits,0.012,-0.036,0.055
+natural,documents,clean,all,half,two,old,hit images,0.0,-4.545,4.545
+natural,documents,clean,all,half,suggested,old,hit,0.0,0.0,0.0
+natural,documents,clean,all,half,suggested,old,bits,0.013,-0.02,0.05
+natural,documents,clean,all,half,suggested,old,hit images,3.03,0.0,7.576
+natural,documents,clean,all,half,refitted,old,hit,0.0,0.0,0.0
+natural,documents,clean,all,half,refitted,old,bits,0.025,-0.02,0.073
+natural,documents,clean,all,half,refitted,old,hit images,3.03,0.0,7.576
+natural,documents,clean,all,half,new,terrain,hit,1.515,-3.03,6.061
+natural,documents,clean,all,half,new,terrain,bits,-0.235,-0.411,-0.086
+natural,documents,clean,all,gone,new,old,hit,1.515,0.0,4.545
+natural,documents,clean,all,gone,new,old,bits,-0.019,-0.049,0.007
+natural,documents,clean,all,gone,new,old,hit images,0.0,0.0,0.0
+natural,documents,clean,all,gone,two,old,hit,3.03,0.0,7.576
+natural,documents,clean,all,gone,two,old,bits,-0.029,-0.083,0.016
+natural,documents,clean,all,gone,two,old,hit images,1.515,0.0,4.545
+natural,documents,clean,all,gone,suggested,old,hit,3.03,0.0,7.576
+natural,documents,clean,all,gone,suggested,old,bits,0.0,-0.029,0.028
+natural,documents,clean,all,gone,suggested,old,hit images,0.0,0.0,0.0
+natural,documents,clean,all,gone,refitted,old,hit,1.515,0.0,4.545
+natural,documents,clean,all,gone,refitted,old,bits,-0.0,-0.044,0.043
+natural,documents,clean,all,gone,refitted,old,hit images,0.0,0.0,0.0
+natural,documents,clean,all,gone,new,terrain,hit,3.03,-3.03,9.091
+natural,documents,clean,all,gone,new,terrain,bits,-0.119,-0.194,-0.049
+natural,documents,clean,three,all,new,old,hit,-2.008,-3.788,-0.379
+natural,documents,clean,three,all,new,old,bits,0.073,0.02,0.127
+natural,documents,clean,three,all,new,old,hit images,-0.152,-1.97,1.742
+natural,documents,clean,three,all,two,old,hit,-4.47,-7.121,-1.932
+natural,documents,clean,three,all,two,old,bits,0.211,0.112,0.316
+natural,documents,clean,three,all,two,old,hit images,-3.182,-6.515,0.039
+natural,documents,clean,three,all,suggested,old,hit,-1.894,-3.295,-0.492
+natural,documents,clean,three,all,suggested,old,bits,0.126,0.072,0.177
+natural,documents,clean,three,all,suggested,old,hit images,-0.417,-2.008,1.212
+natural,documents,clean,three,all,refitted,old,hit,-3.295,-5.265,-1.439
+natural,documents,clean,three,all,refitted,old,bits,0.182,0.11,0.253
+natural,documents,clean,three,all,refitted,old,hit images,-0.038,-1.742,1.78
+natural,documents,clean,three,all,new,terrain,hit,31.97,25.606,38.561
+natural,documents,clean,three,all,new,terrain,bits,-1.106,-1.327,-0.89
+natural,documents,clean,three,half,new,old,hit,-0.455,-1.515,0.53
+natural,documents,clean,three,half,new,old,bits,0.011,-0.014,0.035
+natural,documents,clean,three,half,new,old,hit images,-0.53,-1.742,0.644
+natural,documents,clean,three,half,two,old,hit,-2.462,-4.697,-0.492
+natural,documents,clean,three,half,two,old,bits,0.056,0.007,0.103
+natural,documents,clean,three,half,two,old,hit images,-2.765,-5.265,-0.455
+natural,documents,clean,three,half,suggested,old,hit,-0.038,-1.553,1.477
+natural,documents,clean,three,half,suggested,old,bits,0.051,0.015,0.088
+natural,documents,clean,three,half,suggested,old,hit images,1.439,-0.114,3.106
+natural,documents,clean,three,half,refitted,old,hit,-0.341,-1.705,0.985
+natural,documents,clean,three,half,refitted,old,bits,0.06,0.014,0.104
+natural,documents,clean,three,half,refitted,old,hit images,1.098,-0.189,2.576
+natural,documents,clean,three,half,new,terrain,hit,15.606,9.886,21.515
+natural,documents,clean,three,half,new,terrain,bits,-0.434,-0.589,-0.287
+natural,documents,clean,three,gone,new,old,hit,2.121,1.023,3.409
+natural,documents,clean,three,gone,new,old,bits,-0.036,-0.052,-0.021
+natural,documents,clean,three,gone,new,old,hit images,1.402,-0.038,3.939
+natural,documents,clean,three,gone,two,old,hit,5.568,3.75,7.5
+natural,documents,clean,three,gone,two,old,bits,-0.072,-0.106,-0.043
+natural,documents,clean,three,gone,two,old,hit images,3.75,1.629,6.819
+natural,documents,clean,three,gone,suggested,old,hit,2.652,1.364,4.015
+natural,documents,clean,three,gone,suggested,old,bits,-0.035,-0.062,-0.008
+natural,documents,clean,three,gone,suggested,old,hit images,-0.341,-0.682,-0.076
+natural,documents,clean,three,gone,refitted,old,hit,3.409,2.083,4.848
+natural,documents,clean,three,gone,refitted,old,bits,-0.045,-0.077,-0.015
+natural,documents,clean,three,gone,refitted,old,hit images,-0.038,-0.417,0.379
+natural,documents,clean,three,gone,new,terrain,hit,-4.735,-7.197,-2.424
+natural,documents,clean,three,gone,new,terrain,bits,-0.102,-0.149,-0.054
+natural,documents,clean,one,all,new,old,hit,-2.614,-5.038,-0.341
+natural,documents,clean,one,all,new,old,bits,0.063,0.031,0.095
+natural,documents,clean,one,all,new,old,hit images,-1.818,-4.015,0.303
+natural,documents,clean,one,all,two,old,hit,-4.394,-7.538,-1.402
+natural,documents,clean,one,all,two,old,bits,0.182,0.119,0.242
+natural,documents,clean,one,all,two,old,hit images,-3.598,-6.78,-0.455
+natural,documents,clean,one,all,suggested,old,hit,-2.992,-5.227,-0.833
+natural,documents,clean,one,all,suggested,old,bits,0.121,0.073,0.165
+natural,documents,clean,one,all,suggested,old,hit images,-1.326,-3.371,0.72
+natural,documents,clean,one,all,refitted,old,hit,-3.03,-5.492,-0.682
+natural,documents,clean,one,all,refitted,old,bits,0.164,0.107,0.219
+natural,documents,clean,one,all,refitted,old,hit images,-1.742,-4.091,0.569
+natural,documents,clean,one,all,new,terrain,hit,33.598,27.879,39.432
+natural,documents,clean,one,all,new,terrain,bits,-0.806,-0.955,-0.658
+natural,documents,clean,one,half,new,old,hit,-0.341,-1.894,1.098
+natural,documents,clean,one,half,new,old,bits,0.017,0.001,0.033
+natural,documents,clean,one,half,new,old,hit images,-1.098,-2.5,0.152
+natural,documents,clean,one,half,two,old,hit,-2.652,-5.0,-0.455
+natural,documents,clean,one,half,two,old,bits,0.062,0.029,0.096
+natural,documents,clean,one,half,two,old,hit images,-3.182,-5.341,-1.174
+natural,documents,clean,one,half,suggested,old,hit,1.629,-0.265,3.939
+natural,documents,clean,one,half,suggested,old,bits,0.05,0.025,0.076
+natural,documents,clean,one,half,suggested,old,hit images,2.614,0.644,4.886
+natural,documents,clean,one,half,refitted,old,hit,0.568,-0.795,1.894
+natural,documents,clean,one,half,refitted,old,bits,0.058,0.028,0.089
+natural,documents,clean,one,half,refitted,old,hit images,1.098,-0.227,2.348
+natural,documents,clean,one,half,new,terrain,hit,17.614,11.818,23.598
+natural,documents,clean,one,half,new,terrain,bits,-0.308,-0.405,-0.215
+natural,documents,clean,one,gone,new,old,hit,4.508,2.159,6.97
+natural,documents,clean,one,gone,new,old,bits,-0.021,-0.031,-0.012
+natural,documents,clean,one,gone,new,old,hit images,4.886,2.424,7.462
+natural,documents,clean,one,gone,two,old,hit,11.591,7.841,15.644
+natural,documents,clean,one,gone,two,old,bits,-0.043,-0.06,-0.026
+natural,documents,clean,one,gone,two,old,hit images,13.598,9.356,18.22
+natural,documents,clean,one,gone,suggested,old,hit,-2.652,-4.773,-0.606
+natural,documents,clean,one,gone,suggested,old,bits,0.034,0.018,0.05
+natural,documents,clean,one,gone,suggested,old,hit images,-3.523,-5.758,-1.288
+natural,documents,clean,one,gone,refitted,old,hit,0.341,-1.932,2.727
+natural,documents,clean,one,gone,refitted,old,bits,0.027,0.01,0.044
+natural,documents,clean,one,gone,refitted,old,hit images,-0.076,-2.5,2.576
+natural,documents,clean,one,gone,new,terrain,hit,6.856,4.015,9.886
+natural,documents,clean,one,gone,new,terrain,bits,-0.199,-0.226,-0.172
+natural,panorama,clean,six,all,new,old,hit,0.0,0.0,0.0
+natural,panorama,clean,six,all,new,old,bits,0.013,-0.003,0.03
+natural,panorama,clean,six,all,new,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,six,all,two,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,six,all,two,old,bits,0.034,0.0,0.074
+natural,panorama,clean,six,all,two,old,hit images,1.515,0.0,4.545
+natural,panorama,clean,six,all,suggested,old,hit,-1.515,-6.061,3.03
+natural,panorama,clean,six,all,suggested,old,bits,0.055,0.011,0.098
+natural,panorama,clean,six,all,suggested,old,hit images,-3.03,-7.576,0.0
+natural,panorama,clean,six,all,refitted,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,six,all,refitted,old,bits,0.041,0.005,0.079
+natural,panorama,clean,six,all,refitted,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,six,all,new,terrain,hit,16.667,7.576,25.758
+natural,panorama,clean,six,all,new,terrain,bits,-0.559,-0.789,-0.352
+natural,panorama,clean,six,half,new,old,hit,0.0,-4.545,4.545
+natural,panorama,clean,six,half,new,old,bits,0.006,-0.006,0.022
+natural,panorama,clean,six,half,new,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,six,half,two,old,hit,0.0,-4.545,4.545
+natural,panorama,clean,six,half,two,old,bits,0.012,-0.016,0.048
+natural,panorama,clean,six,half,two,old,hit images,1.515,0.0,4.545
+natural,panorama,clean,six,half,suggested,old,hit,1.515,0.0,4.545
+natural,panorama,clean,six,half,suggested,old,bits,0.031,-0.003,0.064
+natural,panorama,clean,six,half,suggested,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,six,half,refitted,old,hit,0.0,-4.545,4.545
+natural,panorama,clean,six,half,refitted,old,bits,0.026,-0.01,0.061
+natural,panorama,clean,six,half,refitted,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,six,half,new,terrain,hit,6.061,-1.515,13.636
+natural,panorama,clean,six,half,new,terrain,bits,-0.239,-0.422,-0.074
+natural,panorama,clean,six,gone,new,old,hit,0.0,0.0,0.0
+natural,panorama,clean,six,gone,new,old,bits,0.008,-0.011,0.029
+natural,panorama,clean,six,gone,new,old,hit images,7.576,1.515,13.636
+natural,panorama,clean,six,gone,two,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,six,gone,two,old,bits,0.006,-0.032,0.046
+natural,panorama,clean,six,gone,two,old,hit images,0.0,-4.545,4.545
+natural,panorama,clean,six,gone,suggested,old,hit,-3.03,-7.576,0.0
+natural,panorama,clean,six,gone,suggested,old,bits,-0.015,-0.078,0.041
+natural,panorama,clean,six,gone,suggested,old,hit images,-1.515,-4.545,0.0
+natural,panorama,clean,six,gone,refitted,old,hit,0.0,0.0,0.0
+natural,panorama,clean,six,gone,refitted,old,bits,-0.009,-0.069,0.043
+natural,panorama,clean,six,gone,refitted,old,hit images,-1.515,-4.545,0.0
+natural,panorama,clean,six,gone,new,terrain,hit,1.515,-4.545,7.576
+natural,panorama,clean,six,gone,new,terrain,bits,0.096,-0.074,0.284
+natural,panorama,clean,three,all,new,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,three,all,new,old,bits,0.015,-0.014,0.046
+natural,panorama,clean,three,all,new,old,hit images,-1.515,-6.061,3.03
+natural,panorama,clean,three,all,two,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,three,all,two,old,bits,0.048,-0.016,0.117
+natural,panorama,clean,three,all,two,old,hit images,-1.515,-9.091,6.061
+natural,panorama,clean,three,all,suggested,old,hit,-3.03,-7.576,0.0
+natural,panorama,clean,three,all,suggested,old,bits,0.08,0.014,0.146
+natural,panorama,clean,three,all,suggested,old,hit images,-6.061,-12.121,-1.515
+natural,panorama,clean,three,all,refitted,old,hit,-3.03,-7.576,0.0
+natural,panorama,clean,three,all,refitted,old,bits,0.064,0.004,0.124
+natural,panorama,clean,three,all,refitted,old,hit images,-3.03,-10.606,4.545
+natural,panorama,clean,three,all,new,terrain,hit,22.727,13.636,33.333
+natural,panorama,clean,three,all,new,terrain,bits,-1.125,-1.536,-0.754
+natural,panorama,clean,three,half,new,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,three,half,new,old,bits,0.008,-0.01,0.026
+natural,panorama,clean,three,half,new,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,three,half,two,old,hit,1.515,-3.03,6.061
+natural,panorama,clean,three,half,two,old,bits,0.028,-0.005,0.064
+natural,panorama,clean,three,half,two,old,hit images,1.515,0.0,4.545
+natural,panorama,clean,three,half,suggested,old,hit,0.0,-4.545,4.545
+natural,panorama,clean,three,half,suggested,old,bits,0.064,0.008,0.119
+natural,panorama,clean,three,half,suggested,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,three,half,refitted,old,hit,-1.515,-4.545,0.0
+natural,panorama,clean,three,half,refitted,old,bits,0.042,-0.01,0.092
+natural,panorama,clean,three,half,refitted,old,hit images,0.0,0.0,0.0
+natural,panorama,clean,three,half,new,terrain,hit,9.091,1.515,16.667
+natural,panorama,clean,three,half,new,terrain,bits,-0.621,-0.973,-0.322
+natural,panorama,clean,three,gone,new,old,hit,1.515,0.0,4.545
+natural,panorama,clean,three,gone,new,old,bits,0.008,-0.015,0.032
+natural,panorama,clean,three,gone,new,old,hit images,-1.515,-4.545,0.0
+natural,panorama,clean,three,gone,two,old,hit,3.03,0.0,7.576
+natural,panorama,clean,three,gone,two,old,bits,0.016,-0.033,0.064
+natural,panorama,clean,three,gone,two,old,hit images,-3.03,-9.091,3.03
+natural,panorama,clean,three,gone,suggested,old,hit,0.0,0.0,0.0
+natural,panorama,clean,three,gone,suggested,old,bits,-0.05,-0.116,0.012
+natural,panorama,clean,three,gone,suggested,old,hit images,0.0,-4.545,4.545
+natural,panorama,clean,three,gone,refitted,old,hit,1.515,0.0,4.545
+natural,panorama,clean,three,gone,refitted,old,bits,-0.049,-0.112,0.009
+natural,panorama,clean,three,gone,refitted,old,hit images,-1.515,-4.545,0.0
+natural,panorama,clean,three,gone,new,terrain,hit,-3.03,-9.091,1.515
+natural,panorama,clean,three,gone,new,terrain,bits,-0.045,-0.163,0.084
+natural,documents,turn 0 to 30,six,all,new,old,hit,-1.62,-4.769,0.787
+natural,documents,turn 0 to 30,six,all,new,old,bits,0.065,0.006,0.126
+natural,documents,turn 0 to 30,six,all,new,old,hit images,0.093,-1.991,2.222
+natural,documents,turn 0 to 30,six,all,two,old,hit,-3.333,-6.898,-0.231
+natural,documents,turn 0 to 30,six,all,two,old,bits,0.195,0.092,0.305
+natural,documents,turn 0 to 30,six,all,two,old,hit images,-0.509,-3.796,2.685
+natural,documents,turn 0 to 30,six,all,suggested,old,hit,-2.454,-5.417,0.046
+natural,documents,turn 0 to 30,six,all,suggested,old,bits,0.15,0.098,0.208
+natural,documents,turn 0 to 30,six,all,suggested,old,hit images,-0.417,-1.759,0.972
+natural,documents,turn 0 to 30,six,all,refitted,old,hit,-3.981,-7.778,-0.787
+natural,documents,turn 0 to 30,six,all,refitted,old,bits,0.203,0.127,0.283
+natural,documents,turn 0 to 30,six,all,refitted,old,hit images,-0.324,-2.407,1.759
+natural,documents,turn 0 to 30,six,all,new,terrain,hit,29.676,21.852,37.917
+natural,documents,turn 0 to 30,six,all,new,terrain,bits,-1.235,-1.532,-0.959
+natural,documents,turn 30 to 180,six,all,new,old,hit,-0.833,-1.667,-0.0
+natural,documents,turn 30 to 180,six,all,new,old,bits,-0.007,-0.069,0.047
+natural,documents,turn 30 to 180,six,all,new,old,hit images,-0.0,-1.667,1.458
+natural,documents,turn 30 to 180,six,all,two,old,hit,-1.667,-3.333,-0.208
+natural,documents,turn 30 to 180,six,all,two,old,bits,0.009,-0.136,0.134
+natural,documents,turn 30 to 180,six,all,two,old,hit images,-3.542,-11.667,1.667
+natural,documents,turn 30 to 180,six,all,suggested,old,hit,0.625,-1.042,2.5
+natural,documents,turn 30 to 180,six,all,suggested,old,bits,-0.036,-0.158,0.064
+natural,documents,turn 30 to 180,six,all,suggested,old,hit images,-2.5,-7.5,1.25
+natural,documents,turn 30 to 180,six,all,refitted,old,hit,-0.417,-1.667,0.833
+natural,documents,turn 30 to 180,six,all,refitted,old,bits,-0.045,-0.208,0.092
+natural,documents,turn 30 to 180,six,all,refitted,old,hit images,-1.25,-5.208,1.875
+natural,documents,turn 30 to 180,six,all,new,terrain,hit,2.292,-6.667,11.25
+natural,documents,turn 30 to 180,six,all,new,terrain,bits,-0.273,-0.546,-0.02
+film,documents,clean,six,all,new,old,hit,-0.728,-1.656,0.25
+film,documents,clean,six,all,new,old,bits,0.109,0.041,0.185
+film,documents,clean,six,all,new,old,hit images,-4.196,-9.345,-0.479
+film,documents,clean,six,all,two,old,hit,-2.217,-4.163,-0.415
+film,documents,clean,six,all,two,old,bits,0.213,0.083,0.354
+film,documents,clean,six,all,two,old,hit images,-10.261,-17.761,-3.489
+film,documents,clean,six,all,suggested,old,hit,-0.467,-1.385,0.477
+film,documents,clean,six,all,suggested,old,bits,-0.019,-0.144,0.099
+film,documents,clean,six,all,suggested,old,hit images,-4.739,-11.128,0.525
+film,documents,clean,six,all,refitted,old,hit,-0.859,-1.796,0.073
+film,documents,clean,six,all,refitted,old,bits,0.029,-0.066,0.119
+film,documents,clean,six,all,refitted,old,hit images,-4.38,-9.607,-0.837
+film,documents,clean,six,all,new,terrain,hit,-0.12,-7.563,6.17
+film,documents,clean,six,all,new,terrain,bits,-0.073,-0.351,0.207
+film,documents,clean,all,all,new,old,hit,2.174,0.0,6.977
+film,documents,clean,all,all,new,old,bits,0.095,0.015,0.186
+film,documents,clean,all,all,new,old,hit images,-2.174,-6.667,0.0
+film,documents,clean,all,all,two,old,hit,2.174,-4.545,9.524
+film,documents,clean,all,all,two,old,bits,0.169,0.021,0.332
+film,documents,clean,all,all,two,old,hit images,-6.522,-13.953,0.0
+film,documents,clean,all,all,suggested,old,hit,4.348,0.0,11.364
+film,documents,clean,all,all,suggested,old,bits,-0.038,-0.192,0.093
+film,documents,clean,all,all,suggested,old,hit images,-4.348,-15.217,4.651
+film,documents,clean,all,all,refitted,old,hit,4.348,0.0,11.364
+film,documents,clean,all,all,refitted,old,bits,-0.01,-0.119,0.087
+film,documents,clean,all,all,refitted,old,hit images,-4.348,-13.333,0.0
+film,documents,clean,all,all,new,terrain,hit,-2.174,-13.953,8.696
+film,documents,clean,all,all,new,terrain,bits,0.038,-0.305,0.391
+film,documents,clean,three,all,new,old,hit,-0.761,-2.093,0.691
+film,documents,clean,three,all,new,old,bits,0.088,0.035,0.148
+film,documents,clean,three,all,new,old,hit images,-2.88,-8.556,1.436
+film,documents,clean,three,all,two,old,hit,-2.609,-5.0,-0.217
+film,documents,clean,three,all,two,old,bits,0.189,0.087,0.308
+film,documents,clean,three,all,two,old,hit images,-7.011,-13.269,-1.304
+film,documents,clean,three,all,suggested,old,hit,-0.707,-2.722,1.534
+film,documents,clean,three,all,suggested,old,bits,0.002,-0.093,0.1
+film,documents,clean,three,all,suggested,old,hit images,-4.511,-10.102,0.06
+film,documents,clean,three,all,refitted,old,hit,-1.902,-3.418,-0.389
+film,documents,clean,three,all,refitted,old,bits,0.044,-0.034,0.116
+film,documents,clean,three,all,refitted,old,hit images,-4.239,-9.402,-0.305
+film,documents,clean,three,all,new,terrain,hit,5.978,0.056,11.902
+film,documents,clean,three,all,new,terrain,bits,-0.162,-0.392,0.058
+film,documents,clean,one,all,new,old,hit,-0.0,-1.176,1.31
+film,documents,clean,one,all,new,old,bits,0.04,0.008,0.072
+film,documents,clean,one,all,new,old,hit images,0.217,-1.467,2.056
+film,documents,clean,one,all,two,old,hit,-1.467,-3.654,0.655
+film,documents,clean,one,all,two,old,bits,0.099,0.036,0.167
+film,documents,clean,one,all,two,old,hit images,-1.63,-4.405,1.196
+film,documents,clean,one,all,suggested,old,hit,-0.761,-2.722,1.122
+film,documents,clean,one,all,suggested,old,bits,0.004,-0.058,0.072
+film,documents,clean,one,all,suggested,old,hit images,-0.054,-2.216,2.083
+film,documents,clean,one,all,refitted,old,hit,-1.304,-3.67,0.778
+film,documents,clean,one,all,refitted,old,bits,0.027,-0.023,0.081
+film,documents,clean,one,all,refitted,old,hit images,0.652,-1.033,2.449
+film,documents,clean,one,all,new,terrain,hit,12.011,7.5,16.862
+film,documents,clean,one,all,new,terrain,bits,-0.161,-0.326,-0.01
+film,panorama,clean,six,all,new,old,hit,3.333,0.0,8.197
+film,panorama,clean,six,all,new,old,bits,-0.02,-0.068,0.012
+film,panorama,clean,six,all,new,old,hit images,-3.333,-8.772,0.0
+film,panorama,clean,six,all,two,old,hit,1.667,0.0,5.455
+film,panorama,clean,six,all,two,old,bits,-0.041,-0.137,0.031
+film,panorama,clean,six,all,two,old,hit images,-5.0,-11.111,0.0
+film,panorama,clean,six,all,suggested,old,hit,5.0,0.0,10.716
+film,panorama,clean,six,all,suggested,old,bits,-0.101,-0.261,0.014
+film,panorama,clean,six,all,suggested,old,hit images,-1.667,-9.091,5.357
+film,panorama,clean,six,all,refitted,old,hit,5.0,0.0,10.769
+film,panorama,clean,six,all,refitted,old,bits,-0.08,-0.215,0.021
+film,panorama,clean,six,all,refitted,old,hit images,-5.0,-11.111,0.0
+film,panorama,clean,six,all,new,terrain,hit,0.0,-9.615,8.824
+film,panorama,clean,six,all,new,terrain,bits,-0.063,-0.355,0.294
+fresh,documents,clean,six,all,new,old,hit,-1.273,-4.227,0.818
+fresh,documents,clean,six,all,new,old,bits,0.192,0.061,0.362
+fresh,documents,clean,six,all,new,old,hit images,-0.955,-2.227,0.0
+fresh,documents,clean,six,all,two,old,hit,-11.727,-30.955,0.136
+fresh,documents,clean,six,all,two,old,bits,0.375,0.135,0.697
+fresh,documents,clean,six,all,two,old,hit images,-10.409,-29.591,0.955
+fresh,documents,clean,six,all,suggested,old,hit,1.455,-0.409,4.0
+fresh,documents,clean,six,all,suggested,old,bits,0.033,-0.103,0.151
+fresh,documents,clean,six,all,suggested,old,hit images,0.409,-1.182,2.636
+fresh,documents,clean,six,all,refitted,old,hit,-8.545,-27.5,1.773
+fresh,documents,clean,six,all,refitted,old,bits,0.144,-0.01,0.346
+fresh,documents,clean,six,all,refitted,old,hit images,-1.045,-2.182,0.0
+fresh,documents,clean,six,all,new,terrain,hit,7.136,-7.091,27.864
+fresh,documents,clean,six,all,new,terrain,bits,-0.276,-0.635,0.171
+fresh,documents,clean,all,all,new,old,hit,0.0,0.0,0.0
+fresh,documents,clean,all,all,new,old,bits,0.169,0.045,0.337
+fresh,documents,clean,all,all,new,old,hit images,0.0,0.0,0.0
+fresh,documents,clean,all,all,two,old,hit,-18.182,-45.455,0.0
+fresh,documents,clean,all,all,two,old,bits,0.342,0.107,0.652
+fresh,documents,clean,all,all,two,old,hit images,-9.091,-27.273,0.0
+fresh,documents,clean,all,all,suggested,old,hit,0.0,0.0,0.0
+fresh,documents,clean,all,all,suggested,old,bits,0.097,-0.011,0.203
+fresh,documents,clean,all,all,suggested,old,hit images,0.0,0.0,0.0
+fresh,documents,clean,all,all,refitted,old,hit,-9.091,-27.273,0.0
+fresh,documents,clean,all,all,refitted,old,bits,0.172,0.042,0.358
+fresh,documents,clean,all,all,refitted,old,hit images,0.0,0.0,0.0
+fresh,documents,clean,all,all,new,terrain,hit,9.091,0.0,27.273
+fresh,documents,clean,all,all,new,terrain,bits,-0.398,-0.732,-0.059

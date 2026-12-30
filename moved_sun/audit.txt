@@ -1,0 +1,16 @@
+ok   three methods use the numbers of ../cautious and ../galatea2 unchanged
+ok   turned documents clean, all photographs: 1980 decisions, largest difference 0.0001
+ok   turned panorama clean, six photographs: 660 decisions, largest difference 0.0001
+ok   turned documents mix, all photographs: 1980 decisions, largest difference 0.0001
+ok   natural documents clean, all photographs: 660 decisions, largest difference 0.0001
+ok   natural panorama clean, six photographs: 660 decisions, largest difference 0.0001
+ok   film documents clean, all photographs: 450 decisions, largest difference 0.0001
+ok   film panorama clean, six photographs: 515 decisions, largest difference 0.0001
+ok   fresh documents clean, all photographs: 300 decisions, largest difference 0.0001
+ok   turned documents: 198 places, turn of the Sun from 30 to 176 degrees, median 74, at least 30 degrees at 198
+ok   turned panorama: 66 places, turn of the Sun from 33 to 169 degrees, median 83, at least 30 degrees at 66
+ok   natural documents: 66 places, turn of the Sun from 0 to 152 degrees, median 10, at least 30 degrees at 12
+ok   natural panorama: 66 places, turn of the Sun from 0 to 156 degrees, median 14, at least 30 degrees at 16
+ok   264 new stations in 24 blocks
+ok   19 frozen files unchanged []
+all checks passed

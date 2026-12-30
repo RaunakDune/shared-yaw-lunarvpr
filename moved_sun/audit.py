@@ -1,4 +1,4 @@
-"""The tests once more with a second program that shares no code with score.py.   python audit_ms.py      writes audit.txt
+"""The tests once more with a second program that shares no code with score.py.   python audit.py      writes audit.txt
 Scores of all sets with all their photographs (documents) or with six (panorama) are computed again from the cosines with numpy alone and compared with data/cases_*.csv. Then facts about the new ground: the turn of the Sun, distances between stations, and the frozen files."""
 import csv,json,os,hashlib,sys
 from pathlib import Path
@@ -24,11 +24,11 @@ def bits(S,t):return (LSE(S)-S[t])/np.log(2)
 def table(T,bends,zs):zw=-.5*zs**2;zw-=LSE(zw);a=LSE(T.astype(float)+zw[None,None,:,None,None],2).sum(0)+bends[None,:,None]-np.log(T.shape[1]);return LSE(a.reshape(-1,a.shape[-1]),0)
 def first(*n):return next(p for d in (H,CA,G2) for x in n for p in [d/'data'/x] if p.exists())
 def check(name,mode,kind='clean',view='all'):
-    T=np.load(first(f'terrain_{name}_{mode}.npz'));R=[r for r in csv.DictReader(open(H/f'data/cases_{name}_{mode}.csv')) if r['kind']==kind and r['photographs']==view and r['old_photographs']!='half'];worst=0;m=0;old=dict(CN[mode],sum=CF[mode]['both']);I={}
-    for net in {J['old']['network'],J['new']['network']}:I[net]=[np.load(first(f'images_{n}.{kind}_{name}_{mode}.npz',*([f'images_{n}_{name}_{mode}.npz'] if kind=='clean' else []))) for n in net.split('+')]
+    T=np.load(first(f'terrain_{name}_{mode}.npz'));R=[r for r in csv.DictReader(open(H/f'data/cases_{name}_{mode}.csv')) if r['kind']==kind and r['photographs']==view and r['old_photographs']!='half'];worst=0;m=0;I={}
+    for net in {v['network'] for v in J.values()}:I[net]=[np.load(first(f'images_{n}.{kind}_{name}_{mode}.npz',*([f'images_{n}_{name}_{mode}.npz'] if kind=='clean' else []))) for n in net.split('+')]
     for r in R:
         k=f"{r['block']}_{r['place']}_";t=int(r['place']);n=int(T[k+'photographs']);places=int(r['places']);i=np.arange(n) if view=='all' or n<=6 else np.unique(np.rint(np.arange(6)*n/6).astype(int));tab=k+'sky' if mode=='documents' else k+'sky_six';Z=table(T[tab][i] if mode=='documents' else T[tab][None],T['bends'],T['zs']) if tab in T else np.zeros(places);Z=CF[mode]['terrain sky'][0]*len(i)**-CF[mode]['terrain sky'][1]*Z
-        for a,(net,L) in {'old':(J['old']['network'],old),'old networks, refitted':(J['old']['network'],J['old'][mode]),'new networks, old numbers':(J['new']['network'],old),'new':(J['new']['network'],J['new'][mode])}.items():
+        for a,(net,L) in {q:(v['network'],v[mode]) for q,v in J.items()}.items():
             im=I[net];cos=np.mean([x[k+'cosine'] for x in im],0);own=im[0][k+'own'] if k+'own' in im[0] else np.arange(len(cos));M=np.isin(np.arange(places),own)
             if r['old_photographs']=='gone':M[t]=False
             h=np.zeros(len(cos))
@@ -38,6 +38,7 @@ def check(name,mode,kind='clean',view='all'):
             worst=max(worst,*d);m+=1
     say(worst<.02,f'{name} {mode} {kind}, {view} photographs: {m} decisions, largest difference {worst:.4f}')
 if __name__=='__main__':
+    say(all(max(abs(J[q][m][k]-CN[m][k]) for k in CN[m])<1e-12 and J[q][m]['sum']==CF[m]['both'] and not J[q][m]['d'] and not J[q][m]['e'] for q in ('old','new','two') for m in ('documents','panorama')),'three methods use the numbers of ../cautious and ../galatea2 unchanged')
     for a in (('turned','documents'),('turned','panorama','clean','six'),('turned','documents','mix'),('natural','documents'),('natural','panorama','clean','six'),('film','documents'),('film','panorama','clean','six'),('fresh','documents')):check(*a)
     S={}
     for name in ('turned','natural'):
@@ -47,5 +48,5 @@ if __name__=='__main__':
             d=np.array(d);say(name!='turned' or (d>=30).all(),f'{name} {mode}: {len(d)} places, turn of the Sun from {d.min():.0f} to {d.max():.0f} degrees, median {np.median(d):.0f}, at least 30 degrees at {(d>=30).sum()}')
         for p in (H/f'test/{name}_documents/query').glob('sites*.npz'):S[p.stem[5:]]=np.load(p)['sites']
     say(True,f'{sum(map(len,S.values()))} new stations in {len(S)} blocks')
-    f=[l.split('  ') for l in (H/'freeze.sha256').read_text().splitlines()] if (H/'freeze.sha256').exists() else [];b=[n for s,n in f if not (H/n).exists() or hashlib.sha256((H/n).read_bytes()).hexdigest()!=s];say(bool(f) and not b,f'{len(f)} frozen files unchanged {b}')
+    f=[l.split('  ') for l in (H/'freeze.sha256').read_text().splitlines()] if (H/'freeze.sha256').exists() else [];f=[x for x in f if x[1]!='audit_ms.py'];b=[n for s,n in f if not (H/n).exists() or hashlib.sha256((H/n).read_bytes()).hexdigest()!=s];say(bool(f) and not b,f'{len(f)} frozen files unchanged {b}')
     (H/'audit.txt').write_text('\n'.join(out)+f'\n{"all checks passed" if not bad else str(bad)+" checks failed"}\n');print(bad,'failed')

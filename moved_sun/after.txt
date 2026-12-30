@@ -1,0 +1,14 @@
+Artemis stations with a turned Sun, six documentation photographs, percent identified: terrain, Galatea2 as it was, chosen networks. Photographs alone: as it was, chosen
+   all                                                  n 198    59.9  79.4  81.4    66.3  70.1
+   Sun turned by 30 to 60 degrees                       n  73    58.8  86.5  86.2    79.5  81.1
+   Sun turned by 60 to 120 degrees                      n  91    59.3  77.8  80.7    62.6  66.8
+   Sun turned by 120 to 180 degrees                     n  34    63.5  68.2  72.8    48.0  55.0
+   Sun reaches both visits                              n  74    51.6  76.8  79.7    70.5  73.6
+   at least one visit in shadow                         n 124    64.8  80.9  82.4    63.8  67.9
+   share of photographs with a skyline: few (0.00 to 0.30) n  70    44.0  70.1  72.6    62.4  64.8
+   share of photographs with a skyline: some (0.30 to 0.41) n  62    62.6  82.5  84.7    63.6  68.4
+   share of photographs with a skyline: most (0.41 to 1.00) n  66    74.1  86.3  87.5    72.9  77.1
+   new visit 0 to 7 m from the old one                  n  75    64.4  83.9  85.8    72.7  75.5
+   new visit 7 to 14 m from the old one                 n  64    58.7  79.1  81.3    67.3  70.8
+   new visit 14 to 21 m from the old one                n  59    55.3  74.0  75.9    57.1  62.2
+   stations with less than half of the choices right: 25 for the chosen networks, 14 of them also below half for terrain and for photographs alone

@@ -99,7 +99,7 @@ Images alone. Published SALAD keeps a lead of 6.2 points in the laboratory with 
 - One visit of LunaPolaris has no right old picture and was left out for all networks.
 - Four networks were compared with two. The new two alone, the same number as in Galatea2, also gained in the tests A to C.
 - Training varies. `n2.pt` and `n6.pt` follow the same recipe with other random numbers, and `n2.pt` started with fewer groups. They reached 77% and 70% on the older laboratory pictures.
-- The new networks have not been joined with the terrain matcher. The numbers of the [score](../cautious/README.md) that joins them were fitted for the old networks and have to be fitted again.
+- The new networks were not joined with the terrain matcher here. The numbers of the [score](../cautious/README.md) that joins them were fitted for the old networks. [The next study](../moved_sun/README.md) fitted them again and tested the whole pipeline. These networks did not help it.
 - All simulated ground of the near tests comes from one renderer, which also made the training pictures.
 
 ## Files
