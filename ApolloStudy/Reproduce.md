@@ -39,4 +39,4 @@ python diagnostics.py
 
 To refresh membership before extraction, overlap.py uses ~/despina/runs/main/train_set/meta_shard*.json and the Apollo archive. The included overlap.json is the prior audit's join. The 49-degree compiler changes the number of bearings from 140 to 98, the upper interior limit from 138 to 96 and the center from 69.5 to 48.5. The original two 70-degree kernels remain available for the direct transfer test.
 
-The DESPINA metrics.py file matches the local checkout at 157aec6b60d39cba9e7401f4840864c4f3679849 and is distributed with DESPINA-LICENSE.txt. The baseline setup follows the [Galatea Apollo evaluator](https://github.com/RaunakDune/galatea-lunar-vpr/blob/336aba3ea752fec6cb03dff03dda772742e1a3e3/src/apollo/apollo_r2r.py).
+The DESPINA metrics.py file matches the local checkout at 157aec6b60d39cba9e7401f4840864c4f3679849 and is distributed with DESPINA-LICENSE.txt. The baseline setup follows the [Galatea Apollo evaluator](https://github.com/RaunakDune/galatea-lunar-vpr/blob/d05a8a226ce934e3440b38ce855b029fe26591e5/src/apollo/apollo_r2r.py).

@@ -4,7 +4,7 @@
 
 ## Scope and decision rule
 
-The task is closed-set identification among nine known candidate positions in the [Galatea Apollo 15 benchmark](https://github.com/RaunakDune/galatea-lunar-vpr/blob/336aba3ea752fec6cb03dff03dda772742e1a3e3/src/apollo/render_a15.py). Each photo gets a fitted camera attitude and station, plus correspondences to points on the visible terrain. The station coordinates are fixed. The method does not estimate continuous rover position, use the query's measured heading or require any diffusion-generated images. The comparison uses the same processed Apollo images and labels as the previous study. It changes both the map and the algorithm. The solver has access to wider terrain coverage and much finer heading sampling than the image gallery. No training or GPU was required.
+The task is closed-set identification among nine known candidate positions in the [Galatea Apollo 15 benchmark](https://github.com/RaunakDune/galatea-lunar-vpr/blob/d05a8a226ce934e3440b38ce855b029fe26591e5/src/apollo/render_a15.py). Each photo gets a fitted camera attitude and station, plus correspondences to points on the visible terrain. The station coordinates are fixed. The method does not estimate continuous rover position, use the query's measured heading or require any diffusion-generated images. The comparison uses the same processed Apollo images and labels as the previous study. It changes both the map and the algorithm. The solver has access to wider terrain coverage and much finer heading sampling than the image gallery. No training or GPU was required.
 
 | Single-photo method | Correct / 261 | Station Recall@1 |
 |---|---:|---:|
